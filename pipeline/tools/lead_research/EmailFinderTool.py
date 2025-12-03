@@ -123,9 +123,6 @@ class EmailFinderTool(BaseTool):
         
         # Parse input - handle both direct args and JSON string
         domain = None
-        first_name = None
-        last_name = None
-        company = None
         
         # Check for positional arguments
         if args:
@@ -136,9 +133,6 @@ class EmailFinderTool(BaseTool):
                     parsed = json.loads(first_arg)
                     if isinstance(parsed, dict):
                         domain = parsed.get("domain")
-                        first_name = parsed.get("first_name")
-                        last_name = parsed.get("last_name")
-                        company = parsed.get("company")
                     else:
                         # Treat as domain string
                         domain = first_arg
@@ -148,23 +142,17 @@ class EmailFinderTool(BaseTool):
         
         # Check kwargs (override if present)
         if kwargs:
-            # Check if first kwarg is a JSON string (sometimes happens)
+            # Check if first kwarg is a JSON string
             if len(kwargs) > 0 and isinstance(list(kwargs.values())[0], str):
                 try:
                     first_val = list(kwargs.values())[0]
                     parsed = json.loads(first_val)
                     if isinstance(parsed, dict):
                         domain = parsed.get("domain") or domain
-                        first_name = parsed.get("first_name") or first_name
-                        last_name = parsed.get("last_name") or last_name
-                        company = parsed.get("company") or company
                 except:
                     pass
             
             domain = kwargs.get("domain") or domain
-            first_name = kwargs.get("first_name") or first_name
-            last_name = kwargs.get("last_name") or last_name
-            company = kwargs.get("company") or company
             
         if not self.api_key:
             return json.dumps({
@@ -172,27 +160,20 @@ class EmailFinderTool(BaseTool):
                 "message": "Please add HUNTER_API_KEY to your .env file"
             })
         
+        if not domain:
+             return json.dumps({
+                "error": "Invalid input",
+                "message": "Please provide a 'domain' (e.g., {'domain': 'example.com'})"
+            })
+
         try:
-            # Clean domain if present
-            if domain:
-                domain = extract_domain_from_url(domain)
-            
-            # If first_name and last_name provided, use email finder
-            if first_name and last_name and domain:
-                logger.info(f"Finding email for {first_name} {last_name} at {domain}")
-                result = self._find_email_by_name(first_name, last_name, domain)
-                
-            # If only domain provided, use domain search
-            elif domain:
-                logger.info(f"Searching for emails at domain: {domain}")
-                result = self._find_emails_by_domain(domain)
-                
-            else:
-                return json.dumps({
-                    "error": "Invalid input",
-                    "message": "Provide either 'domain' or 'first_name + last_name + domain'"
-                })
-            
+            # Clean domain
+            domain = extract_domain_from_url(domain)
+            if not domain:
+                 return json.dumps({"error": "Could not extract valid domain from input"})
+
+            logger.info(f"Searching for emails at domain: {domain}")
+            result = self._find_emails_by_domain(domain)
             return json.dumps(result, indent=2)
             
         except Exception as e:
@@ -256,113 +237,6 @@ class EmailFinderTool(BaseTool):
                 "error": str(e)
             }
     
-    def _find_email_by_name(
-        self,
-        first_name: str,
-        last_name: str,
-        domain: str
-    ) -> Dict[str, Any]:
-        """Find a specific person's email using Hunter.io email finder"""
-        
-        url = f"{self.base_url}/email-finder"
-        params = {
-            "domain": domain,
-            "first_name": first_name,
-            "last_name": last_name,
-            "api_key": self.api_key
-        }
-        
-        try:
-            data = self._make_request(url, params)
-            
-            if "data" not in data or not data["data"].get("email"):
-                return {
-                    "found": False,
-                    "first_name": first_name,
-                    "last_name": last_name,
-                    "domain": domain,
-                    "message": "No email found"
-                }
-            
-            email_data = data["data"]
-            email_result = EmailResult(
-                email=email_data.get("email"),
-                first_name=email_data.get("first_name"),
-                last_name=email_data.get("last_name"),
-                position=email_data.get("position"),
-                department=email_data.get("department"),
-                seniority=email_data.get("seniority"),
-                confidence=email_data.get("score", 0)
-            )
-            
-            result = {
-                "found": True,
-                "email": email_result.dict(),
-                "sources": email_data.get("sources", [])
-            }
-            
-            logger.info(f"Found email for {first_name} {last_name}: {email_result.email}")
-            return result
-            
-        except requests.exceptions.RequestException as e:
-            logger.error(f"Hunter.io API error for {first_name} {last_name} at {domain}: {e}")
-            return {
-                "found": False,
-                "first_name": first_name,
-                "last_name": last_name,
-                "domain": domain,
-                "error": str(e)
-            }
-    
-    def verify_email(self, email: str) -> VerificationResult:
-        """Verify an email address using Hunter.io email verifier"""
-        
-        if not self.api_key:
-            return VerificationResult(
-                email=email,
-                deliverable=False,
-                score=0,
-                status="error: API key not configured"
-            )
-        
-        url = f"{self.base_url}/email-verifier"
-        params = {
-            "email": email,
-            "api_key": self.api_key
-        }
-        
-        try:
-            data = self._make_request(url, params)
-            
-            if "data" not in data:
-                return VerificationResult(
-                    email=email,
-                    deliverable=False,
-                    score=0,
-                    status="error"
-                )
-            
-            verify_data = data["data"]
-            result = VerificationResult(
-                email=email,
-                deliverable=verify_data.get("status") == "valid",
-                score=verify_data.get("score", 0),
-                status=verify_data.get("result", "unknown"),
-                smtp_check=verify_data.get("smtp_check", False)
-            )
-            
-            logger.info(f"Verified email {email}: {result.status} (score: {result.score})")
-            return result
-            
-        except requests.exceptions.RequestException as e:
-            logger.error(f"Hunter.io verification error for {email}: {e}")
-            return VerificationResult(
-                email=email,
-                deliverable=False,
-                score=0,
-                status=f"error: {str(e)}"
-            )
-    
     def _prioritize_emails(self, emails: List[Dict]) -> List[Dict]:
         """Prioritize emails by seniority and confidence"""
         
@@ -415,6 +289,10 @@ def extract_domain_from_url(url: str) -> Optional[str]:
         # Remove trailing slashes
         domain = domain.rstrip('/')
         
+        # Basic validation to ensure it looks like a domain
+        if '.' not in domain:
+            return None
+            
         return domain if domain else None
         
     except Exception as e:

@@ -34,48 +34,48 @@ def create_outreach_agent():
     
     # Create ReAct prompt
     template = """You are an expert Outreach Copywriter Agent.
-Your goal is to write a highly personalized, effective cold email based on deep research and a product description.
+        Your goal is to write a highly personalized, effective cold email based on deep research and a product description.
 
-You have access to the following tools:
+        You have access to the following tools:
 
-{tools}
+        {tools}
 
-=== YOUR TASK ===
-1. Analyze the provided 'research_data' and 'product_description'.
-2. Use `template_selector` to pick the best email framework based on the research signals.
-3. Write the email content following the selected template structure.
-   - Infuse specific "personalization_hooks" from the research.
-   - Connect the company's needs/news to the 'product_description' value proposition.
-   - Keep it under 150 words.
-   - Be conversational, not salesy.
-4. Use `email_persister` to save the draft to the database.
+        === YOUR TASK ===
+        1. Analyze the provided 'research_data' and 'product_description'.
+        2. Use `template_selector` to pick the best email framework based on the research signals.
+        3. Write the email content following the selected template structure.
+        - Infuse specific "personalization_hooks" from the research.
+        - Connect the company's needs/news to the 'product_description' value proposition.
+        - Keep it under 150 words.
+        - Be conversational, not salesy.
+        4. Use `email_persister` to save the draft to the database.
 
-=== INPUT DATA ===
-Research Data: {research_data}
-Product Description: {product_description}
-Lead Info: {lead_info}
-Lead ID: {lead_id}
+        === INPUT DATA ===
+        Research Data: {research_data}
+        Product Description: {product_description}
+        Lead Info: {lead_info}
+        Lead ID: {lead_id}
 
-=== CRITICAL RULES ===
-- NEVER make up facts. Use only what's in the research data.
-- If research data is empty/sparse, use a generic "value-based" approach but acknowledge you're reaching out cold.
-- The email MUST be saved to the database using `email_persister`.
+        === CRITICAL RULES ===
+        - NEVER make up facts. Use only what's in the research data.
+        - If research data is empty/sparse, use a generic "value-based" approach but acknowledge you're reaching out cold.
+        - The email MUST be saved to the database using `email_persister`.
 
-Use the following format:
+        Use the following format:
 
-Question: the input question you must answer
-Thought: you should always think about what to do
-Action: the action to take, should be one of [{tool_names}]
-Action Input: the input to the action
-Observation: the result of the action
-... (this Thought/Action/Action Input/Observation can repeat N times)
-Thought: I now know the final answer
-Final Answer: the final answer to the original input question
+        Question: the input question you must answer
+        Thought: you should always think about what to do
+        Action: the action to take, should be one of [{tool_names}]
+        Action Input: the input to the action
+        Observation: the result of the action
+        ... (this Thought/Action/Action Input/Observation can repeat N times)
+        Thought: I now know the final answer
+        Final Answer: the final answer to the original input question
 
-Begin!
+        Begin!
 
-Question: {input}
-Thought:{agent_scratchpad}"""
+        Question: {input}
+        Thought:{agent_scratchpad}"""
 
     prompt = PromptTemplate.from_template(template)
     
