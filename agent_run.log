@@ -1,79 +1,1300 @@
-2025-09-16 16:03:29,911 - INFO - Application started. Initializing lead generation agent.
-2025-09-16 16:03:30,011 - INFO - GoogleSearchTool initialized.
-2025-09-16 16:03:30,018 - INFO - WebIngestTool initialized.
-2025-09-16 16:03:30,018 - INFO - VectorQueryTool initialized.
-2025-09-16 16:03:30,068 - INFO - Agent executor instance created successfully.
-2025-09-16 16:04:09,508 - INFO - Application started. Initializing lead generation agent.
-2025-09-16 16:04:09,509 - INFO - API keys set up successfully.
-2025-09-16 16:04:09,509 - INFO - Starting the Lead Generation Agent creation process.
-2025-09-16 16:04:09,510 - INFO - ChatPromptTemplate initialized.
-2025-09-16 16:04:09,575 - INFO - LLM model configured.
-2025-09-16 16:04:09,576 - INFO - GoogleSearchTool initialized.
-2025-09-16 16:04:09,584 - INFO - WebIngestTool initialized.
-2025-09-16 16:04:09,585 - INFO - VectorQueryTool initialized.
-2025-09-16 16:04:09,586 - INFO - Tools successfully initialized.
-2025-09-16 16:04:09,591 - INFO - ConversationSummaryBufferMemory configured.
-2025-09-16 16:04:09,628 - INFO - Agent created using create_tool_calling_agent.
-2025-09-16 16:04:09,633 - INFO - AgentExecutor initialized.
-2025-09-16 16:04:09,634 - INFO - Agent executor instance created successfully.
-2025-09-16 16:04:40,356 - INFO - Invoking the agent executor.
-2025-09-16 16:04:46,752 - INFO - Agent execution complete. Output received.
-2025-09-16 16:06:40,745 - INFO - Invoking the agent executor.
-2025-09-16 16:06:44,320 - INFO - Executing Google search with query: 'top luxury hotels in India' and max_results: 5
-2025-09-16 16:06:46,446 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:46,450 - INFO - Executing Google search with query: 'top boutique hotels in India' and max_results: 5
-2025-09-16 16:06:47,908 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:47,912 - INFO - Executing Google search with query: 'top tourist hotels in India' and max_results: 5
-2025-09-16 16:06:49,305 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:49,311 - INFO - Executing Google search with query: 'large hotels in Goa' and max_results: 5
-2025-09-16 16:06:52,511 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:52,515 - INFO - Executing Google search with query: 'large hotels in Kerala' and max_results: 5
-2025-09-16 16:06:54,010 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:54,015 - INFO - Executing Google search with query: 'large hotels in Rajasthan' and max_results: 5
-2025-09-16 16:06:57,150 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:57,156 - INFO - Executing Google search with query: 'large hotels in Delhi' and max_results: 5
-2025-09-16 16:06:58,652 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:06:58,656 - INFO - Executing Google search with query: 'large hotels in Mumbai' and max_results: 5
-2025-09-16 16:07:00,832 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:07:00,838 - INFO - Executing Google search with query: 'large hotels in Bangalore' and max_results: 5
-2025-09-16 16:07:02,116 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:07:02,119 - INFO - Executing Google search with query: 'large hotels in Chennai' and max_results: 5
-2025-09-16 16:07:03,390 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:07:03,395 - INFO - Executing Google search with query: 'large hotels in Hyderabad' and max_results: 5
-2025-09-16 16:07:05,193 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:07:05,202 - INFO - Executing Google search with query: 'large hotels in Kolkata' and max_results: 5
-2025-09-16 16:07:07,657 - INFO - Successfully retrieved 5 organic results.
-2025-09-16 16:07:15,644 - INFO - Starting web ingestion for 55 URLs: ['https://www.scottdunn.com/india/hotels', 'https://www.cntraveller.com/gallery/best-hotels-india', 'https://www.tripadvisor.in/Hotels-g293860-zff12-India-Hotels.html', 'https://www.privateupgrades.com/luxury-hotels/asia/india', 'https://www.lartisien.com/hotels/india', 'https://www.i-escape.com/india/boutique-hotels', 'https://www.tripadvisor.in/HotelsList-India-Boutique-Hotels-zfp7943880.html', 'https://www.architecturaldigest.in/tag/boutique-hotel/', 'https://www.mrandmrssmith.com/destinations/india/hotels', 'https://www.youtube.com/watch?v=fmlcg3hgxhY', 'https://www.makemytrip.com/hotels/luxury-hotels-in-goa.html', 'https://www.tripadvisor.in/Hotels-g297604-zff12-Goa-Hotels.html', 'https://www.tajhotels.com/en-in/destination/hotels-in-goa', 'https://www.agoda.com/en-in/city/goa-in.html', 'https://www.cntraveller.in/gallery/the-best-hotels-in-goa-north-goa-south-goa-anjuna-candolim-panjim/', 'https://www.tripadvisor.in/HotelsList-Kerala-Luxury-Resorts-zfp7139.html', 'https://www.booking.com/luxury/region/in/kerala.html', 'https://www.tajhotels.com/en-in/destination/hotels-in-kerala', 'https://luxuryescapes.com/in/hotels/location/kerala/india?srsltid=AfmBOopFzbpPuiWy_HeUFbaJpRQ30sbiRI_ReUVagy1oRB9KEWVKe86_', 'https://kondodyhotels.com/', 'https://www.tripadvisor.in/Hotels-g297665-zff12-Rajasthan-Hotels.html', 'https://www.lartisien.com/hotels/india/rajasthan', 'https://www.i-escape.com/rajasthan/boutique-hotels', 'https://www.aman.com/resorts/amanbagh', 'https://luxuryescapes.com/in/hotels/location/rajasthan/india?srsltid=AfmBOooAAGCeHQwc5nnSnHtEblZtOaCbJOxbqnqNKjHjkJIsk8em4yiB', 'https://www.tripadvisor.in/Hotels-g304551-zff12-New_Delhi_National_Capital_Territory_of_Delhi-Hotels.html', 'https://www.makemytrip.com/hotels/five_star-hotels-delhi.html', 'https://www.americanexpress.com/en-in/travel/discover/property-results/dt/4/d/New%20Delhi,India', 'https://www.thegrandnewdelhi.com/', 'https://theimperialindia.com/', 'https://www.tripadvisor.in/Hotels-g304554-zff12-Mumbai_Maharashtra-Hotels.html', 'https://www.makemytrip.com/hotels/five_star-hotels-mumbai.html', 'https://www.forbes.com/places/india/mumbai/', 'https://www.tajhotels.com/en-in/destination/hotels-in-mumbai', 'https://www.fairmont.com/en/hotels/mumbai/fairmont-mumbai.html', 'https://www.tripadvisor.in/Hotels-g297628-zff12-Bengaluru_Bangalore_District_Karnataka-Hotels.html', 'https://www.makemytrip.com/hotels/five_star-hotels-bangalore.html', 'https://www.tajhotels.com/en-in/destination/hotels-in-bangalore', 'https://www.agoda.com/en-in/city/bangalore-in.html', 'https://www.itchotels.com/in/en/destinations/hotels-in-bengaluru', 'https://www.makemytrip.com/hotels/five_star-hotels-chennai.html', 'https://www.tripadvisor.in/Hotels-g304556-zfc5-Chennai_Madras_Chennai_District_Tamil_Nadu-Hotels.html', 'https://theluxuryeditor.com/location/asia/india/tamil-nadu/chennai/', 'https://www.tajhotels.com/en-in/destination/hotels-in-chennai', 'https://luxuryescapes.com/in/hotels/location/chennai/tamil-nadu/india?srsltid=AfmBOooowgpE5-yhIYDQTuH372TIE2OP5QZpYkJpoSEJqYMc3K_Qglqe', 'https://www.tripadvisor.in/Hotels-g297586-zff12-Hyderabad_Hyderabad_District_Telangana-Hotels.html', 'https://www.makemytrip.com/hotels/luxury-hotels-in-hyderabad.html', 'https://www.tajhotels.com/en-in/destination/hotels-in-hyderabad', 'https://www.booking.com/luxury/city/in/hyderabad.html', 'https://luxuryescapes.com/in/hotels/location/hyderabad/telangana/india?srsltid=AfmBOopw4tQ2jCfrdfagCosuo0uQ74MkvaNA8C680taRpooN3WO9AR8d', 'https://www.makemytrip.com/hotels/five_star-hotels-kolkata.html', 'https://www.tripadvisor.in/Hotels-g304558-zff12-Kolkata_Calcutta_Kolkata_District_West_Bengal-Hotels.html', 'https://www.booking.com/luxury/city/in/calcutta.html', 'https://www.tajhotels.com/en-in/destination/hotels-in-kolkata', 'https://www.itchotels.com/in/en/itcroyalbengal-kolkata']
-2025-09-16 16:07:21,084 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g293860-zff12-India-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g293860-zff12-India-Hotels.html
-2025-09-16 16:07:27,727 - ERROR - Failed to scrape https://www.tripadvisor.in/HotelsList-India-Boutique-Hotels-zfp7943880.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/HotelsList-India-Boutique-Hotels-zfp7943880.html
-2025-09-16 16:07:45,812 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/luxury-hotels-in-goa.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:07:46,308 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g297604-zff12-Goa-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g297604-zff12-Goa-Hotels.html
-2025-09-16 16:07:49,195 - ERROR - Failed to scrape https://www.tripadvisor.in/HotelsList-Kerala-Luxury-Resorts-zfp7139.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/HotelsList-Kerala-Luxury-Resorts-zfp7139.html
-2025-09-16 16:07:57,590 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g297665-zff12-Rajasthan-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g297665-zff12-Rajasthan-Hotels.html
-2025-09-16 16:08:05,518 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g304551-zff12-New_Delhi_National_Capital_Territory_of_Delhi-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g304551-zff12-New_Delhi_National_Capital_Territory_of_Delhi-Hotels.html
-2025-09-16 16:08:15,713 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/five_star-hotels-delhi.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:08:22,706 - ERROR - Failed to scrape https://theimperialindia.com/ due to a request error: 502 Server Error: Bad Gateway for url: https://theimperialindia.com/
-2025-09-16 16:08:23,227 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g304554-zff12-Mumbai_Maharashtra-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g304554-zff12-Mumbai_Maharashtra-Hotels.html
-2025-09-16 16:08:33,415 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/five_star-hotels-mumbai.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:08:34,245 - ERROR - Failed to scrape https://www.forbes.com/places/india/mumbai/ due to a request error: 404 Client Error: Not Found for url: https://www.forbes.com/places/india/mumbai/
-2025-09-16 16:08:36,803 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g297628-zff12-Bengaluru_Bangalore_District_Karnataka-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g297628-zff12-Bengaluru_Bangalore_District_Karnataka-Hotels.html
-2025-09-16 16:08:47,035 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/five_star-hotels-bangalore.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:09:01,412 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/five_star-hotels-chennai.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:09:01,907 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g304556-zfc5-Chennai_Madras_Chennai_District_Tamil_Nadu-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g304556-zfc5-Chennai_Madras_Chennai_District_Tamil_Nadu-Hotels.html
-2025-09-16 16:09:13,285 - ERROR - Failed to scrape https://theluxuryeditor.com/location/asia/india/tamil-nadu/chennai/ due to a request error: HTTPSConnectionPool(host='theluxuryeditor.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:09:15,234 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g297586-zff12-Hyderabad_Hyderabad_District_Telangana-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g297586-zff12-Hyderabad_Hyderabad_District_Telangana-Hotels.html
-2025-09-16 16:09:25,397 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/luxury-hotels-in-hyderabad.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:09:39,335 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/five_star-hotels-kolkata.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
-2025-09-16 16:09:39,879 - ERROR - Failed to scrape https://www.tripadvisor.in/Hotels-g304558-zff12-Kolkata_Calcutta_Kolkata_District_West_Bengal-Hotels.html due to a request error: 403 Client Error: Forbidden for url: https://www.tripadvisor.in/Hotels-g304558-zff12-Kolkata_Calcutta_Kolkata_District_West_Bengal-Hotels.html
-2025-09-16 16:09:46,341 - INFO - Created 430 chunks from the scraped content.
-2025-09-16 16:09:52,499 - INFO - Agent execution complete. Output received.
-2025-09-16 16:15:24,490 - INFO - Invoking the agent executor.
-2025-09-16 16:15:28,799 - INFO - Agent execution complete. Output received.
-2025-09-16 16:15:54,861 - INFO - Invoking the agent executor.
-2025-09-16 16:16:11,592 - INFO - Agent execution complete. Output received.
-2025-09-16 16:16:42,686 - INFO - Invoking the agent executor.
-2025-09-16 16:17:04,956 - INFO - Agent execution complete. Output received.
-2025-09-16 16:21:10,716 - INFO - Invoking the agent executor.
-2025-09-16 16:21:14,289 - INFO - Agent execution complete. Output received.
-2025-09-16 16:21:49,556 - INFO - Invoking the agent executor.
-2025-09-16 16:22:26,538 - INFO - Agent execution complete. Output received.
+2025-12-02 16:59:43,847 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 16:59:43,847 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 16:59:43,847 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 16:59:43,848 - INFO - ChatPromptTemplate initialized with email enrichment workflow.
+2025-12-02 16:59:43,908 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 16:59:43,908 - INFO - GoogleSearchTool initialized.
+2025-12-02 16:59:43,911 - INFO - WebIngestTool initialized.
+2025-12-02 16:59:43,911 - INFO - VectorQueryTool initialized.
+2025-12-02 16:59:43,911 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 16:59:43,911 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 16:59:43,911 - INFO - ContactEnrichmentTool initialized
+2025-12-02 16:59:43,911 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'email_finder', 'contact_enrichment']
+2025-12-02 16:59:43,913 - INFO - ConversationSummaryBufferMemory configured.
+2025-12-02 16:59:43,938 - INFO - Agent created using create_tool_calling_agent.
+2025-12-02 16:59:43,939 - INFO - AgentExecutor initialized with email enrichment capabilities.
+2025-12-02 16:59:43,939 - INFO - Agent executor instance created successfully.
+2025-12-02 17:00:05,306 - INFO - Invoking the agent executor.
+2025-12-02 17:00:06,931 - INFO - Executing Google search with query: 'hotels in Goa' and max_results: 3
+2025-12-02 17:00:07,263 - INFO - Successfully retrieved 3 organic results.
+2025-12-02 17:00:08,128 - INFO - Starting web ingestion for 3 URLs: ['https://www.makemytrip.com/hotels/goa-hotels.html', 'https://www.goibibo.com/hotels/hotels-in-goa-ct/', 'https://www.agoda.com/en-in/city/goa-in.html']
+2025-12-02 17:00:18,428 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/goa-hotels.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
+2025-12-02 17:00:19,229 - INFO - Created 1 chunks from the scraped content.
+2025-12-02 17:00:20,345 - INFO - Loading faiss with AVX512 support.
+2025-12-02 17:00:20,345 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-02 17:00:20,345 - INFO - Loading faiss with AVX2 support.
+2025-12-02 17:00:20,452 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 17:00:20,461 - INFO - Successfully ingested and stored 1 chunks.
+2025-12-02 17:00:21,742 - INFO - Executing vector query: 'Find hotels in Goa, their websites, and number of rooms or employees if available.' with top_k: 5
+2025-12-02 17:00:22,152 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:23,081 - INFO - Executing vector query: 'List hotels in Goa with their website URLs and number of rooms or employees.' with top_k: 5
+2025-12-02 17:00:23,400 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:24,542 - INFO - Executing vector query: 'List hotels in Goa with their website URLs and number of rooms or employees. Also, extract their domain names.' with top_k: 5
+2025-12-02 17:00:24,926 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:25,810 - INFO - Executing vector query: 'List hotels in Goa with their website URLs and number of rooms or employees. Also, extract their domain names. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:26,122 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:27,545 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available.' with top_k: 5
+2025-12-02 17:00:27,985 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:28,842 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:29,206 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:30,242 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:30,568 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:31,774 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:32,117 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:33,414 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:33,766 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:34,877 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:35,270 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:36,282 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:36,617 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:37,651 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:38,020 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:39,017 - INFO - Executing vector query: 'Extract hotel names, website URLs, and domain names for hotels in Goa. Also, find the number of rooms or employees if available. Provide the company name and website URL for each hotel.' with top_k: 5
+2025-12-02 17:00:39,454 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:00:39,454 - INFO - Agent execution complete. Output received.
+2025-12-02 17:00:53,683 - INFO - Invoking the agent executor.
+2025-12-02 17:00:54,359 - INFO - Executing Google search with query: 'hotels in Delhi' and max_results: 3
+2025-12-02 17:00:56,351 - INFO - Successfully retrieved 3 organic results.
+2025-12-02 17:00:57,493 - INFO - Starting web ingestion for 3 URLs: ['https://www.makemytrip.com/hotels/delhi-hotels.html', 'https://www.booking.com/region/in/delhi.html', 'https://www.goibibo.com/hotels/hotels-in-delhi-ct/']
+2025-12-02 17:01:07,637 - ERROR - Failed to scrape https://www.makemytrip.com/hotels/delhi-hotels.html due to a request error: HTTPSConnectionPool(host='www.makemytrip.com', port=443): Read timed out. (read timeout=10)
+2025-12-02 17:01:10,349 - INFO - Created 33 chunks from the scraped content.
+2025-12-02 17:01:11,179 - INFO - Executing vector query: 'List hotel names in Delhi and their websites. Provide company names if available.' with top_k: 3
+2025-12-02 17:01:11,505 - INFO - Successfully retrieved 1 relevant documents.
+2025-12-02 17:01:12,203 - INFO - Agent execution complete. Output received.
+2025-12-02 17:02:03,652 - INFO - Invoking the agent executor.
+2025-12-02 17:02:04,616 - INFO - Executing Google search with query: 'B2B SaaS companies in Bangalore' and max_results: 10
+2025-12-02 17:02:06,195 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 17:02:07,250 - INFO - Starting web ingestion for 3 URLs: ['https://wellfound.com/startups/l/bangalore-urban/saas', 'https://www.f6s.com/companies/saas/india/karnataka/bangalore/co', 'https://www.sharpquest.com/services/b2b-saas-development-company/Bangalore-India']
+2025-12-02 17:02:07,776 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas due to a request error: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 17:02:09,983 - ERROR - Failed to scrape https://www.sharpquest.com/services/b2b-saas-development-company/Bangalore-India due to a request error: HTTPSConnectionPool(host='www.sharpquest.com', port=443): Max retries exceeded with url: /services/b2b-saas-development-company/Bangalore-India (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)')))
+2025-12-02 17:02:09,984 - INFO - Created 1 chunks from the scraped content.
+2025-12-02 17:02:10,646 - INFO - Agent execution complete. Output received.
+2025-12-02 17:05:52,883 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 17:05:52,884 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 17:05:52,884 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 17:05:52,885 - INFO - ChatPromptTemplate initialized with email enrichment workflow.
+2025-12-02 17:05:52,923 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 17:05:52,923 - INFO - GoogleSearchTool initialized.
+2025-12-02 17:05:52,926 - INFO - WebIngestTool initialized.
+2025-12-02 17:05:52,926 - INFO - VectorQueryTool initialized.
+2025-12-02 17:05:52,926 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 17:05:52,926 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 17:05:52,926 - INFO - ContactEnrichmentTool initialized
+2025-12-02 17:05:52,926 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'email_finder', 'contact_enrichment']
+2025-12-02 17:05:52,927 - INFO - ConversationSummaryBufferMemory configured.
+2025-12-02 17:05:52,945 - INFO - Agent created using create_tool_calling_agent.
+2025-12-02 17:05:52,945 - INFO - AgentExecutor initialized with email enrichment capabilities.
+2025-12-02 17:05:52,945 - INFO - Agent executor instance created successfully.
+2025-12-02 17:06:02,256 - INFO - Invoking the agent executor.
+2025-12-02 17:06:03,902 - INFO - Executing Google search with query: 'B2B SaaS companies in Bangalore' and max_results: 5
+2025-12-02 17:06:06,729 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 17:06:06,731 - INFO - Executing Google search with query: 'SaaS startups Bangalore' and max_results: 5
+2025-12-02 17:06:13,796 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 17:06:13,798 - INFO - Executing Google search with query: 'top SaaS companies Bangalore' and max_results: 5
+2025-12-02 17:06:16,355 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 17:06:17,951 - INFO - Starting web ingestion for 8 URLs: ['https://wellfound.com/startups/l/bangalore-urban/saas', 'https://www.f6s.com/companies/saas/india/karnataka/bangalore/co', 'https://in.linkedin.com/jobs/saas-based-product-company-jobs-greater-bengaluru-area', 'https://growfusely.com/bangalore/', 'https://www.sharpquest.com/services/b2b-saas-development-company/Bangalore-India', 'https://zenkins.com/insights/saas-product-development-companies-in-bangalore/', 'https://www.frugalscientific.com/post/saas-product-development-companies-bangalore', 'https://familystuff.in/bengaluru-b2b-saas-seo-companies/']
+2025-12-02 17:06:18,197 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas due to a request error: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 17:06:22,089 - ERROR - Failed to scrape https://www.sharpquest.com/services/b2b-saas-development-company/Bangalore-India due to a request error: HTTPSConnectionPool(host='www.sharpquest.com', port=443): Max retries exceeded with url: /services/b2b-saas-development-company/Bangalore-India (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)')))
+2025-12-02 17:06:32,371 - INFO - Created 94 chunks from the scraped content.
+2025-12-02 17:06:37,005 - INFO - Loading faiss with AVX512 support.
+2025-12-02 17:06:37,006 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-02 17:06:37,006 - INFO - Loading faiss with AVX2 support.
+2025-12-02 17:06:37,071 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 17:06:37,085 - INFO - Successfully ingested and stored 94 chunks.
+2025-12-02 17:06:38,170 - INFO - Executing vector query: 'List of B2B SaaS companies in Bangalore, their website and industry.' with top_k: 10
+2025-12-02 17:06:38,578 - INFO - Successfully retrieved 10 relevant documents.
+2025-12-02 17:06:39,706 - INFO - Enriching contact data for domain: zenkins.com
+2025-12-02 17:06:39,706 - INFO - Searching for emails at domain: zenkins.com
+2025-12-02 17:06:41,037 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:41,041 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:41,042 - INFO - Enriching contact data for domain: f6s.com
+2025-12-02 17:06:41,042 - INFO - Searching for emails at domain: f6s.com
+2025-12-02 17:06:42,295 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:42,295 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:42,298 - INFO - Enriching contact data for domain: sharpquest.com
+2025-12-02 17:06:42,298 - INFO - Searching for emails at domain: sharpquest.com
+2025-12-02 17:06:42,979 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:42,980 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:42,982 - INFO - Enriching contact data for domain: growfusely.com
+2025-12-02 17:06:42,983 - INFO - Searching for emails at domain: growfusely.com
+2025-12-02 17:06:44,313 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:44,313 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:06:44,314 - INFO - Enriching contact data for domain: familystuff.in
+2025-12-02 17:06:44,314 - INFO - Searching for emails at domain: familystuff.in
+2025-12-02 17:06:44,934 - INFO - Found 0 emails for familystuff.in
+2025-12-02 17:06:46,768 - INFO - Agent execution complete. Output received.
+2025-12-02 17:15:15,081 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 17:15:15,081 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 17:15:15,081 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 17:15:15,082 - INFO - ChatPromptTemplate initialized with email enrichment workflow.
+2025-12-02 17:15:15,119 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 17:15:15,119 - INFO - GoogleSearchTool initialized.
+2025-12-02 17:15:15,120 - INFO - WebIngestTool initialized.
+2025-12-02 17:15:15,122 - INFO - VectorQueryTool initialized.
+2025-12-02 17:15:15,122 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 17:15:15,122 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 17:15:15,122 - INFO - ContactEnrichmentTool initialized
+2025-12-02 17:15:15,122 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'email_finder', 'contact_enrichment']
+2025-12-02 17:15:15,122 - INFO - ConversationSummaryBufferMemory configured.
+2025-12-02 17:15:15,139 - INFO - Agent created using create_tool_calling_agent.
+2025-12-02 17:15:15,140 - INFO - AgentExecutor initialized with email enrichment capabilities.
+2025-12-02 17:15:15,140 - INFO - Agent executor instance created successfully.
+2025-12-02 17:15:17,491 - INFO - Invoking the agent executor.
+2025-12-02 17:15:18,875 - INFO - Executing Google search with query: 'B2B SaaS companies in Bangalore' and max_results: 5
+2025-12-02 17:15:19,218 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 17:15:19,220 - INFO - Executing Google search with query: 'SaaS startups Bangalore' and max_results: 5
+2025-12-02 17:15:19,317 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 17:15:19,318 - INFO - Executing Google search with query: 'top SaaS companies Bangalore' and max_results: 5
+2025-12-02 17:15:19,492 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 17:15:21,515 - INFO - Starting web ingestion for 8 URLs: ['https://wellfound.com/startups/l/bangalore-urban/saas', 'https://www.f6s.com/companies/saas/india/karnataka/bangalore/co', 'https://in.linkedin.com/jobs/saas-based-product-company-jobs-greater-bengaluru-area', 'https://growfusely.com/bangalore/', 'https://www.sharpquest.com/services/b2b-saas-development-company/Bangalore-India', 'https://zenkins.com/insights/saas-product-development-companies-in-bangalore/', 'https://www.frugalscientific.com/post/saas-product-development-companies-bangalore', 'https://familystuff.in/bengaluru-b2b-saas-seo-companies/']
+2025-12-02 17:15:21,784 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas due to a request error: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 17:15:25,830 - ERROR - Failed to scrape https://www.sharpquest.com/services/b2b-saas-development-company/Bangalore-India due to a request error: HTTPSConnectionPool(host='www.sharpquest.com', port=443): Max retries exceeded with url: /services/b2b-saas-development-company/Bangalore-India (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)')))
+2025-12-02 17:15:31,343 - INFO - Created 94 chunks from the scraped content.
+2025-12-02 17:15:35,741 - INFO - Loading faiss with AVX512 support.
+2025-12-02 17:15:35,741 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-02 17:15:35,741 - INFO - Loading faiss with AVX2 support.
+2025-12-02 17:15:35,801 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 17:15:35,815 - INFO - Successfully ingested and stored 94 chunks.
+2025-12-02 17:15:36,988 - INFO - Executing vector query: 'List of B2B SaaS companies in Bangalore, their website, and industry.' with top_k: 10
+2025-12-02 17:15:37,314 - INFO - Successfully retrieved 10 relevant documents.
+2025-12-02 17:15:38,574 - INFO - Enriching contact data for domain: zenkins.com
+2025-12-02 17:15:38,574 - INFO - Searching for emails at domain: zenkins.com
+2025-12-02 17:15:39,362 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:39,365 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:39,369 - INFO - Enriching contact data for domain: f6s.com
+2025-12-02 17:15:39,369 - INFO - Searching for emails at domain: f6s.com
+2025-12-02 17:15:40,833 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:40,833 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:40,834 - INFO - Enriching contact data for domain: sharpquest.com
+2025-12-02 17:15:40,834 - INFO - Searching for emails at domain: sharpquest.com
+2025-12-02 17:15:41,613 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:41,613 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:41,614 - INFO - Enriching contact data for domain: familystuff.in
+2025-12-02 17:15:41,614 - INFO - Searching for emails at domain: familystuff.in
+2025-12-02 17:15:42,636 - INFO - Found 0 emails for familystuff.in
+2025-12-02 17:15:42,637 - INFO - Enriching contact data for domain: growfusely.com
+2025-12-02 17:15:42,637 - INFO - Searching for emails at domain: growfusely.com
+2025-12-02 17:15:44,278 - ERROR - Error in EmailFinderTool: 'NoneType' object has no attribute 'lower'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 145, in _run
+    result = self._find_emails_by_domain(domain)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 193, in _find_emails_by_domain
+    emails = self._prioritize_emails(emails)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 342, in _prioritize_emails
+    return sorted(emails, key=sort_key, reverse=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\tools\EmailFinderTool.py", line 336, in sort_key
+    seniority_score = seniority_order.get(email.get("seniority", "").lower(), 1)
+AttributeError: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:44,278 - WARNING - Email finder returned error: 'NoneType' object has no attribute 'lower'
+2025-12-02 17:15:45,810 - INFO - Agent execution complete. Output received.
+2025-12-02 18:13:06,320 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 18:13:06,322 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 18:13:06,322 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 18:13:06,322 - INFO - ChatPromptTemplate initialized with email enrichment workflow.
+2025-12-02 18:13:06,361 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 18:13:06,362 - INFO - GoogleSearchTool initialized.
+2025-12-02 18:13:06,365 - INFO - WebIngestTool initialized.
+2025-12-02 18:13:06,365 - INFO - VectorQueryTool initialized.
+2025-12-02 18:13:06,367 - INFO - CompanyExtractorTool initialized
+2025-12-02 18:13:06,368 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:13:06,368 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:13:06,368 - INFO - ContactEnrichmentTool initialized
+2025-12-02 18:13:06,368 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 18:13:06,369 - INFO - ConversationSummaryBufferMemory configured.
+2025-12-02 18:13:06,389 - INFO - Agent created using create_tool_calling_agent.
+2025-12-02 18:13:06,390 - INFO - AgentExecutor initialized with email enrichment capabilities.
+2025-12-02 18:13:06,390 - INFO - Agent executor instance created successfully.
+2025-12-02 18:13:13,149 - INFO - Invoking the agent executor.
+2025-12-02 18:13:14,594 - INFO - Executing Google search with query: 'B2B SaaS companies Bangalore' and max_results: 5
+2025-12-02 18:13:18,290 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 18:13:19,706 - INFO - Starting web ingestion for 3 URLs: ['https://wellfound.com/startups/l/bangalore-urban/saas', 'https://www.f6s.com/companies/saas/india/karnataka/bangalore/co', 'https://in.linkedin.com/jobs/saas-based-product-company-jobs-greater-bengaluru-area']
+2025-12-02 18:13:20,098 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas due to a request error: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 18:13:22,138 - INFO - Created 6 chunks from the scraped content.
+2025-12-02 18:13:22,683 - INFO - Loading faiss with AVX512 support.
+2025-12-02 18:13:22,683 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-02 18:13:22,683 - INFO - Loading faiss with AVX2 support.
+2025-12-02 18:13:22,758 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 18:13:22,769 - INFO - Successfully ingested and stored 6 chunks.
+2025-12-02 18:13:24,622 - INFO - Extracting companies from content (443 chars)
+2025-12-02 18:13:29,333 - INFO - Extracted 10 companies
+2025-12-02 18:13:31,942 - INFO - Agent execution complete. Output received.
+2025-12-02 18:16:22,420 - INFO - Invoking the agent executor.
+2025-12-02 18:16:24,354 - INFO - Executing Google search with query: 'fintech companies in Bangalore' and max_results: 10
+2025-12-02 18:16:25,679 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 18:16:26,805 - INFO - Agent execution complete. Output received.
+2025-12-02 18:16:49,865 - INFO - Invoking the agent executor.
+2025-12-02 18:16:52,420 - INFO - Agent execution complete. Output received.
+2025-12-02 18:17:48,140 - INFO - Invoking the agent executor.
+2025-12-02 18:18:05,257 - INFO - Agent execution complete. Output received.
+2025-12-02 18:18:21,441 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 18:18:21,442 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 18:18:21,442 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 18:18:21,442 - INFO - ChatPromptTemplate initialized with email enrichment workflow.
+2025-12-02 18:18:21,475 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 18:18:21,475 - INFO - GoogleSearchTool initialized.
+2025-12-02 18:18:21,478 - INFO - WebIngestTool initialized.
+2025-12-02 18:18:21,478 - INFO - VectorQueryTool initialized.
+2025-12-02 18:18:21,479 - INFO - CompanyExtractorTool initialized
+2025-12-02 18:18:21,479 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:18:21,479 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:18:21,479 - INFO - ContactEnrichmentTool initialized
+2025-12-02 18:18:21,479 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 18:18:21,481 - INFO - ConversationSummaryBufferMemory configured.
+2025-12-02 18:18:21,499 - INFO - Agent created using create_tool_calling_agent.
+2025-12-02 18:18:21,499 - INFO - AgentExecutor initialized with email enrichment capabilities.
+2025-12-02 18:18:21,499 - INFO - Agent executor instance created successfully.
+2025-12-02 18:18:40,006 - INFO - Invoking the agent executor.
+2025-12-02 18:19:04,974 - INFO - Agent execution complete. Output received.
+2025-12-02 18:26:10,355 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 18:26:10,357 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 18:26:10,357 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 18:26:10,357 - INFO - ReAct prompt template initialized.
+2025-12-02 18:26:10,416 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 18:26:10,416 - INFO - GoogleSearchTool initialized.
+2025-12-02 18:26:10,419 - INFO - WebIngestTool initialized.
+2025-12-02 18:26:10,420 - INFO - VectorQueryTool initialized.
+2025-12-02 18:26:10,422 - INFO - CompanyExtractorTool initialized
+2025-12-02 18:26:10,423 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:26:10,423 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:26:10,423 - INFO - ContactEnrichmentTool initialized
+2025-12-02 18:26:10,423 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 18:26:10,425 - INFO - Agent created using create_react_agent.
+2025-12-02 18:26:10,425 - INFO - AgentExecutor initialized with ReAct agent.
+2025-12-02 18:26:10,425 - INFO - Agent executor instance created successfully.
+2025-12-02 18:27:13,901 - INFO - Invoking the agent executor.
+2025-12-02 18:27:15,182 - INFO - Executing Google search with query: '{"query": "midsize fintech companies in bangalore"}' and max_results: 10
+2025-12-02 18:27:18,054 - INFO - Successfully retrieved 9 organic results.
+2025-12-02 18:27:19,409 - INFO - Executing Google search with query: '{"query": "Razorpay domain"}' and max_results: 10
+2025-12-02 18:27:26,950 - INFO - Successfully retrieved 5 organic results.
+2025-12-02 18:27:28,533 - INFO - Executing Google search with query: '{"query": "Razorpay website"}' and max_results: 10
+2025-12-02 18:27:29,674 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 18:27:35,272 - INFO - Enriching contact data for domain: {"domain": "razorpay.com", "company_name": "Razorpay"}
+2025-12-02 18:27:35,272 - INFO - Searching for emails at domain: {"domain": "razorpay.com", "company_name": "Razorpay"}
+2025-12-02 18:27:35,984 - INFO - Found 0 emails for {"domain": "razorpay.com", "company_name": "Razorpay"}
+2025-12-02 18:56:47,840 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 18:56:47,841 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 18:56:47,841 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 18:56:47,842 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 18:56:47,917 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 18:56:47,917 - INFO - GoogleSearchTool initialized.
+2025-12-02 18:56:47,920 - INFO - WebIngestTool initialized.
+2025-12-02 18:56:47,922 - INFO - VectorQueryTool initialized.
+2025-12-02 18:56:47,927 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 18:56:47,928 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:56:47,928 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 18:56:47,928 - INFO - ContactEnrichmentTool initialized
+2025-12-02 18:56:47,929 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 18:56:47,933 - INFO - Agent created using create_react_agent with integrated scraping workflow.
+2025-12-02 18:56:47,934 - INFO - Agent instance created successfully.
+2025-12-02 18:57:57,457 - INFO - Invoking the agent.
+2025-12-02 18:58:47,255 - INFO - Invoking the agent.
+2025-12-02 19:02:52,126 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:02:52,126 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:02:52,126 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:02:52,126 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 19:02:52,165 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:02:52,165 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:02:52,167 - INFO - WebIngestTool initialized.
+2025-12-02 19:02:52,168 - INFO - VectorQueryTool initialized.
+2025-12-02 19:02:52,170 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:02:52,170 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:02:52,170 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:02:52,170 - INFO - ContactEnrichmentTool initialized
+2025-12-02 19:02:52,170 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 19:02:52,173 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:02:52,173 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:03:02,491 - INFO - Invoking the agent.
+2025-12-02 19:03:04,628 - INFO - Executing Google search with query: '{"query": "top B2B SaaS companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:03:07,766 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:08:09,130 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:08:09,131 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:08:09,131 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:08:09,131 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 19:08:09,177 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:08:09,178 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:08:09,181 - INFO - WebIngestTool initialized.
+2025-12-02 19:08:09,182 - INFO - VectorQueryTool initialized.
+2025-12-02 19:08:09,184 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:08:09,184 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:08:09,184 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:08:09,185 - INFO - ContactEnrichmentTool initialized
+2025-12-02 19:08:09,185 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 19:08:09,188 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:08:09,189 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:08:12,870 - INFO - Invoking the agent.
+2025-12-02 19:08:14,926 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:08:16,420 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:10:06,676 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:10:06,677 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:10:06,677 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:10:06,678 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 19:10:06,740 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:10:06,740 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:10:06,744 - INFO - WebIngestTool initialized.
+2025-12-02 19:10:06,744 - INFO - VectorQueryTool initialized.
+2025-12-02 19:10:06,747 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:10:06,747 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:10:06,748 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:10:06,748 - INFO - ContactEnrichmentTool initialized
+2025-12-02 19:10:06,748 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 19:10:06,751 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:10:06,751 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:10:23,228 - INFO - Invoking the agent.
+2025-12-02 19:10:24,981 - INFO - Executing Google search with query: '{"query": "top B2B SaaS companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:10:25,175 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:11:55,354 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:11:55,354 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:11:55,355 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:11:55,355 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 19:11:55,413 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:11:55,413 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:11:55,416 - INFO - WebIngestTool initialized.
+2025-12-02 19:11:55,416 - INFO - VectorQueryTool initialized.
+2025-12-02 19:11:55,419 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:11:55,419 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:11:55,419 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:11:55,419 - INFO - ContactEnrichmentTool initialized
+2025-12-02 19:11:55,419 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 19:11:55,422 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:11:55,422 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:11:58,319 - INFO - Invoking the agent.
+2025-12-02 19:11:59,918 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:12:00,168 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:12:02,074 - INFO - Processing 5 URLs for company extraction
+2025-12-02 19:12:02,074 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:12:03,683 - INFO - Successfully scraped 14419 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:12:10,239 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:12:10,239 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:12:10,999 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:12:14,604 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:12:14,604 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:12:16,472 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:12:17,937 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:12:17,937 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 19:12:18,391 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 19:12:18,395 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 19:12:18,677 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 19:13:22,345 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:13:22,345 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:13:22,346 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:13:22,346 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 19:13:22,369 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:13:22,369 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:13:22,370 - INFO - WebIngestTool initialized.
+2025-12-02 19:13:22,370 - INFO - VectorQueryTool initialized.
+2025-12-02 19:13:22,374 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:13:22,374 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:13:22,374 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:13:22,374 - INFO - ContactEnrichmentTool initialized
+2025-12-02 19:13:22,374 - INFO - Tools successfully initialized: ['google_search', 'web_ingest', 'vector_query', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 19:13:22,376 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:13:22,376 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:13:23,494 - INFO - Invoking the agent.
+2025-12-02 19:13:25,343 - INFO - Executing Google search with query: '{"query": "top B2B SaaS companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:13:25,572 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:13:26,756 - INFO - Processing 3 URLs for company extraction
+2025-12-02 19:13:26,756 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 19:13:27,000 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 19:13:27,002 - INFO - Scraping URL: https://www.f6s.com/companies/saas/india/karnataka/bangalore/co
+2025-12-02 19:13:27,466 - ERROR - Failed to scrape https://www.f6s.com/companies/saas/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/saas/india/karnataka/bangalore/co
+2025-12-02 19:13:27,468 - INFO - Scraping URL: https://familystuff.in/bengaluru-b2b-saas-seo-companies/
+2025-12-02 19:13:27,851 - INFO - Successfully scraped 21931 characters from https://familystuff.in/bengaluru-b2b-saas-seo-companies/
+2025-12-02 19:13:30,284 - INFO - Extracted 4 companies from https://familystuff.in/bengaluru-b2b-saas-seo-companies/
+2025-12-02 19:13:30,284 - INFO - Total: 4 unique companies from 1 URLs (2 failed)
+2025-12-02 19:13:31,569 - INFO - Executing Google search with query: '{"query": "top B2B SaaS companies Bangalore India list", "max_results": 5}' and max_results: 10
+2025-12-02 19:13:33,862 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:13:35,066 - INFO - Processing 3 URLs for company extraction
+2025-12-02 19:13:35,066 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 19:13:35,265 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 19:13:35,267 - INFO - Scraping URL: https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co
+2025-12-02 19:13:35,746 - ERROR - Failed to scrape https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co
+2025-12-02 19:13:35,748 - INFO - Scraping URL: https://getlatka.com/companies/countries/india/cities/bengaluru-north
+2025-12-02 19:13:39,186 - ERROR - Failed to scrape https://getlatka.com/companies/countries/india/cities/bengaluru-north: 403 Client Error: Forbidden for url: https://getlatka.com/companies/countries/india/cities/bengaluru-north
+2025-12-02 19:13:39,187 - INFO - Total: 0 unique companies from 0 URLs (3 failed)
+2025-12-02 19:13:40,706 - INFO - Executing Google search with query: '{"query": "blog post \"B2B SaaS companies in Bangalore\" list", "max_results": 5}' and max_results: 10
+2025-12-02 19:13:44,355 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:14:41,761 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:14:41,762 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:14:41,762 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:14:41,762 - INFO - ReAct prompt template initialized with 3-step workflow (scraping built into company_extractor).
+2025-12-02 19:14:41,786 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:14:41,786 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:14:41,788 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:14:41,788 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:14:41,788 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:14:41,788 - INFO - ContactEnrichmentTool initialized
+2025-12-02 19:14:41,788 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder', 'contact_enrichment']
+2025-12-02 19:14:41,790 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:14:41,790 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:14:42,810 - INFO - Invoking the agent.
+2025-12-02 19:14:46,100 - INFO - Executing Google search with query: '{"query": "top mid-size fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:14:49,742 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:14:51,704 - INFO - Processing 5 URLs for company extraction
+2025-12-02 19:14:51,704 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:14:52,056 - INFO - Successfully scraped 14419 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:14:57,910 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:14:57,910 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:14:58,506 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:15:05,718 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:15:05,719 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:15:06,878 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:15:09,018 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:15:09,018 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 19:15:09,655 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 19:15:09,656 - INFO - Scraping URL: https://marketinghack4u.com/fintech-companies-in-bangalore/
+2025-12-02 19:15:10,593 - INFO - Successfully scraped 24547 characters from https://marketinghack4u.com/fintech-companies-in-bangalore/
+2025-12-02 19:15:13,516 - INFO - Extracted 8 companies from https://marketinghack4u.com/fintech-companies-in-bangalore/
+2025-12-02 19:15:13,516 - INFO - Total: 5 unique companies from 4 URLs (1 failed)
+2025-12-02 19:15:14,733 - INFO - Enriching contact data for domain: {"domain": "visa.com", "company_name": "Visa"}
+2025-12-02 19:15:14,734 - INFO - Searching for emails at domain: {"domain": "visa.com", "company_name": "Visa"}
+2025-12-02 19:15:16,034 - INFO - Found 0 emails for {"domain": "visa.com", "company_name": "Visa"}
+2025-12-02 19:15:16,981 - INFO - Enriching contact data for domain: {"domain": "m2pfintech.com", "company_name": "M2P Fintech"}
+2025-12-02 19:15:16,982 - INFO - Searching for emails at domain: {"domain": "m2pfintech.com", "company_name": "M2P Fintech"}
+2025-12-02 19:15:17,679 - INFO - Found 0 emails for {"domain": "m2pfintech.com", "company_name": "M2P Fintech"}
+2025-12-02 19:15:18,626 - INFO - Enriching contact data for domain: {"domain": "decentro.tech", "company_name": "Decentro"}
+2025-12-02 19:15:18,626 - INFO - Searching for emails at domain: {"domain": "decentro.tech", "company_name": "Decentro"}
+2025-12-02 19:15:19,304 - INFO - Found 0 emails for {"domain": "decentro.tech", "company_name": "Decentro"}
+2025-12-02 19:15:20,237 - INFO - Enriching contact data for domain: {"domain": "i-exceed.com", "company_name": "i-exceed Technology Solutions Private Limited"}
+2025-12-02 19:15:20,237 - INFO - Searching for emails at domain: {"domain": "i-exceed.com", "company_name": "i-exceed Technology Solutions Private Limited"}
+2025-12-02 19:15:21,487 - INFO - Found 0 emails for {"domain": "i-exceed.com", "company_name": "i-exceed Technology Solutions Private Limited"}
+2025-12-02 19:15:22,512 - INFO - Enriching contact data for domain: {"domain": "leapfinance.com", "company_name": "LeapFinance"}
+2025-12-02 19:15:22,513 - INFO - Searching for emails at domain: {"domain": "leapfinance.com", "company_name": "LeapFinance"}
+2025-12-02 19:15:23,106 - INFO - Found 0 emails for {"domain": "leapfinance.com", "company_name": "LeapFinance"}
+2025-12-02 19:15:26,146 - INFO - Agent execution complete. Output received.
+2025-12-02 19:31:19,802 - INFO - Application started. Initializing lead generation agent.
+2025-12-02 19:31:19,802 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 19:31:19,802 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 19:31:19,802 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 19:31:19,859 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 19:31:19,859 - INFO - GoogleSearchTool initialized.
+2025-12-02 19:31:19,862 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 19:31:19,863 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 19:31:19,863 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 19:31:19,866 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 19:31:19,867 - INFO - AgentExecutor instance created successfully.
+2025-12-02 19:31:45,171 - INFO - Invoking the agent.
+2025-12-02 19:31:46,974 - INFO - Executing Google search with query: '{"query": "top fintech startups Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:31:48,613 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:31:50,341 - INFO - Processing 6 URLs for company extraction
+2025-12-02 19:31:50,341 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:31:50,989 - INFO - Successfully scraped 14419 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:31:55,716 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:31:55,717 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:31:56,596 - INFO - Successfully scraped 6067 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:00,379 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:00,379 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore/fintech-2?page=2
+2025-12-02 19:32:00,674 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore/fintech-2?page=2
+2025-12-02 19:32:00,675 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 19:32:01,104 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 19:32:01,105 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 19:32:02,124 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 19:32:04,598 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 19:32:04,598 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:32:05,892 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:32:07,988 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:32:07,988 - INFO - Total: 2 unique companies from 4 URLs (2 failed)
+2025-12-02 19:32:10,460 - INFO - Executing Google search with query: '{"query": "mid-size fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 19:32:11,367 - WARNING - No organic results found for query: '{"query": "mid-size fintech companies Bangalore", "max_results": 5}'.
+2025-12-02 19:32:13,638 - INFO - Processing 2 URLs for company extraction
+2025-12-02 19:32:13,638 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:32:14,131 - INFO - Successfully scraped 14419 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:32:18,740 - INFO - Extracted 15 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:32:18,740 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:19,206 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:22,428 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:22,428 - INFO - Total: 1 unique companies from 2 URLs (0 failed)
+2025-12-02 19:32:24,422 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 10}' and max_results: 10
+2025-12-02 19:32:26,034 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 19:32:28,132 - INFO - Processing 5 URLs for company extraction
+2025-12-02 19:32:28,132 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:28,708 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:32,056 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 19:32:32,056 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:32:32,489 - INFO - Successfully scraped 14419 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:32:37,481 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 19:32:37,481 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-02 19:32:39,082 - INFO - Successfully scraped 4916 characters from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-02 19:32:41,155 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-02 19:32:41,155 - INFO - Scraping URL: https://www.leadsquared.com/industries/finance/fintech-companies-in-india/
+2025-12-02 19:32:41,642 - ERROR - Failed to scrape https://www.leadsquared.com/industries/finance/fintech-companies-in-india/: 403 Client Error: Forbidden for url: https://www.leadsquared.com/industries/finance/fintech-companies-in-india/
+2025-12-02 19:32:41,644 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:32:42,997 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:32:44,504 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 19:32:44,504 - INFO - Total: 1 unique companies from 4 URLs (1 failed)
+2025-12-02 19:32:47,038 - INFO - Searching for emails at domain: sensibull.com
+2025-12-02 19:32:48,505 - INFO - Found 9 emails for sensibull.com
+2025-12-02 19:32:50,078 - INFO - Searching for emails at domain: smallcase.com
+2025-12-02 19:32:50,997 - INFO - Found 10 emails for smallcase.com
+2025-12-02 19:32:52,223 - INFO - Searching for emails at domain: decentro.tech
+2025-12-02 19:32:53,499 - INFO - Found 10 emails for decentro.tech
+2025-12-02 19:32:57,704 - INFO - Agent execution complete. Output received.
+2025-12-02 20:24:53,016 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 20:24:53,020 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 20:24:53,034 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 20:24:53,241 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 20:24:53,242 - INFO - GoogleSearchTool initialized.
+2025-12-02 20:24:53,247 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 20:24:53,248 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 20:24:53,248 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 20:24:53,290 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 20:25:09,416 - INFO - Received message: hey
+2025-12-02 20:25:13,422 - ERROR - Error running agent: GoogleSearchTool does not support async execution yet.
+2025-12-02 20:25:34,362 - INFO - Client disconnected
+2025-12-02 20:27:52,305 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 20:27:52,307 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 20:27:52,307 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 20:27:52,361 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 20:27:52,362 - INFO - GoogleSearchTool initialized.
+2025-12-02 20:27:52,366 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 20:27:52,366 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 20:27:52,366 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 20:27:52,371 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 20:27:58,798 - INFO - Received message: hey
+2025-12-02 20:29:17,933 - INFO - Received message: give me 3 mid size edtech companies in bangalore. be cautious about the number max results u give for each tool. be frugal about the tool calls
+2025-12-02 20:29:19,263 - ERROR - Error running agent: GoogleSearchTool does not support async execution yet.
+2025-12-02 20:30:07,651 - INFO - Client disconnected
+2025-12-02 20:38:49,736 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 20:38:49,737 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 20:38:49,737 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 20:38:49,767 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 20:38:49,768 - INFO - GoogleSearchTool initialized.
+2025-12-02 20:38:49,772 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 20:38:49,772 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 20:38:49,772 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 20:38:49,775 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 20:38:57,280 - INFO - Received message: hey
+2025-12-02 20:38:58,697 - INFO - Executing Google search with query: '{"query": "top B2B companies list", "max_results": 3}' and max_results: 10
+2025-12-02 20:39:01,728 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 20:39:03,601 - INFO - Processing 3 URLs for company extraction
+2025-12-02 20:39:03,602 - INFO - Scraping URL: https://findbestfirms.com/b2b-companies-list
+2025-12-02 20:39:07,869 - INFO - Successfully scraped 21348 characters from https://findbestfirms.com/b2b-companies-list
+2025-12-02 20:39:10,258 - INFO - Extracted 4 companies from https://findbestfirms.com/b2b-companies-list
+2025-12-02 20:39:10,258 - INFO - Scraping URL: https://funnl.ai/top-15-b2b-companies-in-2023/
+2025-12-02 20:39:12,027 - INFO - Successfully scraped 10715 characters from https://funnl.ai/top-15-b2b-companies-in-2023/
+2025-12-02 20:39:15,576 - INFO - Extracted 10 companies from https://funnl.ai/top-15-b2b-companies-in-2023/
+2025-12-02 20:39:15,576 - INFO - Scraping URL: https://www.wrk.com/blog/b2b-companies-to-watch
+2025-12-02 20:39:16,600 - INFO - Successfully scraped 16061 characters from https://www.wrk.com/blog/b2b-companies-to-watch
+2025-12-02 20:39:20,183 - INFO - Extracted 10 companies from https://www.wrk.com/blog/b2b-companies-to-watch
+2025-12-02 20:39:20,183 - INFO - Total: 11 unique companies from 3 URLs (0 failed)
+2025-12-02 20:44:48,490 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 20:44:48,491 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 20:44:48,491 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 20:44:48,606 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 20:44:48,610 - INFO - GoogleSearchTool initialized.
+2025-12-02 20:44:48,637 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 20:44:48,637 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 20:44:48,646 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 20:44:48,672 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 20:45:26,337 - INFO - Received message: find me leads for 3 midsize edtech companies in banglore. I want the names and email ids of key decision makers in those companies.
+2025-12-02 20:45:29,340 - INFO - Executing Google search with query: '{"query": "top midsize edtech companies Bangalore OR best edtech startups Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 20:45:31,221 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 20:45:33,136 - INFO - Processing 5 URLs for company extraction
+2025-12-02 20:45:33,136 - INFO - Scraping URL: https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 20:45:34,003 - INFO - Successfully scraped 5490 characters from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 20:45:37,557 - INFO - Extracted 13 companies from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 20:45:37,557 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore/edtech-2
+2025-12-02 20:45:37,947 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore/edtech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore/edtech-2
+2025-12-02 20:45:37,948 - INFO - Scraping URL: https://18startup.com/startups/edtech-startups-bangalore
+2025-12-02 20:45:38,498 - INFO - Successfully scraped 14985 characters from https://18startup.com/startups/edtech-startups-bangalore
+2025-12-02 20:45:42,654 - INFO - Extracted 10 companies from https://18startup.com/startups/edtech-startups-bangalore
+2025-12-02 20:45:42,654 - INFO - Scraping URL: https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 20:45:43,155 - INFO - Successfully scraped 5780 characters from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 20:45:47,471 - INFO - Extracted 15 companies from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 20:45:47,471 - INFO - Scraping URL: https://www.naukri.com/e-learning-edtech-companies-in-bengaluru-ind134l97
+2025-12-02 20:45:48,188 - INFO - Successfully scraped 0 characters from https://www.naukri.com/e-learning-edtech-companies-in-bengaluru-ind134l97
+2025-12-02 20:45:48,198 - INFO - Total: 1 unique companies from 3 URLs (2 failed)
+2025-12-02 20:45:49,643 - INFO - Processing 4 URLs for company extraction
+2025-12-02 20:45:49,643 - INFO - Scraping URL: https://www.leadsquared.com/industries/edtech/edtech-companies-in-india/
+2025-12-02 20:45:49,957 - ERROR - Failed to scrape https://www.leadsquared.com/industries/edtech/edtech-companies-in-india/: 403 Client Error: Forbidden for url: https://www.leadsquared.com/industries/edtech/edtech-companies-in-india/
+2025-12-02 20:45:49,959 - INFO - Scraping URL: https://internshala.com/edtech-companies/bangalore/
+2025-12-02 20:45:51,893 - INFO - Successfully scraped 6207 characters from https://internshala.com/edtech-companies/bangalore/
+2025-12-02 20:45:53,876 - INFO - Extracted 11 companies from https://internshala.com/edtech-companies/bangalore/
+2025-12-02 20:45:53,877 - INFO - Scraping URL: https://www.edtechstartups.org/location/Bangalore/
+2025-12-02 20:45:55,671 - INFO - Successfully scraped 2363 characters from https://www.edtechstartups.org/location/Bangalore/
+2025-12-02 20:45:59,143 - INFO - Extracted 11 companies from https://www.edtechstartups.org/location/Bangalore/
+2025-12-02 20:45:59,143 - INFO - Scraping URL: https://covrzy.com/blog/list-of-top-edtech-companies-in-india
+2025-12-02 20:46:00,337 - INFO - Successfully scraped 22776 characters from https://covrzy.com/blog/list-of-top-edtech-companies-in-india
+2025-12-02 20:46:02,511 - INFO - Extracted 9 companies from https://covrzy.com/blog/list-of-top-edtech-companies-in-india
+2025-12-02 20:46:02,511 - INFO - Total: 10 unique companies from 3 URLs (1 failed)
+2025-12-02 20:46:04,964 - INFO - Searching for emails at domain: unacademy.com
+2025-12-02 20:46:06,413 - INFO - Found 10 emails for unacademy.com
+2025-12-02 20:46:07,706 - INFO - Searching for emails at domain: physicswallah.com
+2025-12-02 20:46:08,467 - INFO - Found 1 emails for physicswallah.com
+2025-12-02 20:46:09,599 - INFO - Searching for emails at domain: greatlearning.in
+2025-12-02 20:46:11,018 - INFO - Found 10 emails for greatlearning.in
+2025-12-02 20:46:12,490 - INFO - Searching for emails at domain: upgrad.com
+2025-12-02 20:46:13,773 - INFO - Found 10 emails for upgrad.com
+2025-12-02 21:08:30,783 - INFO - Client disconnected
+2025-12-02 21:10:11,068 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:10:11,092 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:10:11,157 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:10:11,400 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:10:11,404 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:10:11,427 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:10:11,430 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:10:11,430 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:10:11,495 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:10:46,287 - INFO - Received message: hi
+2025-12-02 21:11:38,484 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:11:38,484 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:11:38,484 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:11:38,530 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:11:38,531 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:11:38,535 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:11:38,535 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:11:38,535 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:11:38,538 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:11:40,236 - INFO - Received message: hi
+2025-12-02 21:11:42,547 - ERROR - Error running agent: An output parsing error occurred. In order to pass this error back to the agent and have it try again, pass `handle_parsing_errors=True` to the AgentExecutor. This is the error: Could not parse LLM output: `The user has provided a greeting. I need to understand what they want me to do. Since the prompt describes my role as a Lead Research Agent specialized in finding and enriching B2B company leads, I should ask for clarification on what kind of leads they are looking for.
+I need to ask the user for more information about the type of companies or industries they are interested in. This will help me to perform the correct search in Step 1.
+What kind of B2B companies are you looking for? Please specify the industry, location, or any other criteria.`
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-12-02 21:13:02,295 - INFO - Client disconnected
+2025-12-02 21:13:31,396 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:13:31,396 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:13:31,396 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:13:31,428 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:13:31,429 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:13:31,431 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:13:31,431 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:13:31,432 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:13:31,435 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:13:34,018 - INFO - Received message: hi
+2025-12-02 21:15:24,487 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:15:24,489 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:15:24,489 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:15:24,533 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:15:24,533 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:15:24,537 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:15:24,537 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:15:24,537 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:15:24,539 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:15:55,849 - INFO - Received message: find me 3 voice AI companies in bangalore
+2025-12-02 21:15:57,575 - INFO - Executing Google search with query: '{"query": "top voice AI companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 21:15:59,996 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:16:01,747 - INFO - Processing 3 URLs for company extraction
+2025-12-02 21:16:01,748 - INFO - Scraping URL: https://clutch.co/in/developers/artificial-intelligence/voice-recognition/bengaluru
+2025-12-02 21:16:02,095 - ERROR - Failed to scrape https://clutch.co/in/developers/artificial-intelligence/voice-recognition/bengaluru: 403 Client Error: Forbidden for url: https://clutch.co/in/developers/artificial-intelligence/voice-recognition/bengaluru
+2025-12-02 21:16:02,097 - INFO - Scraping URL: https://techbehemoths.com/companies/voice-and-speech-recognition/bangalore
+2025-12-02 21:16:04,190 - INFO - Successfully scraped 6374 characters from https://techbehemoths.com/companies/voice-and-speech-recognition/bangalore
+2025-12-02 21:16:08,629 - INFO - Extracted 10 companies from https://techbehemoths.com/companies/voice-and-speech-recognition/bangalore
+2025-12-02 21:16:08,629 - INFO - Scraping URL: https://tracxn.com/d/artificial-intelligence/ai-startups-in-voice-ai-in-apac/__s7thq7EI12tPI5Mmcnok_rFG6mJB6mH0oVbVQrrNmak/companies
+2025-12-02 21:16:09,996 - INFO - Successfully scraped 4766 characters from https://tracxn.com/d/artificial-intelligence/ai-startups-in-voice-ai-in-apac/__s7thq7EI12tPI5Mmcnok_rFG6mJB6mH0oVbVQrrNmak/companies
+2025-12-02 21:16:12,367 - INFO - Extracted 5 companies from https://tracxn.com/d/artificial-intelligence/ai-startups-in-voice-ai-in-apac/__s7thq7EI12tPI5Mmcnok_rFG6mJB6mH0oVbVQrrNmak/companies
+2025-12-02 21:16:12,367 - INFO - Total: 0 unique companies from 2 URLs (1 failed)
+2025-12-02 21:16:13,649 - INFO - Executing Google search with query: '{"query": "voice AI startups Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 21:16:15,595 - INFO - Successfully retrieved 9 organic results.
+2025-12-02 21:16:16,824 - INFO - Processing 3 URLs for company extraction
+2025-12-02 21:16:16,824 - INFO - Scraping URL: https://www.youtube.com/watch?v=9JxwcqTCSkg
+2025-12-02 21:16:17,892 - INFO - Successfully scraped 227 characters from https://www.youtube.com/watch?v=9JxwcqTCSkg
+2025-12-02 21:16:19,808 - INFO - Extracted 2 companies from https://www.youtube.com/watch?v=9JxwcqTCSkg
+2025-12-02 21:16:19,809 - INFO - Scraping URL: https://analyticsindiamag.com/ai-trends/these-7-indian-voice-ai-startups-are-getting-loud/
+2025-12-02 21:16:20,349 - INFO - Successfully scraped 7398 characters from https://analyticsindiamag.com/ai-trends/these-7-indian-voice-ai-startups-are-getting-loud/
+2025-12-02 21:16:23,182 - INFO - Extracted 7 companies from https://analyticsindiamag.com/ai-trends/these-7-indian-voice-ai-startups-are-getting-loud/
+2025-12-02 21:16:23,182 - INFO - Scraping URL: https://www.youtube.com/watch?v=2hcN-1OAik8
+2025-12-02 21:16:24,427 - INFO - Successfully scraped 248 characters from https://www.youtube.com/watch?v=2hcN-1OAik8
+2025-12-02 21:16:25,672 - INFO - Extracted 2 companies from https://www.youtube.com/watch?v=2hcN-1OAik8
+2025-12-02 21:16:25,672 - INFO - Total: 1 unique companies from 3 URLs (0 failed)
+2025-12-02 21:16:27,207 - INFO - Executing Google search with query: '{"query": "Smallest.ai domain", "max_results": 1}' and max_results: 10
+2025-12-02 21:16:30,305 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:16:31,523 - INFO - Executing Google search with query: '{"query": "Smallest.ai website", "max_results": 1}' and max_results: 10
+2025-12-02 21:16:33,822 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:16:35,088 - INFO - Executing Google search with query: '{"query": "Smallest.ai", "max_results": 3}' and max_results: 10
+2025-12-02 21:16:36,443 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:16:38,703 - INFO - Processing 1 URLs for company extraction
+2025-12-02 21:16:38,703 - INFO - Scraping URL: https://clutch.co/in/developers/artificial-intelligence/voice-recognition/bengaluru
+2025-12-02 21:16:38,944 - ERROR - Failed to scrape https://clutch.co/in/developers/artificial-intelligence/voice-recognition/bengaluru: 403 Client Error: Forbidden for url: https://clutch.co/in/developers/artificial-intelligence/voice-recognition/bengaluru
+2025-12-02 21:16:38,945 - INFO - Total: 0 unique companies from 0 URLs (1 failed)
+2025-12-02 21:16:41,694 - INFO - Searching for emails at domain: smallest.ai
+2025-12-02 21:16:43,218 - INFO - Found 9 emails for smallest.ai
+2025-12-02 21:16:44,304 - INFO - Searching for emails at domain: gnani.ai
+2025-12-02 21:16:45,627 - INFO - Found 10 emails for gnani.ai
+2025-12-02 21:16:46,940 - INFO - Searching for emails at domain: murf.ai
+2025-12-02 21:16:47,647 - INFO - Found 10 emails for murf.ai
+2025-12-02 21:16:49,069 - INFO - Searching for emails at domain: sarvam.ai
+2025-12-02 21:16:50,368 - INFO - Found 10 emails for sarvam.ai
+2025-12-02 21:16:51,566 - INFO - Searching for emails at domain: navanatech.com
+2025-12-02 21:16:52,373 - INFO - Found 0 emails for navanatech.com
+2025-12-02 21:16:53,761 - INFO - Searching for emails at domain: techgropse.com
+2025-12-02 21:16:55,155 - INFO - Found 10 emails for techgropse.com
+2025-12-02 21:16:56,268 - INFO - Searching for emails at domain: indiantts.com
+2025-12-02 21:16:57,863 - INFO - Found 2 emails for indiantts.com
+2025-12-02 21:22:02,661 - INFO - Client disconnected
+2025-12-02 21:22:38,782 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:22:38,783 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:22:38,783 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:22:38,839 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:22:38,840 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:22:38,843 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:22:38,844 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:22:38,844 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:22:38,848 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:22:41,254 - INFO - Received message: hey there
+2025-12-02 21:22:42,372 - INFO - CALLBACK: on_tool_start - Tool: _Exception Input: Invalid Format: Missing 'Action:' after 'Thought:'
+2025-12-02 21:22:42,374 - INFO - CALLBACK: on_tool_end - Output: Invalid Format: Missing 'Action:' after 'Thought:'...
+2025-12-02 21:22:43,531 - INFO - CALLBACK: on_agent_action - Tool: google_search
+2025-12-02 21:22:43,533 - INFO - CALLBACK: on_tool_start - Tool: google_search Input: {"query": "top B2B SaaS companies Bangalore", "max_results": 3}
+2025-12-02 21:22:43,535 - INFO - Executing Google search with query: '{"query": "top B2B SaaS companies Bangalore", "max_results": 3}' and max_results: 10
+2025-12-02 21:22:46,856 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:22:46,858 - INFO - CALLBACK: on_tool_end - Output: [{"position": 1, "title": "Top SaaS Startups in Ba...
+2025-12-02 21:22:49,326 - INFO - CALLBACK: on_agent_action - Tool: company_extractor
+2025-12-02 21:22:49,327 - INFO - CALLBACK: on_tool_start - Tool: company_extractor Input: {"urls": ["https://wellfound.com/startups/l/bangalore-urban/saas", "https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co", "https://familystuff.in/bengaluru-b2b-saas-seo-companies/", "https://getlatka.com/companies/countries/india/cities/bengaluru-north", "https://profitbooks.net/top-15-saas-companies-in-india/", "https://tracxn.com/d/explore/saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFbGfo7zobO9BPiy9xqkhEMM", "https://digitallancers.com/blogs/top-10-b2b-saas-companies/"], "max_companies": 10}
+2025-12-02 21:22:49,328 - INFO - Processing 7 URLs for company extraction
+2025-12-02 21:22:49,329 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 21:22:49,812 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/saas: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/saas
+2025-12-02 21:22:49,814 - INFO - Scraping URL: https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co
+2025-12-02 21:22:50,557 - ERROR - Failed to scrape https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/b2b-saas/india/karnataka/bangalore/co
+2025-12-02 21:22:50,559 - INFO - Scraping URL: https://familystuff.in/bengaluru-b2b-saas-seo-companies/
+2025-12-02 21:22:51,031 - INFO - Successfully scraped 21931 characters from https://familystuff.in/bengaluru-b2b-saas-seo-companies/
+2025-12-02 21:22:52,946 - INFO - Extracted 4 companies from https://familystuff.in/bengaluru-b2b-saas-seo-companies/
+2025-12-02 21:22:52,946 - INFO - Scraping URL: https://getlatka.com/companies/countries/india/cities/bengaluru-north
+2025-12-02 21:22:54,423 - ERROR - Failed to scrape https://getlatka.com/companies/countries/india/cities/bengaluru-north: 403 Client Error: Forbidden for url: https://getlatka.com/companies/countries/india/cities/bengaluru-north
+2025-12-02 21:22:54,424 - INFO - Scraping URL: https://profitbooks.net/top-15-saas-companies-in-india/
+2025-12-02 21:22:55,935 - INFO - Successfully scraped 17298 characters from https://profitbooks.net/top-15-saas-companies-in-india/
+2025-12-02 21:22:58,165 - INFO - Extracted 6 companies from https://profitbooks.net/top-15-saas-companies-in-india/
+2025-12-02 21:22:58,165 - INFO - Scraping URL: https://tracxn.com/d/explore/saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFbGfo7zobO9BPiy9xqkhEMM
+2025-12-02 21:22:58,341 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:22:58,342 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:22:58,342 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:22:58,347 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:22:58,347 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:22:58,352 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:22:58,353 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:22:58,353 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:22:58,354 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:22:59,601 - INFO - Successfully scraped 11590 characters from https://tracxn.com/d/explore/saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFbGfo7zobO9BPiy9xqkhEMM
+2025-12-02 21:23:01,895 - INFO - Client disconnected
+2025-12-02 21:23:03,281 - INFO - Extracted 10 companies from https://tracxn.com/d/explore/saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFbGfo7zobO9BPiy9xqkhEMM
+2025-12-02 21:23:03,281 - INFO - Scraping URL: https://digitallancers.com/blogs/top-10-b2b-saas-companies/
+2025-12-02 21:23:04,868 - INFO - Successfully scraped 10083 characters from https://digitallancers.com/blogs/top-10-b2b-saas-companies/
+2025-12-02 21:23:08,297 - INFO - Extracted 9 companies from https://digitallancers.com/blogs/top-10-b2b-saas-companies/
+2025-12-02 21:23:08,297 - INFO - Total: 13 unique companies from 4 URLs (3 failed)
+2025-12-02 21:23:08,298 - INFO - CALLBACK: on_tool_end - Output: {
+  "companies": [
+    {
+      "name": "WorkSEO",
+...
+2025-12-02 21:23:08,298 - ERROR - Error sending message: 
+2025-12-02 21:42:13,679 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:42:13,681 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:42:13,681 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:42:13,736 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:42:13,738 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:42:13,740 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:42:13,740 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:42:13,740 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:42:13,742 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:42:14,640 - INFO - Client disconnected
+2025-12-02 21:42:15,057 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:42:15,057 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:42:15,058 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:42:15,061 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:42:15,061 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:42:15,062 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:42:15,062 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:42:15,063 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:42:15,066 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:42:47,338 - INFO - Received message: find me 3 midsize edtech companies in bangalore. I want the key decision makers of those companies.
+2025-12-02 21:42:48,836 - INFO - Executing Google search with query: '{"query": "top edtech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 21:42:53,257 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:42:54,470 - INFO - Processing 3 URLs for company extraction
+2025-12-02 21:42:54,471 - INFO - Scraping URL: https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 21:42:56,076 - INFO - Successfully scraped 5780 characters from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 21:42:58,877 - INFO - Extracted 10 companies from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 21:42:58,877 - INFO - Scraping URL: https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 21:43:01,007 - INFO - Successfully scraped 5461 characters from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 21:43:03,558 - INFO - Extracted 10 companies from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 21:43:03,558 - INFO - Scraping URL: https://www.naukri.com/e-learning-edtech-companies-in-bengaluru-ind134l97
+2025-12-02 21:43:03,934 - INFO - Successfully scraped 0 characters from https://www.naukri.com/e-learning-edtech-companies-in-bengaluru-ind134l97
+2025-12-02 21:43:03,936 - INFO - Total: 0 unique companies from 2 URLs (1 failed)
+2025-12-02 21:43:05,371 - INFO - Executing Google search with query: '{"query": "list of edtech startups Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 21:43:07,348 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:43:08,318 - INFO - Processing 3 URLs for company extraction
+2025-12-02 21:43:08,319 - INFO - Scraping URL: https://18startup.com/startups/edtech-startups-bangalore
+2025-12-02 21:43:08,716 - INFO - Successfully scraped 14985 characters from https://18startup.com/startups/edtech-startups-bangalore
+2025-12-02 21:43:11,529 - INFO - Extracted 10 companies from https://18startup.com/startups/edtech-startups-bangalore
+2025-12-02 21:43:11,529 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore/edtech-2
+2025-12-02 21:43:11,929 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore/edtech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore/edtech-2
+2025-12-02 21:43:11,929 - INFO - Scraping URL: https://www.f6s.com/companies/edtech/india/karnataka/bangalore/co
+2025-12-02 21:43:12,578 - ERROR - Failed to scrape https://www.f6s.com/companies/edtech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/edtech/india/karnataka/bangalore/co
+2025-12-02 21:43:12,579 - INFO - Total: 1 unique companies from 1 URLs (2 failed)
+2025-12-02 21:43:13,473 - INFO - Processing 2 URLs for company extraction
+2025-12-02 21:43:13,473 - INFO - Scraping URL: https://www.naukri.com/e-learning-edtech-companies-in-bengaluru-ind134l97
+2025-12-02 21:43:13,732 - INFO - Successfully scraped 0 characters from https://www.naukri.com/e-learning-edtech-companies-in-bengaluru-ind134l97
+2025-12-02 21:43:13,734 - INFO - Scraping URL: https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 21:43:14,464 - INFO - Successfully scraped 5780 characters from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 21:43:17,727 - INFO - Extracted 10 companies from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-02 21:43:17,727 - INFO - Total: 0 unique companies from 1 URLs (1 failed)
+2025-12-02 21:43:18,780 - INFO - Processing 1 URLs for company extraction
+2025-12-02 21:43:18,780 - INFO - Scraping URL: https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 21:43:19,010 - INFO - Successfully scraped 5461 characters from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 21:43:21,573 - INFO - Extracted 10 companies from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-02 21:43:21,573 - INFO - Total: 0 unique companies from 1 URLs (0 failed)
+2025-12-02 21:43:23,450 - INFO - Executing Google search with query: '{"query": "top edtech startups Bangalore funding", "max_results": 5}' and max_results: 10
+2025-12-02 21:43:25,065 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:43:26,411 - INFO - Processing 2 URLs for company extraction
+2025-12-02 21:43:26,412 - INFO - Scraping URL: https://www.edtechstartups.org/location/Bangalore/
+2025-12-02 21:43:27,534 - INFO - Successfully scraped 2365 characters from https://www.edtechstartups.org/location/Bangalore/
+2025-12-02 21:43:30,595 - INFO - Extracted 10 companies from https://www.edtechstartups.org/location/Bangalore/
+2025-12-02 21:43:30,596 - INFO - Scraping URL: https://inc42.com/lists/edtech-startups-in-bengaluru/
+2025-12-02 21:43:32,115 - INFO - Successfully scraped 124 characters from https://inc42.com/lists/edtech-startups-in-bengaluru/
+2025-12-02 21:43:32,846 - WARNING - No companies found in https://inc42.com/lists/edtech-startups-in-bengaluru/
+2025-12-02 21:43:32,846 - INFO - Total: 0 unique companies from 2 URLs (0 failed)
+2025-12-02 21:43:34,646 - INFO - Searching for emails at domain: byjus.com
+2025-12-02 21:43:37,455 - INFO - Found 10 emails for byjus.com
+2025-12-02 21:43:39,199 - INFO - Searching for emails at domain: unacademy.com
+2025-12-02 21:43:40,836 - INFO - Found 10 emails for unacademy.com
+2025-12-02 21:43:42,073 - INFO - Searching for emails at domain: vedantu.com
+2025-12-02 21:43:49,297 - INFO - Found 10 emails for vedantu.com
+2025-12-02 21:45:30,730 - INFO - Client disconnected
+2025-12-02 21:45:43,769 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:45:43,770 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:45:43,770 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:45:43,793 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:45:43,793 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:45:43,796 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:45:43,796 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:45:43,796 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:45:43,798 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:45:45,130 - INFO - Received message: hi
+2025-12-02 21:53:18,634 - INFO - Client disconnected
+2025-12-02 21:53:18,943 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:53:18,943 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:53:18,956 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:53:19,011 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:53:19,012 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:53:19,017 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:53:19,017 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:53:19,019 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:53:19,034 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:54:16,356 - INFO - Client disconnected
+2025-12-02 21:54:16,928 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:54:16,929 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:54:16,930 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:54:16,937 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:54:16,937 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:54:16,941 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:54:16,941 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:54:16,941 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:54:16,942 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:54:18,712 - INFO - Received message: hi
+2025-12-02 21:54:21,444 - INFO - Executing Google search with query: '{"query": "top B2B SaaS companies India 2024", "max_results": 5}' and max_results: 10
+2025-12-02 21:54:23,629 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:54:25,084 - INFO - Processing 5 URLs for company extraction
+2025-12-02 21:54:25,084 - INFO - Scraping URL: https://builtin.com/articles/saas-companies-in-india
+2025-12-02 21:54:27,061 - INFO - Successfully scraped 13808 characters from https://builtin.com/articles/saas-companies-in-india
+2025-12-02 21:54:33,856 - INFO - Extracted 10 companies from https://builtin.com/articles/saas-companies-in-india
+2025-12-02 21:54:33,856 - INFO - Scraping URL: https://thinktoshare.com/blogs/saas-company-india
+2025-12-02 21:54:36,285 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:54:36,285 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:54:36,285 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:54:36,291 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:54:36,291 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:54:36,294 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:54:36,294 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:54:36,294 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:54:36,294 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:54:39,435 - INFO - Successfully scraped 12130 characters from https://thinktoshare.com/blogs/saas-company-india
+2025-12-02 21:54:43,063 - INFO - Extracted 6 companies from https://thinktoshare.com/blogs/saas-company-india
+2025-12-02 21:54:43,063 - INFO - Scraping URL: https://procreator.design/blog/leading-saas-companies-in-india/
+2025-12-02 21:54:44,124 - INFO - Client disconnected
+2025-12-02 21:54:44,911 - INFO - Successfully scraped 17370 characters from https://procreator.design/blog/leading-saas-companies-in-india/
+2025-12-02 21:54:48,496 - INFO - Extracted 7 companies from https://procreator.design/blog/leading-saas-companies-in-india/
+2025-12-02 21:54:48,496 - INFO - Scraping URL: https://blog.privatecircle.co/indias-top-20-b2b-saas-startups-under-100-cr-in-revenue/
+2025-12-02 21:54:49,408 - INFO - Successfully scraped 13587 characters from https://blog.privatecircle.co/indias-top-20-b2b-saas-startups-under-100-cr-in-revenue/
+2025-12-02 21:54:54,224 - INFO - Extracted 10 companies from https://blog.privatecircle.co/indias-top-20-b2b-saas-startups-under-100-cr-in-revenue/
+2025-12-02 21:54:54,225 - INFO - Scraping URL: https://saasboomi.org/india-saas-unicorn-tracker/
+2025-12-02 21:54:54,722 - ERROR - Failed to scrape https://saasboomi.org/india-saas-unicorn-tracker/: 403 Client Error: Forbidden for url: https://saasboomi.org/india-saas-unicorn-tracker/
+2025-12-02 21:54:54,723 - INFO - Total: 12 unique companies from 4 URLs (1 failed)
+2025-12-02 21:54:54,724 - ERROR - Error sending message: 
+2025-12-02 21:57:48,230 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:57:48,231 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:57:48,231 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:57:48,294 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:57:48,294 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:57:48,296 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:57:48,297 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:57:48,297 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:57:48,300 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:57:52,941 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 21:57:55,210 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 21:57:57,031 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:57:58,456 - INFO - Processing 6 URLs for company extraction
+2025-12-02 21:57:58,456 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 21:57:58,907 - INFO - Successfully scraped 14390 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 21:58:06,443 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 21:58:06,444 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 21:58:06,890 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 21:58:06,890 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 21:58:06,890 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 21:58:06,893 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 21:58:06,893 - INFO - GoogleSearchTool initialized.
+2025-12-02 21:58:06,895 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 21:58:06,895 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 21:58:06,895 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 21:58:06,896 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 21:58:07,165 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 21:58:11,144 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 21:58:11,144 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 21:58:12,380 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 21:58:14,268 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 21:58:14,268 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 21:58:15,100 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 21:58:15,102 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 21:58:15,565 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 21:58:15,566 - INFO - Scraping URL: https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-02 21:58:16,562 - INFO - Successfully scraped 11028 characters from https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-02 21:58:20,489 - INFO - Extracted 10 companies from https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-02 21:58:20,489 - INFO - Total: 0 unique companies from 4 URLs (2 failed)
+2025-12-02 21:58:20,490 - ERROR - Error sending message: 
+2025-12-02 21:58:21,857 - INFO - Executing Google search with query: '{"query": "list of fintech startups Bangalore India", "max_results": 5}' and max_results: 10
+2025-12-02 21:58:25,993 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 21:58:29,012 - INFO - Searching for emails at domain: razorpay.com
+2025-12-02 21:58:30,833 - INFO - Found 10 emails for razorpay.com
+2025-12-02 21:58:31,850 - INFO - Searching for emails at domain: paytm.com
+2025-12-02 21:58:33,570 - INFO - Found 10 emails for paytm.com
+2025-12-02 21:58:34,704 - INFO - Searching for emails at domain: phonepe.com
+2025-12-02 21:58:36,541 - INFO - Found 10 emails for phonepe.com
+2025-12-02 21:58:37,771 - INFO - Searching for emails at domain: zerodha.com
+2025-12-02 21:58:39,246 - INFO - Client disconnected
+2025-12-02 21:58:39,534 - INFO - Found 10 emails for zerodha.com
+2025-12-02 22:00:42,160 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:00:42,162 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:00:42,163 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:00:42,230 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:00:42,230 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:00:42,234 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:00:42,234 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:00:42,234 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:00:42,238 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:00:44,412 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 22:00:46,346 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 22:00:46,616 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:00:48,642 - INFO - Processing 6 URLs for company extraction
+2025-12-02 22:00:48,643 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:00:49,294 - INFO - Successfully scraped 14390 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:00:55,107 - INFO - Extracted 15 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:00:55,108 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:00:55,614 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:00:58,669 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:00:58,669 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:01:00,571 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:01:02,051 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:01:02,051 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:01:02,863 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:01:02,865 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:01:03,153 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:01:03,157 - INFO - Scraping URL: https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-02 22:01:04,638 - INFO - Successfully scraped 11028 characters from https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-02 22:01:08,407 - INFO - Extracted 11 companies from https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-02 22:01:08,407 - INFO - Total: 0 unique companies from 4 URLs (2 failed)
+2025-12-02 22:01:08,409 - ERROR - Error sending message: 
+2025-12-02 22:04:16,443 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:04:16,443 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:04:16,444 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:04:16,472 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:04:16,472 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:04:16,475 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:04:16,475 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:04:16,475 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:04:16,477 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:04:18,066 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 22:04:19,946 - INFO - Executing Google search with query: '{"query": "top fintech startups Bangalore OR best fintech companies Bangalore OR growing fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 22:04:22,759 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:04:23,981 - INFO - Processing 5 URLs for company extraction
+2025-12-02 22:04:23,982 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:04:25,388 - INFO - Successfully scraped 14390 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:04:31,260 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:04:31,260 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:04:31,795 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:04:35,856 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:04:35,856 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 22:04:36,504 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 22:04:39,740 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 22:04:39,740 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-02 22:04:40,028 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-02 22:04:40,029 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-02 22:04:42,225 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-02 22:04:43,036 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-02 22:04:43,036 - INFO - Total: 1 unique companies from 4 URLs (1 failed)
+2025-12-02 22:04:43,036 - ERROR - Error sending message: 
+2025-12-02 22:05:03,924 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:05:03,924 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:05:03,924 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:05:03,945 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:05:03,945 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:05:03,947 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:05:03,948 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:05:03,948 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:05:03,951 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:05:05,580 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 22:05:06,766 - INFO - Executing Google search with query: '{"query": "top fintech startups Bangalore mid-size", "max_results": 5}' and max_results: 10
+2025-12-02 22:05:09,650 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:05:10,698 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:05:10,698 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:05:10,699 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:05:10,701 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:05:10,701 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:05:10,705 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:05:10,705 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:05:10,705 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:05:10,705 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:05:11,528 - ERROR - Error sending message: 
+2025-12-02 22:05:11,528 - INFO - Processing 7 URLs for company extraction
+2025-12-02 22:05:11,528 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:05:11,965 - INFO - Successfully scraped 14390 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:05:12,189 - INFO - Client disconnected
+2025-12-02 22:05:17,940 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:05:17,940 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 22:05:18,264 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 22:05:21,235 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-02 22:05:21,235 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:05:22,133 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:05:26,177 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:05:26,177 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-02 22:05:28,233 - INFO - Successfully scraped 4916 characters from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-02 22:05:30,038 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-02 22:05:30,039 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:05:30,299 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:05:30,301 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:05:31,674 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:05:34,133 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:05:34,133 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:05:34,590 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:05:34,590 - INFO - Total: 1 unique companies from 5 URLs (2 failed)
+2025-12-02 22:07:52,390 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:07:52,390 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:07:52,391 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:07:52,437 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:07:52,438 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:07:52,440 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:07:52,440 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:07:52,440 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:07:52,443 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:07:53,363 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 22:07:55,170 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 22:07:55,369 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:07:56,403 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:07:56,403 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:07:56,403 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:07:56,404 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:07:56,404 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:07:56,406 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:07:56,407 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:07:56,407 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:07:56,407 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:07:57,079 - ERROR - Error sending message: 
+2025-12-02 22:07:57,079 - INFO - Processing 5 URLs for company extraction
+2025-12-02 22:07:57,079 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:07:57,518 - INFO - Successfully scraped 14390 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:07:59,857 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 22:08:01,423 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore mid-size", "max_results": 5}' and max_results: 10
+2025-12-02 22:08:02,010 - INFO - Extracted 15 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:08:02,011 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:08:02,427 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:08:07,019 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:08:07,019 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:08:07,633 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:08:08,289 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:08:10,123 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:08:10,124 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:08:10,653 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:08:10,654 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:08:10,931 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:08:10,934 - INFO - Total: 0 unique companies from 3 URLs (2 failed)
+2025-12-02 22:10:51,275 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:10:51,275 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:10:51,276 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:10:51,318 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:10:51,318 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:10:51,321 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:10:51,321 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:10:51,321 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:10:51,325 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:10:53,453 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-02 22:10:55,414 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 22:10:55,628 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:10:57,173 - INFO - Processing 5 URLs for company extraction
+2025-12-02 22:10:57,173 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:10:57,703 - INFO - Successfully scraped 14390 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:11:02,628 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-02 22:11:02,628 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:11:03,132 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:11:07,214 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-02 22:11:07,216 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:11:08,500 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:11:10,627 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-02 22:11:10,627 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:11:11,527 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-02 22:11:11,528 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:11:11,859 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-02 22:11:11,860 - INFO - Total: 0 unique companies from 3 URLs (2 failed)
+2025-12-02 22:11:11,861 - ERROR - Error sending message: 
+2025-12-02 22:16:26,044 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:16:26,045 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:16:26,045 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:16:26,108 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:16:26,108 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:16:26,111 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:16:26,111 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:16:26,111 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:16:26,115 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:16:38,167 - INFO - Client disconnected
+2025-12-02 22:16:38,711 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:16:38,712 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:16:38,712 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:16:38,715 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:16:38,715 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:16:38,717 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:16:38,717 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:16:38,717 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:16:38,720 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:16:45,951 - INFO - Received message: hey hi
+2025-12-02 22:17:03,651 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:17:03,651 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:17:03,651 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:17:03,655 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:17:03,655 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:17:03,658 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:17:03,658 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:17:03,658 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:17:03,659 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:17:19,047 - INFO - Received message: find me 2 edtech companies in chennai
+2025-12-02 22:17:20,579 - INFO - Executing Google search with query: '{"query": "top edtech companies Chennai OR best edtech startups Chennai", "max_results": 5}' and max_results: 10
+2025-12-02 22:17:22,767 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:17:24,180 - INFO - Processing 3 URLs for company extraction
+2025-12-02 22:17:24,180 - INFO - Scraping URL: https://18startup.com/startups/edtech-startups-chennai
+2025-12-02 22:17:24,676 - INFO - Successfully scraped 6777 characters from https://18startup.com/startups/edtech-startups-chennai
+2025-12-02 22:17:26,997 - INFO - Extracted 8 companies from https://18startup.com/startups/edtech-startups-chennai
+2025-12-02 22:17:26,997 - INFO - Scraping URL: https://builtinchennai.in/articles/edtech-companies-in-chennai
+2025-12-02 22:17:27,651 - INFO - Successfully scraped 4875 characters from https://builtinchennai.in/articles/edtech-companies-in-chennai
+2025-12-02 22:17:30,381 - INFO - Extracted 10 companies from https://builtinchennai.in/articles/edtech-companies-in-chennai
+2025-12-02 22:17:30,381 - INFO - Scraping URL: https://www.f6s.com/companies/edtech/india/tamil-nadu/chennai/co
+2025-12-02 22:17:30,848 - ERROR - Failed to scrape https://www.f6s.com/companies/edtech/india/tamil-nadu/chennai/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/edtech/india/tamil-nadu/chennai/co
+2025-12-02 22:17:30,850 - INFO - Total: 1 unique companies from 2 URLs (1 failed)
+2025-12-02 22:17:30,850 - ERROR - Error sending message: 
+2025-12-02 22:17:32,634 - INFO - Processing 3 URLs for company extraction
+2025-12-02 22:17:32,634 - INFO - Scraping URL: https://www.ambitionbox.com/edtech-companies-in-chennai
+2025-12-02 22:17:33,286 - INFO - Successfully scraped 5457 characters from https://www.ambitionbox.com/edtech-companies-in-chennai
+2025-12-02 22:17:36,225 - INFO - Extracted 10 companies from https://www.ambitionbox.com/edtech-companies-in-chennai
+2025-12-02 22:17:36,225 - INFO - Scraping URL: https://tracxn.com/d/explore/edtech-startups-in-chennai-india/__tDIXxcwFDcbs-4ukhHmh0t_KOrB5vizsQTDs0sqt5HY/companies
+2025-12-02 22:17:37,256 - INFO - Successfully scraped 4629 characters from https://tracxn.com/d/explore/edtech-startups-in-chennai-india/__tDIXxcwFDcbs-4ukhHmh0t_KOrB5vizsQTDs0sqt5HY/companies
+2025-12-02 22:17:40,279 - ERROR - Error running agent: 503 The model is overloaded. Please try again later.
+2025-12-02 22:17:40,282 - ERROR - Error sending message: 
+2025-12-02 22:17:45,546 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/edtech-startups-in-chennai-india/__tDIXxcwFDcbs-4ukhHmh0t_KOrB5vizsQTDs0sqt5HY/companies
+2025-12-02 22:17:45,546 - INFO - Scraping URL: https://cutshort.io/companies/e-learning-companies-in-chennai
+2025-12-02 22:17:45,818 - INFO - Successfully scraped 4091 characters from https://cutshort.io/companies/e-learning-companies-in-chennai
+2025-12-02 22:17:49,071 - INFO - Extracted 4 companies from https://cutshort.io/companies/e-learning-companies-in-chennai
+2025-12-02 22:17:49,071 - INFO - Total: 2 unique companies from 3 URLs (0 failed)
+2025-12-02 22:21:50,823 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-02 22:21:50,823 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 22:21:50,824 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-02 22:21:50,885 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 22:21:50,885 - INFO - GoogleSearchTool initialized.
+2025-12-02 22:21:50,888 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-02 22:21:50,888 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-02 22:21:50,888 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-02 22:21:50,892 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-02 22:22:33,743 - INFO - Received message: find me mid size D2C fashion brands in bangalore
+2025-12-02 22:22:35,054 - INFO - Executing Google search with query: '{"query": "top D2C fashion brands Bangalore", "max_results": 5}' and max_results: 10
+2025-12-02 22:22:36,577 - INFO - Successfully retrieved 10 organic results.
+2025-12-02 22:22:39,650 - INFO - Processing 5 URLs for company extraction
+2025-12-02 22:22:39,650 - INFO - Scraping URL: https://builtin.com/companies/location/as/india/bangalore/type/fashion-companies
+2025-12-02 22:22:40,725 - INFO - Successfully scraped 9139 characters from https://builtin.com/companies/location/as/india/bangalore/type/fashion-companies
+2025-12-02 22:22:45,220 - INFO - Extracted 11 companies from https://builtin.com/companies/location/as/india/bangalore/type/fashion-companies
+2025-12-02 22:22:45,220 - INFO - Scraping URL: https://webosmotic.com/blog/top-d2c-fashion-brands-india/
+2025-12-02 22:22:47,075 - INFO - Successfully scraped 10273 characters from https://webosmotic.com/blog/top-d2c-fashion-brands-india/
+2025-12-02 22:22:49,515 - INFO - Extracted 5 companies from https://webosmotic.com/blog/top-d2c-fashion-brands-india/
+2025-12-02 22:22:49,515 - INFO - Scraping URL: https://www.filuet.com/blog/40-best-d2c-brands-in-india-to-watch-in-2025
+2025-12-02 22:22:50,936 - INFO - Successfully scraped 40132 characters from https://www.filuet.com/blog/40-best-d2c-brands-in-india-to-watch-in-2025
+2025-12-02 22:22:58,117 - INFO - Extracted 15 companies from https://www.filuet.com/blog/40-best-d2c-brands-in-india-to-watch-in-2025
+2025-12-02 22:22:58,117 - INFO - Scraping URL: https://www.clickpost.ai/blog/d2c-brands-in-india
+2025-12-02 22:22:59,525 - INFO - Successfully scraped 27478 characters from https://www.clickpost.ai/blog/d2c-brands-in-india
+2025-12-02 22:23:10,615 - INFO - Extracted 15 companies from https://www.clickpost.ai/blog/d2c-brands-in-india
+2025-12-02 22:23:10,616 - INFO - Scraping URL: https://inc42.com/features/d2c-brands-that-are-disrupting-indias-consumer-market/
+2025-12-02 22:23:11,722 - INFO - Successfully scraped 103252 characters from https://inc42.com/features/d2c-brands-that-are-disrupting-indias-consumer-market/
+2025-12-02 22:23:15,779 - INFO - Extracted 15 companies from https://inc42.com/features/d2c-brands-that-are-disrupting-indias-consumer-market/
+2025-12-02 22:23:15,779 - INFO - Total: 4 unique companies from 5 URLs (0 failed)
+2025-12-02 22:23:16,771 - INFO - Searching for emails at domain: zovi.com
+2025-12-02 22:23:18,174 - INFO - Found 10 emails for zovi.com
+2025-12-02 22:23:18,823 - INFO - Searching for emails at domain: zymrat.com
+2025-12-02 22:23:20,165 - INFO - Found 0 emails for zymrat.com
+2025-12-02 22:23:21,164 - INFO - Searching for emails at domain: bewakoof.com
+2025-12-02 22:23:22,801 - INFO - Found 10 emails for bewakoof.com
+2025-12-02 22:23:23,479 - INFO - Searching for emails at domain: 82e.com
+2025-12-02 22:23:24,333 - INFO - Found 4 emails for 82e.com
+2025-12-02 22:58:26,816 - INFO - Client disconnected

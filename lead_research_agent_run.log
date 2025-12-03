@@ -1,0 +1,1703 @@
+2025-12-03 00:37:32,351 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:37:32,362 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:37:32,362 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:37:32,362 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:37:32,405 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:37:32,406 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:37:32,407 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:37:32,407 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:37:32,407 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:37:32,409 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:37:32,409 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:37:32,409 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:37:32,409 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:37:32,412 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:37:32,412 - INFO - NewsSearchTool initialized.
+2025-12-03 00:37:32,412 - INFO - DeepScraperTool initialized.
+2025-12-03 00:37:32,412 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:37:32,412 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:37:32,412 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:38:33,006 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:38:33,017 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:38:33,017 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:38:33,017 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:38:33,037 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:38:33,037 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:38:33,038 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:38:33,038 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:38:33,038 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:38:33,041 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:38:33,041 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:38:33,041 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:38:33,041 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:38:33,043 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:38:33,043 - INFO - NewsSearchTool initialized.
+2025-12-03 00:38:33,043 - INFO - DeepScraperTool initialized.
+2025-12-03 00:38:33,043 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:38:33,044 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:38:33,044 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:38:33,055 - ERROR - Failed to parse leads input: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2025-12-03 00:38:46,948 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:38:46,956 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:38:46,956 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:38:46,956 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:38:46,973 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:38:46,974 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:38:46,976 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:38:46,976 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:38:46,976 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:38:46,979 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:38:46,979 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:38:46,979 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:38:46,979 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:38:46,981 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:38:46,982 - INFO - NewsSearchTool initialized.
+2025-12-03 00:38:46,982 - INFO - DeepScraperTool initialized.
+2025-12-03 00:38:46,982 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:38:46,982 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:38:46,982 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:38:46,996 - ERROR - Failed to parse leads input: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2025-12-03 00:38:53,999 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:38:54,009 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:38:54,009 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:38:54,009 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:38:54,026 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:38:54,026 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:38:54,028 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:38:54,029 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:38:54,029 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:38:54,030 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:38:54,030 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:38:54,030 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:38:54,030 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:38:54,032 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:38:54,032 - INFO - NewsSearchTool initialized.
+2025-12-03 00:38:54,032 - INFO - DeepScraperTool initialized.
+2025-12-03 00:38:54,032 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:38:54,033 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:38:54,033 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:38:54,043 - ERROR - Failed to parse leads input: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2025-12-03 00:40:53,958 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:40:53,969 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:40:53,969 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:40:53,969 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:40:54,029 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:40:54,029 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:40:54,032 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:40:54,032 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:40:54,033 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:40:54,034 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:40:54,034 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:40:54,034 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:40:54,034 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:40:54,038 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:40:54,038 - INFO - NewsSearchTool initialized.
+2025-12-03 00:40:54,038 - INFO - DeepScraperTool initialized.
+2025-12-03 00:40:54,038 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:40:54,039 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:40:54,039 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:40:54,054 - ERROR - Failed to parse leads input: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2025-12-03 00:43:22,967 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:43:22,976 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:43:22,976 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:43:22,976 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:43:22,994 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:43:22,994 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:43:22,996 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:43:22,996 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:43:22,996 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:43:22,997 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:43:22,997 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:43:22,997 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:43:22,998 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:43:23,000 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:43:23,000 - INFO - NewsSearchTool initialized.
+2025-12-03 00:43:23,000 - INFO - DeepScraperTool initialized.
+2025-12-03 00:43:23,000 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:43:23,000 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:43:23,000 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:43:23,020 - INFO - Starting pipeline with query: 'None'
+2025-12-03 00:43:23,024 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 00:43:23,024 - INFO - Leads already provided: 1. Skipping search.
+2025-12-03 00:43:23,027 - INFO - --- DEEP RESEARCH NODE for Razorpay ---
+2025-12-03 00:43:24,332 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 10 results)
+2025-12-03 00:43:35,433 - INFO - Successfully retrieved 10 news articles for 'Razorpay'
+2025-12-03 00:43:36,280 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 00:43:36,280 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-03 00:43:38,833 - INFO - Scraping blog content from 3 URLs
+2025-12-03 00:43:39,959 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-03 00:43:48,309 - INFO - --- OUTREACH NODE for None ---
+2025-12-03 00:44:05,375 - INFO - Template selector received: company=Razorpay, signals={'recent_milestones': ['Acquisition of majority stake in POP', 'Expansion to Singapore', 'Launch of Turbo UPI Plugin on BHIM Vega platform'], 'growth_indicators': ['Consistent high year-on-year transaction volume growth (over 500%)', 'Strategic international expansion into Singapore and Malaysia', 'Acquisition of POP to enhance payments and commerce platform']}
+2025-12-03 00:44:09,358 - INFO - Email persister received: lead_email=productlead@razorpay.com, subject=Enhancing Razorpay's new Turbo UPI plugin & growth
+2025-12-03 00:44:09,388 - ERROR - Error saving outreach email: (sqlite3.OperationalError) no such table: leads
+[SQL: SELECT leads.id AS leads_id, leads.lead_id AS leads_lead_id, leads.name AS leads_name, leads.location AS leads_location, leads.industry AS leads_industry, leads.website AS leads_website, leads.domain AS leads_domain, leads.size AS leads_size, leads.employees AS leads_employees, leads.revenue_estimate AS leads_revenue_estimate, leads.technology_stack AS leads_technology_stack, leads.extra_info AS leads_extra_info, leads.linkedin_url AS leads_linkedin_url, leads.twitter_url AS leads_twitter_url, leads.email AS leads_email, leads.email_verified AS leads_email_verified, leads.email_confidence AS leads_email_confidence, leads.email_source AS leads_email_source, leads.contact_person AS leads_contact_person, leads.contact_title AS leads_contact_title, leads.contact_department AS leads_contact_department, leads.contact_seniority AS leads_contact_seniority, leads.phone AS leads_phone, leads.alternative_emails AS leads_alternative_emails, leads.is_qualified AS leads_is_qualified, leads.qualification_score AS leads_qualification_score, leads.qualification_reason AS leads_qualification_reason, leads.qualification_grade AS leads_qualification_grade, leads.criteria_scores AS leads_criteria_scores, leads.pain_points AS leads_pain_points, leads.pipeline_status AS leads_pipeline_status, leads.created_at AS leads_created_at, leads.updated_at AS leads_updated_at, leads.email_enriched_at AS leads_email_enriched_at, leads.qualified_at AS leads_qualified_at, leads.source_query AS leads_source_query, leads.pipeline_id AS leads_pipeline_id 
+FROM leads 
+WHERE leads.email = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('productlead@razorpay.com', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-03 00:44:12,441 - INFO - Pipeline execution completed.
+2025-12-03 00:56:51,482 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:56:51,503 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:56:51,503 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:56:51,503 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:56:51,568 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:56:51,568 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:56:51,573 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:56:51,574 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:56:51,574 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:56:51,578 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:56:51,578 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:56:51,579 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:56:51,579 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:56:51,582 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:56:51,583 - INFO - NewsSearchTool initialized.
+2025-12-03 00:56:51,583 - INFO - DeepScraperTool initialized.
+2025-12-03 00:56:51,583 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:56:51,583 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:56:51,583 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 00:57:46,616 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 00:57:46,638 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 00:57:46,638 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:57:46,640 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 00:57:46,716 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:57:46,716 - INFO - GoogleSearchTool initialized.
+2025-12-03 00:57:46,721 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 00:57:46,721 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 00:57:46,722 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 00:57:46,727 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 00:57:46,727 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 00:57:46,727 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 00:57:46,728 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 00:57:46,731 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 00:57:46,731 - INFO - NewsSearchTool initialized.
+2025-12-03 00:57:46,731 - INFO - DeepScraperTool initialized.
+2025-12-03 00:57:46,731 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 00:57:46,732 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 00:57:46,732 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:00:41,563 - INFO - Received message: hey hi
+2025-12-03 01:00:42,725 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-03 01:00:42,738 - ERROR - Error processing request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCX***************************pHRY. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 95, in websocket_endpoint
+    result = await supervisor_chain.ainvoke({"input": context_input})
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\runnables\base.py", line 3290, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 417, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 1034, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 992, in agenerate
+    raise exceptions[0]
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 1162, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_openai\chat_models\base.py", line 1430, in _agenerate
+    raise e
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_openai\chat_models\base.py", line 1423, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\openai\_legacy_response.py", line 381, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\openai\resources\chat\completions\completions.py", line 2583, in create
+    return await self._post(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCX***************************pHRY. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-03 01:01:18,488 - INFO - Client disconnected
+2025-12-03 01:02:46,145 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:02:46,161 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:02:46,161 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:02:46,161 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:02:46,224 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:02:46,225 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:02:46,228 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:02:46,228 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:02:46,228 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:02:46,231 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:02:46,231 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:02:46,231 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:02:46,232 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:02:46,234 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:02:46,234 - INFO - NewsSearchTool initialized.
+2025-12-03 01:02:46,234 - INFO - DeepScraperTool initialized.
+2025-12-03 01:02:46,234 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:02:46,234 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:02:46,234 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:03:25,594 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:03:25,606 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:03:25,606 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:03:25,606 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:03:25,628 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:03:25,628 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:03:25,631 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:03:25,632 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:03:25,632 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:03:25,634 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:03:25,634 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:03:25,634 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:03:25,634 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:03:25,637 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:03:25,637 - INFO - NewsSearchTool initialized.
+2025-12-03 01:03:25,637 - INFO - DeepScraperTool initialized.
+2025-12-03 01:03:25,637 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:03:25,638 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:03:25,638 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:03:33,959 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:03:33,975 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:03:33,975 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:03:33,975 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:03:34,001 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:03:34,001 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:03:34,005 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:03:34,006 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:03:34,006 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:03:34,008 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:03:34,008 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:03:34,008 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:03:34,009 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:03:34,011 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:03:34,012 - INFO - NewsSearchTool initialized.
+2025-12-03 01:03:34,012 - INFO - DeepScraperTool initialized.
+2025-12-03 01:03:34,012 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:03:34,013 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:03:34,013 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:03:45,681 - INFO - Received message: hey hi
+2025-12-03 01:03:46,687 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-12-03 01:03:46,709 - ERROR - Error processing request: 'response'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 97, in websocket_endpoint
+    response = result["response"]
+KeyError: 'response'
+2025-12-03 01:08:41,842 - INFO - Client disconnected
+2025-12-03 01:08:50,730 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:08:50,750 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:08:50,750 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:08:50,751 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:08:50,807 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:08:50,807 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:08:50,809 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:08:50,809 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:08:50,809 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:08:50,815 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:08:50,815 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:08:50,815 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:08:50,815 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:08:50,819 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:08:50,819 - INFO - NewsSearchTool initialized.
+2025-12-03 01:08:50,819 - INFO - DeepScraperTool initialized.
+2025-12-03 01:08:50,819 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:08:50,820 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:08:50,820 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:09:11,318 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:09:11,332 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:09:11,332 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:09:11,332 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:09:11,358 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:09:11,358 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:09:11,361 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:09:11,362 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:09:11,362 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:09:11,363 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:09:11,364 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:09:11,364 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:09:11,364 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:09:11,368 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:09:11,368 - INFO - NewsSearchTool initialized.
+2025-12-03 01:09:11,368 - INFO - DeepScraperTool initialized.
+2025-12-03 01:09:11,368 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:09:11,368 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:09:11,369 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:09:43,728 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:09:43,740 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:09:43,740 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:09:43,741 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:09:43,765 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:09:43,765 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:09:43,769 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:09:43,769 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:09:43,769 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:09:43,772 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:09:43,772 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:09:43,772 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:09:43,772 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:09:43,775 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:09:43,775 - INFO - NewsSearchTool initialized.
+2025-12-03 01:09:43,775 - INFO - DeepScraperTool initialized.
+2025-12-03 01:09:43,775 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:09:43,776 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:09:43,776 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:10:00,054 - INFO - Received message: hey there
+2025-12-03 01:10:01,383 - ERROR - Error processing request: 'response'
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 101, in websocket_endpoint
+    response = result["response"]
+KeyError: 'response'
+2025-12-03 01:14:41,628 - INFO - Client disconnected
+2025-12-03 01:14:50,738 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:14:50,753 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:14:50,753 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:14:50,754 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:14:50,800 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:14:50,800 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:14:50,803 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:14:50,803 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:14:50,803 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:14:50,808 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:14:50,809 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:14:50,809 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:14:50,809 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:14:50,813 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:14:50,813 - INFO - NewsSearchTool initialized.
+2025-12-03 01:14:50,813 - INFO - DeepScraperTool initialized.
+2025-12-03 01:14:50,813 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:14:50,813 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:14:50,813 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:14:56,999 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:14:57,011 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:14:57,011 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:14:57,012 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:14:57,033 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:14:57,033 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:14:57,037 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:14:57,037 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:14:57,037 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:14:57,039 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:14:57,039 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:14:57,039 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:14:57,040 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:14:57,042 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:14:57,042 - INFO - NewsSearchTool initialized.
+2025-12-03 01:14:57,042 - INFO - DeepScraperTool initialized.
+2025-12-03 01:14:57,042 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:14:57,042 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:14:57,042 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:15:03,880 - INFO - Received message: hey
+2025-12-03 01:15:05,533 - INFO - Supervisor decision: greeting
+2025-12-03 01:15:28,906 - INFO - Received message: didnt get u
+2025-12-03 01:15:29,964 - INFO - Supervisor decision: ask_info
+2025-12-03 01:16:33,823 - INFO - Received message: I want to find mid size fintech companies in hyderabad. 
+2025-12-03 01:16:34,757 - INFO - Supervisor decision: ask_info
+2025-12-03 01:17:33,890 - INFO - Received message: We are providing voice AI services for entreprises. lowest latency, can handle 10,000 calls concurrency, very reliable and human like
+2025-12-03 01:17:35,294 - INFO - Supervisor decision: execute_workflow
+2025-12-03 01:17:35,323 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 01:17:37,667 - INFO - Executing Google search with query: '{"query": "mid size fintech companies Hyderabad list", "max_results": 5}' and max_results: 10
+2025-12-03 01:17:40,197 - INFO - Successfully retrieved 7 organic results.
+2025-12-03 01:17:41,435 - INFO - Processing 4 URLs for company extraction
+2025-12-03 01:17:41,435 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-hyderabad
+2025-12-03 01:17:42,264 - INFO - Successfully scraped 8471 characters from https://www.ambitionbox.com/fintech-companies-in-hyderabad
+2025-12-03 01:17:46,997 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-hyderabad
+2025-12-03 01:17:46,997 - INFO - Scraping URL: https://builtin.com/companies/location/as/india/hyderabad/type/fintech-companies
+2025-12-03 01:17:48,052 - INFO - Successfully scraped 14777 characters from https://builtin.com/companies/location/as/india/hyderabad/type/fintech-companies
+2025-12-03 01:17:51,603 - INFO - Extracted 13 companies from https://builtin.com/companies/location/as/india/hyderabad/type/fintech-companies
+2025-12-03 01:17:51,603 - INFO - Scraping URL: https://cutshort.io/companies/fintech-companies-in-hyderabad
+2025-12-03 01:17:52,022 - INFO - Successfully scraped 10138 characters from https://cutshort.io/companies/fintech-companies-in-hyderabad
+2025-12-03 01:17:55,637 - INFO - Extracted 7 companies from https://cutshort.io/companies/fintech-companies-in-hyderabad
+2025-12-03 01:17:55,637 - INFO - Scraping URL: https://housing.com/news/fintech-companies-in-hyderabad/
+2025-12-03 01:17:56,284 - INFO - Successfully scraped 13014 characters from https://housing.com/news/fintech-companies-in-hyderabad/
+2025-12-03 01:18:00,309 - INFO - Extracted 12 companies from https://housing.com/news/fintech-companies-in-hyderabad/
+2025-12-03 01:18:00,309 - INFO - Total: 8 unique companies from 4 URLs (0 failed)
+2025-12-03 01:18:01,251 - INFO - Searching for emails at domain: zaggle.in
+2025-12-03 01:18:02,563 - INFO - Found 10 emails for zaggle.in
+2025-12-03 01:18:03,286 - INFO - Searching for emails at domain: paytm.com
+2025-12-03 01:18:04,504 - INFO - Found 10 emails for paytm.com
+2025-12-03 01:18:05,330 - INFO - Searching for emails at domain: kreditbee.in
+2025-12-03 01:18:06,759 - INFO - Found 10 emails for kreditbee.in
+2025-12-03 01:18:07,783 - INFO - Searching for emails at domain: wemakescholars.com
+2025-12-03 01:18:08,503 - INFO - Found 10 emails for wemakescholars.com
+2025-12-03 01:18:09,669 - INFO - Searching for emails at domain: innoviti.com
+2025-12-03 01:18:10,373 - INFO - Found 10 emails for innoviti.com
+2025-12-03 01:18:12,065 - INFO - Searching for emails at domain: finin.in
+2025-12-03 01:18:13,278 - INFO - Found 2 emails for finin.in
+2025-12-03 01:18:13,987 - INFO - Searching for emails at domain: fsstech.com
+2025-12-03 01:18:15,183 - INFO - Found 10 emails for fsstech.com
+2025-12-03 01:18:15,923 - INFO - Searching for emails at domain: digitalindiapayments.com
+2025-12-03 01:18:17,203 - INFO - Found 10 emails for digitalindiapayments.com
+2025-12-03 01:18:23,809 - INFO - Found 8 leads.
+2025-12-03 01:18:23,837 - INFO - --- DEEP RESEARCH NODE for Zaggle ---
+2025-12-03 01:18:23,838 - INFO - --- DEEP RESEARCH NODE for Paytm ---
+2025-12-03 01:18:23,838 - INFO - --- DEEP RESEARCH NODE for KreditBee ---
+2025-12-03 01:18:23,838 - INFO - --- DEEP RESEARCH NODE for Innoviti Payment Solutions ---
+2025-12-03 01:18:23,838 - INFO - --- DEEP RESEARCH NODE for WeMakeScholars.com ---
+2025-12-03 01:18:23,840 - INFO - --- DEEP RESEARCH NODE for Dinero Innovation Technologies ---
+2025-12-03 01:18:23,841 - INFO - --- DEEP RESEARCH NODE for FSS ---
+2025-12-03 01:18:23,842 - INFO - --- DEEP RESEARCH NODE for Digital India Payments Limited ---
+2025-12-03 01:18:25,251 - INFO - Searching news for company: 'KreditBee' (last 90 days, max 10 results)
+2025-12-03 01:18:25,569 - INFO - Searching news for company: 'WeMakeScholars' (last 90 days, max 10 results)
+2025-12-03 01:18:25,672 - INFO - Searching news for company: 'Paytm' (last 90 days, max 10 results)
+2025-12-03 01:18:25,672 - INFO - Searching news for company: 'FSS' (last 90 days, max 10 results)
+2025-12-03 01:18:25,821 - INFO - Searching news for company: 'Digital India Payments Limited' (last 90 days, max 10 results)
+2025-12-03 01:18:25,849 - INFO - Searching news for company: 'Zaggle' (last 90 days, max 10 results)
+2025-12-03 01:18:26,039 - INFO - Searching news for company: 'Innoviti Payment Solutions' (last 90 days, max 10 results)
+2025-12-03 01:18:26,055 - INFO - Searching news for company: 'Dinero Innovation Technologies' (last 90 days, max 10 results)
+2025-12-03 01:18:35,842 - INFO - Successfully retrieved 7 news articles for 'Digital India Payments Limited'
+2025-12-03 01:18:36,262 - INFO - Successfully retrieved 6 news articles for 'Dinero Innovation Technologies'
+2025-12-03 01:18:36,579 - INFO - Successfully retrieved 9 news articles for 'FSS'
+2025-12-03 01:18:36,599 - INFO - Successfully retrieved 9 news articles for 'Innoviti Payment Solutions'
+2025-12-03 01:18:36,954 - INFO - Successfully retrieved 9 news articles for 'Zaggle'
+2025-12-03 01:18:37,216 - INFO - Successfully retrieved 9 news articles for 'Paytm'
+2025-12-03 01:18:37,295 - INFO - Deep scraping domain: 'digitalindiapayments.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:37,295 - INFO - Discovering content URLs for https://digitalindiapayments.com
+2025-12-03 01:18:37,517 - INFO - Deep scraping domain: 'fsstech.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:37,517 - INFO - Discovering content URLs for https://fsstech.com
+2025-12-03 01:18:37,853 - INFO - Deep scraping domain: 'finin.in' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:37,853 - INFO - Discovering content URLs for https://finin.in
+2025-12-03 01:18:38,031 - INFO - Deep scraping domain: 'innoviti.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:38,031 - INFO - Discovering content URLs for https://innoviti.com
+2025-12-03 01:18:38,110 - INFO - Deep scraping domain: 'zaggle.in' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:38,110 - INFO - Discovering content URLs for https://zaggle.in
+2025-12-03 01:18:38,615 - INFO - Deep scraping domain: 'paytm.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:38,615 - INFO - Discovering content URLs for https://paytm.com
+2025-12-03 01:18:38,690 - INFO - Successfully retrieved 10 news articles for 'KreditBee'
+2025-12-03 01:18:39,460 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:18:39,705 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:18:39,733 - INFO - Scraping blog content from 6 URLs
+2025-12-03 01:18:39,768 - INFO - Deep scraping domain: 'kreditbee.in' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:39,769 - INFO - Discovering content URLs for https://kreditbee.in
+2025-12-03 01:18:40,048 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:18:40,244 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:18:40,430 - INFO - Successfully retrieved 5 news articles for 'WeMakeScholars'
+2025-12-03 01:18:40,857 - INFO - Scraping blog content from 2 URLs
+2025-12-03 01:18:40,944 - ERROR - Error scraping content list from https://innoviti.com/press: 404 Client Error: Not Found for url: https://innoviti.com/press/
+2025-12-03 01:18:40,988 - INFO - Successfully scraped 0 unique content items from 'innoviti.com'
+2025-12-03 01:18:41,001 - WARNING - No content found for domain 'innoviti.com'
+2025-12-03 01:18:41,045 - INFO - Successfully scraped 0 unique content items from 'digitalindiapayments.com'
+2025-12-03 01:18:41,050 - WARNING - No content found for domain 'digitalindiapayments.com'
+2025-12-03 01:18:41,517 - INFO - Scraping press releases from 3 URLs
+2025-12-03 01:18:41,675 - INFO - Deep scraping domain: 'wemakescholars.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:18:41,676 - INFO - Discovering content URLs for https://wemakescholars.com
+2025-12-03 01:18:41,899 - INFO - Successfully scraped 0 unique content items from 'finin.in'
+2025-12-03 01:18:41,900 - WARNING - No content found for domain 'finin.in'
+2025-12-03 01:18:41,992 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:18:42,783 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:18:43,388 - INFO - Successfully scraped 1 unique content items from 'paytm.com'
+2025-12-03 01:18:43,537 - INFO - Scraping press releases from 4 URLs
+2025-12-03 01:18:43,554 - INFO - Successfully scraped 2 unique content items from 'zaggle.in'
+2025-12-03 01:18:43,757 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:18:44,432 - INFO - Successfully scraped 0 unique content items from 'kreditbee.in'
+2025-12-03 01:18:44,432 - WARNING - No content found for domain 'kreditbee.in'
+2025-12-03 01:18:45,727 - INFO - Successfully scraped 5 unique content items from 'fsstech.com'
+2025-12-03 01:18:53,408 - ERROR - Error finding content URLs for https://wemakescholars.com: HTTPSConnectionPool(host='www.wemakescholars.com', port=443): Read timed out. (read timeout=10)
+2025-12-03 01:18:53,408 - INFO - Successfully scraped 0 unique content items from 'wemakescholars.com'
+2025-12-03 01:18:53,408 - WARNING - No content found for domain 'wemakescholars.com'
+2025-12-03 01:18:58,578 - INFO - Searching news for company: 'Zaggle' (last 90 days, max 10 results)
+2025-12-03 01:18:58,818 - INFO - Successfully retrieved 9 news articles for 'Zaggle'
+2025-12-03 01:19:00,012 - INFO - Deep scraping domain: 'zaggle.in' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:19:00,012 - INFO - Discovering content URLs for https://zaggle.in
+2025-12-03 01:19:01,181 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:19:01,873 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:19:02,207 - INFO - Successfully scraped 2 unique content items from 'zaggle.in'
+2025-12-03 01:19:08,873 - ERROR - Error processing request: At key 'research_data': Can receive only one value per step. Use an Annotated key to handle multiple values.
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_CONCURRENT_GRAPH_UPDATE
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 141, in websocket_endpoint
+    async for event in workflow_app.astream_events(initial_state, version="v1"):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\runnables\base.py", line 1540, in astream_events
+    async for event in event_stream:
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\tracers\event_stream.py", line 806, in _astream_events_implementation_v1
+    async for log in _astream_log_implementation(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\tracers\log_stream.py", line 747, in _astream_log_implementation
+    await task
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\tracers\log_stream.py", line 699, in consume_astream
+    async for chunk in runnable.astream(value, config, **kwargs):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\pregel\main.py", line 2954, in astream
+    loop.after_tick()
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\pregel\_loop.py", line 525, in after_tick
+    self.updated_channels = apply_writes(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\pregel\_algo.py", line 295, in apply_writes
+    if channels[chan].update(vals) and next_version is not None:
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\channels\last_value.py", line 64, in update
+    raise InvalidUpdateError(msg)
+langgraph.errors.InvalidUpdateError: At key 'research_data': Can receive only one value per step. Use an Annotated key to handle multiple values.
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_CONCURRENT_GRAPH_UPDATE
+2025-12-03 01:20:39,495 - INFO - Client disconnected
+2025-12-03 01:20:46,861 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:20:46,873 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:20:46,873 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:20:46,873 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:20:46,912 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:20:46,912 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:20:46,915 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:20:46,915 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:20:46,915 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:20:46,917 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:20:46,918 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:20:46,918 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:20:46,918 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:20:46,920 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:20:46,920 - INFO - NewsSearchTool initialized.
+2025-12-03 01:20:46,920 - INFO - DeepScraperTool initialized.
+2025-12-03 01:20:46,920 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:20:46,921 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:20:46,921 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:21:01,735 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:21:01,746 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:21:01,747 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:21:01,747 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:21:01,768 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:21:01,768 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:21:01,772 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:21:01,772 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:21:01,772 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:21:01,774 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:21:01,774 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:21:01,774 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:21:01,774 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:21:01,777 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:21:01,778 - INFO - NewsSearchTool initialized.
+2025-12-03 01:21:01,778 - INFO - DeepScraperTool initialized.
+2025-12-03 01:21:01,778 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:21:01,778 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:21:01,779 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:21:57,101 - INFO - Received message: hey
+2025-12-03 01:21:58,718 - INFO - Supervisor decision: greeting
+2025-12-03 01:22:18,086 - INFO - Received message: find me 5 midsize fintech companies in bangalore
+2025-12-03 01:22:19,387 - INFO - Supervisor decision: ask_info
+2025-12-03 01:22:51,121 - INFO - Received message: We are providing voice AI solutions for enterprises, with lowest latency. We can handle 10,000 calls per minute concurrency. Yeah, it's very enterprise-grade, highly reliable, human-like.
+2025-12-03 01:22:52,305 - INFO - Supervisor decision: execute_workflow
+2025-12-03 01:22:52,319 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 01:22:53,987 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 01:22:56,460 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 01:22:58,117 - INFO - Processing 5 URLs for company extraction
+2025-12-03 01:22:58,117 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 01:22:59,240 - INFO - Successfully scraped 14430 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 01:23:03,147 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 01:23:03,148 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 01:23:03,949 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 01:23:07,465 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 01:23:07,465 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 01:23:07,993 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 01:23:07,995 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 01:23:09,514 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 01:23:11,366 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 01:23:11,366 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-03 01:23:11,690 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-03 01:23:11,691 - INFO - Total: 1 unique companies from 3 URLs (2 failed)
+2025-12-03 01:23:13,311 - INFO - Processing 3 URLs for company extraction
+2025-12-03 01:23:13,311 - INFO - Scraping URL: https://www.glassdoor.co.in/Explore/top-financial-transaction-processing-companies-bangalore_II.4,36_IIND200052_IL.47,56_IM1091.htm
+2025-12-03 01:23:14,026 - ERROR - Failed to scrape https://www.glassdoor.co.in/Explore/top-financial-transaction-processing-companies-bangalore_II.4,36_IIND200052_IL.47,56_IM1091.htm: 403 Client Error: Forbidden for url: https://www.glassdoor.co.in/Explore/top-financial-transaction-processing-companies-bangalore_II.4,36_IIND200052_IL.47,56_IM1091.htm
+2025-12-03 01:23:14,027 - INFO - Scraping URL: https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-03 01:23:14,762 - INFO - Successfully scraped 11028 characters from https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-03 01:23:17,157 - INFO - Extracted 10 companies from https://appicsoftwares.com/blog/fintech-app-development-companies-in-bangalore/
+2025-12-03 01:23:17,158 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 01:23:18,318 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 01:23:18,807 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 01:23:18,808 - INFO - Total: 0 unique companies from 2 URLs (1 failed)
+2025-12-03 01:23:20,383 - INFO - Executing Google search with query: '{"query": "midsize fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 01:23:23,042 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 01:23:24,601 - INFO - Processing 10 URLs for company extraction
+2025-12-03 01:23:24,601 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 01:23:24,855 - INFO - Successfully scraped 14430 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 01:23:27,975 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 01:23:27,975 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 01:23:28,364 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 01:23:31,799 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 01:23:31,799 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/no
+2025-12-03 01:23:32,180 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/no: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/no
+2025-12-03 01:23:32,182 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM
+2025-12-03 01:23:33,391 - INFO - Successfully scraped 11697 characters from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM
+2025-12-03 01:23:37,491 - INFO - Extracted 10 companies from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM
+2025-12-03 01:23:37,491 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 01:23:38,553 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 01:23:40,542 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 01:23:40,542 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 01:23:41,768 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 01:23:42,475 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 01:23:42,475 - INFO - Scraping URL: https://www.screener.in/market/IN05/IN0501/IN050105/
+2025-12-03 01:23:42,788 - INFO - Successfully scraped 1149 characters from https://www.screener.in/market/IN05/IN0501/IN050105/
+2025-12-03 01:23:45,103 - INFO - Extracted 10 companies from https://www.screener.in/market/IN05/IN0501/IN050105/
+2025-12-03 01:23:45,103 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 01:23:45,621 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 01:23:48,384 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 01:23:48,384 - INFO - Scraping URL: https://marketinghack4u.com/fintech-companies-in-bangalore/
+2025-12-03 01:23:50,154 - INFO - Successfully scraped 24547 characters from https://marketinghack4u.com/fintech-companies-in-bangalore/
+2025-12-03 01:23:53,245 - INFO - Extracted 8 companies from https://marketinghack4u.com/fintech-companies-in-bangalore/
+2025-12-03 01:23:53,245 - INFO - Scraping URL: https://housing.com/news/top-fintech-companies-in-bangalore/
+2025-12-03 01:23:53,867 - INFO - Successfully scraped 10794 characters from https://housing.com/news/top-fintech-companies-in-bangalore/
+2025-12-03 01:23:57,463 - INFO - Extracted 7 companies from https://housing.com/news/top-fintech-companies-in-bangalore/
+2025-12-03 01:23:57,463 - INFO - Total: 6 unique companies from 9 URLs (1 failed)
+2025-12-03 01:23:58,359 - INFO - Searching for emails at domain: visa.com
+2025-12-03 01:23:59,834 - INFO - Found 10 emails for visa.com
+2025-12-03 01:24:00,523 - INFO - Searching for emails at domain: udhaar.co
+2025-12-03 01:24:01,716 - INFO - Found 2 emails for udhaar.co
+2025-12-03 01:24:02,606 - INFO - Searching for emails at domain: m2pfintech.com
+2025-12-03 01:24:03,867 - INFO - Found 10 emails for m2pfintech.com
+2025-12-03 01:24:04,669 - INFO - Searching for emails at domain: decentro.tech
+2025-12-03 01:24:05,308 - INFO - Found 10 emails for decentro.tech
+2025-12-03 01:24:06,013 - INFO - Searching for emails at domain: i-exceed.com
+2025-12-03 01:24:07,287 - INFO - Found 10 emails for i-exceed.com
+2025-12-03 01:24:08,206 - INFO - Searching for emails at domain: leapfinance.com
+2025-12-03 01:24:09,468 - INFO - Found 9 emails for leapfinance.com
+2025-12-03 01:24:13,640 - INFO - Found 6 leads.
+2025-12-03 01:24:13,663 - INFO - --- DEEP RESEARCH NODE for Visa ---
+2025-12-03 01:24:13,663 - INFO - --- DEEP RESEARCH NODE for Udhaar ---
+2025-12-03 01:24:13,665 - INFO - --- DEEP RESEARCH NODE for M2P Fintech ---
+2025-12-03 01:24:13,665 - INFO - --- DEEP RESEARCH NODE for Decentro ---
+2025-12-03 01:24:13,665 - INFO - --- DEEP RESEARCH NODE for i-exceed Technology Solutions Private Limited ---
+2025-12-03 01:24:13,669 - INFO - --- DEEP RESEARCH NODE for LeapFinance ---
+2025-12-03 01:24:15,015 - INFO - Searching news for company: 'Udhaar' (last 90 days, max 10 results)
+2025-12-03 01:24:15,098 - INFO - Searching news for company: 'Decentro' (last 90 days, max 10 results)
+2025-12-03 01:24:15,331 - INFO - Searching news for company: 'Visa' (last 90 days, max 10 results)
+2025-12-03 01:24:15,361 - INFO - Searching news for company: 'i-exceed Technology Solutions Private Limited' (last 90 days, max 10 results)
+2025-12-03 01:24:15,384 - INFO - Searching news for company: 'M2P Fintech' (last 90 days, max 10 results)
+2025-12-03 01:24:15,503 - INFO - Searching news for company: 'LeapFinance' (last 90 days, max 10 results)
+2025-12-03 01:24:27,008 - INFO - Successfully retrieved 6 news articles for 'i-exceed Technology Solutions Private Limited'
+2025-12-03 01:24:28,487 - INFO - Deep scraping domain: 'i-exceed.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:24:28,487 - INFO - Discovering content URLs for https://i-exceed.com
+2025-12-03 01:24:29,204 - INFO - Successfully retrieved 7 news articles for 'Udhaar'
+2025-12-03 01:24:30,003 - INFO - Deep scraping domain: 'udhaar.co' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:24:30,003 - INFO - Discovering content URLs for https://udhaar.co
+2025-12-03 01:24:30,390 - INFO - Successfully retrieved 8 news articles for 'M2P Fintech'
+2025-12-03 01:24:30,486 - INFO - Scraping blog content from 2 URLs
+2025-12-03 01:24:30,535 - ERROR - Error finding content URLs for https://udhaar.co: HTTPSConnectionPool(host='udhaar.co', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)')))
+2025-12-03 01:24:30,535 - INFO - Successfully scraped 0 unique content items from 'udhaar.co'
+2025-12-03 01:24:30,535 - WARNING - No content found for domain 'udhaar.co'
+2025-12-03 01:24:30,667 - INFO - Successfully retrieved 10 news articles for 'Decentro'
+2025-12-03 01:24:31,564 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:24:31,570 - INFO - Deep scraping domain: 'm2pfintech.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:24:31,570 - INFO - Discovering content URLs for https://m2pfintech.com
+2025-12-03 01:24:31,691 - INFO - Deep scraping domain: 'decentro.tech' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:24:31,691 - INFO - Discovering content URLs for https://decentro.tech
+2025-12-03 01:24:31,732 - INFO - Successfully retrieved 5 news articles for 'LeapFinance'
+2025-12-03 01:24:32,233 - INFO - Successfully retrieved 10 news articles for 'Visa'
+2025-12-03 01:24:32,666 - INFO - Successfully scraped 4 unique content items from 'i-exceed.com'
+2025-12-03 01:24:32,672 - INFO - Deep scraping domain: 'leapfinance.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:24:32,673 - INFO - Discovering content URLs for https://leapfinance.com
+2025-12-03 01:24:33,345 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:24:33,563 - INFO - Deep scraping domain: 'visa.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:24:33,563 - INFO - Discovering content URLs for https://visa.com
+2025-12-03 01:24:34,062 - INFO - Successfully scraped 0 unique content items from 'm2pfintech.com'
+2025-12-03 01:24:34,062 - WARNING - No content found for domain 'm2pfintech.com'
+2025-12-03 01:24:34,289 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:24:34,401 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:24:34,764 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:24:35,627 - INFO - Successfully scraped 0 unique content items from 'decentro.tech'
+2025-12-03 01:24:35,628 - WARNING - No content found for domain 'decentro.tech'
+2025-12-03 01:24:35,873 - INFO - Successfully scraped 3 unique content items from 'leapfinance.com'
+2025-12-03 01:24:41,344 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:24:44,088 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:24:47,594 - INFO - Successfully scraped 1 unique content items from 'visa.com'
+2025-12-03 01:24:51,425 - ERROR - Error processing request: At key 'status': Can receive only one value per step. Use an Annotated key to handle multiple values.
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_CONCURRENT_GRAPH_UPDATE
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 141, in websocket_endpoint
+    async for event in workflow_app.astream_events(initial_state, version="v1"):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\runnables\base.py", line 1540, in astream_events
+    async for event in event_stream:
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\tracers\event_stream.py", line 806, in _astream_events_implementation_v1
+    async for log in _astream_log_implementation(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\tracers\log_stream.py", line 747, in _astream_log_implementation
+    await task
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\tracers\log_stream.py", line 699, in consume_astream
+    async for chunk in runnable.astream(value, config, **kwargs):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\pregel\main.py", line 2954, in astream
+    loop.after_tick()
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\pregel\_loop.py", line 525, in after_tick
+    self.updated_channels = apply_writes(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\pregel\_algo.py", line 295, in apply_writes
+    if channels[chan].update(vals) and next_version is not None:
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langgraph\channels\last_value.py", line 64, in update
+    raise InvalidUpdateError(msg)
+langgraph.errors.InvalidUpdateError: At key 'status': Can receive only one value per step. Use an Annotated key to handle multiple values.
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_CONCURRENT_GRAPH_UPDATE
+2025-12-03 01:26:08,892 - INFO - Client disconnected
+2025-12-03 01:26:18,620 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:26:18,639 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:26:18,639 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:26:18,639 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:26:18,697 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:26:18,697 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:26:18,701 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:26:18,701 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:26:18,701 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:26:18,705 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:26:18,705 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:26:18,705 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:26:18,706 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:26:18,710 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:26:18,710 - INFO - NewsSearchTool initialized.
+2025-12-03 01:26:18,710 - INFO - DeepScraperTool initialized.
+2025-12-03 01:26:18,710 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:26:18,711 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:26:18,711 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:46:41,439 - INFO - Client disconnected
+2025-12-03 01:46:49,658 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:46:49,672 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:46:49,672 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:46:49,672 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:46:49,795 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:46:49,795 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:46:49,797 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:46:49,797 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:46:49,797 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:46:49,801 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:46:49,801 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:46:49,801 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:46:49,801 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:46:49,803 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:46:49,803 - INFO - NewsSearchTool initialized.
+2025-12-03 01:46:49,803 - INFO - DeepScraperTool initialized.
+2025-12-03 01:46:49,803 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:46:49,803 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:46:49,803 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:49:36,441 - INFO - Client disconnected
+2025-12-03 01:51:28,019 - INFO - Received message: hey hi
+2025-12-03 01:51:29,453 - INFO - Supervisor decision: greeting
+2025-12-03 01:52:04,768 - INFO - Received message: I want to find mid-size fintech companies in Chennai, and my product is Voice AI Solutions for Enterprises with: -  Lowest latency - 10,000 calls per minute concurrency - Very highly reliable and human-like voice
+2025-12-03 01:52:05,942 - INFO - Supervisor decision: execute_workflow
+2025-12-03 01:52:06,048 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 01:52:07,333 - INFO - Executing Google search with query: '{"query": "top fintech companies Chennai", "max_results": 5}' and max_results: 10
+2025-12-03 01:52:12,184 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 01:52:13,963 - INFO - Processing 6 URLs for company extraction
+2025-12-03 01:52:13,964 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-chennai
+2025-12-03 01:52:14,912 - INFO - Successfully scraped 8643 characters from https://www.ambitionbox.com/fintech-companies-in-chennai
+2025-12-03 01:52:17,381 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-chennai
+2025-12-03 01:52:17,382 - INFO - Scraping URL: https://builtinchennai.in/articles/fintech-companies-in-chennai
+2025-12-03 01:52:18,401 - INFO - Successfully scraped 4611 characters from https://builtinchennai.in/articles/fintech-companies-in-chennai
+2025-12-03 01:52:21,433 - INFO - Extracted 10 companies from https://builtinchennai.in/articles/fintech-companies-in-chennai
+2025-12-03 01:52:21,433 - INFO - Scraping URL: https://www.naukri.com/fintech-payments-companies-in-chennai-ind114l183
+2025-12-03 01:52:21,665 - INFO - Successfully scraped 0 characters from https://www.naukri.com/fintech-payments-companies-in-chennai-ind114l183
+2025-12-03 01:52:21,668 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-chennai-india/__PiyBOW5hZ0r4JCV00_c0IrUXlYzgCLtSQP5hdn7m8Ek/companies
+2025-12-03 01:52:22,906 - INFO - Successfully scraped 5219 characters from https://tracxn.com/d/explore/fintech-startups-in-chennai-india/__PiyBOW5hZ0r4JCV00_c0IrUXlYzgCLtSQP5hdn7m8Ek/companies
+2025-12-03 01:52:25,085 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-chennai-india/__PiyBOW5hZ0r4JCV00_c0IrUXlYzgCLtSQP5hdn7m8Ek/companies
+2025-12-03 01:52:25,085 - INFO - Scraping URL: https://www.f6s.com/companies/payments/india/tamil-nadu/chennai/co
+2025-12-03 01:52:25,639 - ERROR - Failed to scrape https://www.f6s.com/companies/payments/india/tamil-nadu/chennai/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/payments/india/tamil-nadu/chennai/co
+2025-12-03 01:52:25,640 - INFO - Scraping URL: https://www.deccanchronicle.com/technology/in-other-news/290120/top-5-fintech-companies-of-chennai-next-emerging-fintech-hub-of-in.html
+2025-12-03 01:52:26,601 - INFO - Successfully scraped 4016 characters from https://www.deccanchronicle.com/technology/in-other-news/290120/top-5-fintech-companies-of-chennai-next-emerging-fintech-hub-of-in.html
+2025-12-03 01:52:29,019 - INFO - Extracted 6 companies from https://www.deccanchronicle.com/technology/in-other-news/290120/top-5-fintech-companies-of-chennai-next-emerging-fintech-hub-of-in.html
+2025-12-03 01:52:29,020 - INFO - Total: 2 unique companies from 4 URLs (2 failed)
+2025-12-03 01:52:29,930 - INFO - Searching for emails at domain: flexiloans.com
+2025-12-03 01:52:31,232 - INFO - Found 10 emails for flexiloans.com
+2025-12-03 01:52:32,194 - INFO - Searching for emails at domain: bankbazaar.com
+2025-12-03 01:52:33,392 - INFO - Found 10 emails for bankbazaar.com
+2025-12-03 01:52:34,578 - INFO - Found 2 leads.
+2025-12-03 01:52:34,587 - ERROR - Error processing request: 
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\protocol.py", line 945, in transfer_data
+    message = await self.read_message()
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\protocol.py", line 1015, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\protocol.py", line 1090, in read_data_frame
+    frame = await self.read_frame(max_size)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\protocol.py", line 1147, in read_frame
+    frame = await Frame.read(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\framing.py", line 71, in read
+    data = await reader(2)
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python310\lib\asyncio\streams.py", line 707, in readexactly
+    await self._wait_for_data('readexactly')
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python310\lib\asyncio\streams.py", line 501, in _wait_for_data
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 332, in asgi_send
+    await self.send(data)  # type: ignore[arg-type]
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\protocol.py", line 620, in send
+    await self.ensure_open()
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\websockets\legacy\protocol.py", line 921, in ensure_open
+    raise self.connection_closed_exc()
+websockets.exceptions.ConnectionClosedError: sent 1012 (service restart); no close frame received
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\starlette\websockets.py", line 86, in send
+    await self._send(message)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\starlette\_exception_handler.py", line 39, in sender
+    await send(message)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 345, in asgi_send
+    raise ClientDisconnected from exc
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 184, in websocket_endpoint
+    await websocket.send_json({
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\starlette\websockets.py", line 176, in send_json
+    await self.send({"type": "websocket.send", "text": text})
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\starlette\websockets.py", line 89, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect
+2025-12-03 01:52:34,625 - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-12-03 01:56:14,113 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 01:56:14,128 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 01:56:14,128 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:56:14,128 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 01:56:14,184 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:56:14,184 - INFO - GoogleSearchTool initialized.
+2025-12-03 01:56:14,186 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 01:56:14,186 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 01:56:14,186 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 01:56:14,189 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 01:56:14,189 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 01:56:14,189 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 01:56:14,189 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 01:56:14,191 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 01:56:14,192 - INFO - NewsSearchTool initialized.
+2025-12-03 01:56:14,192 - INFO - DeepScraperTool initialized.
+2025-12-03 01:56:14,192 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 01:56:14,192 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 01:56:14,192 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 01:56:14,213 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 01:56:15,647 - INFO - Executing Google search with query: '{"query": "top AI companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 01:56:18,404 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 01:56:19,695 - INFO - Processing 3 URLs for company extraction
+2025-12-03 01:56:19,695 - INFO - Scraping URL: https://www.guvi.in/blog/top-ai-companies-in-bangalore/
+2025-12-03 01:56:20,984 - INFO - Successfully scraped 34679 characters from https://www.guvi.in/blog/top-ai-companies-in-bangalore/
+2025-12-03 01:56:23,582 - INFO - Extracted 5 companies from https://www.guvi.in/blog/top-ai-companies-in-bangalore/
+2025-12-03 01:56:23,582 - INFO - Scraping URL: https://www.linkedin.com/pulse/top-ai-companies-bangalore-guviofficial-bknxc
+2025-12-03 01:56:24,788 - INFO - Successfully scraped 6139 characters from https://www.linkedin.com/pulse/top-ai-companies-bangalore-guviofficial-bknxc
+2025-12-03 01:56:26,519 - INFO - Extracted 10 companies from https://www.linkedin.com/pulse/top-ai-companies-bangalore-guviofficial-bknxc
+2025-12-03 01:56:26,519 - INFO - Scraping URL: https://builtin.com/articles/ai-companies-in-bangalore
+2025-12-03 01:56:28,886 - INFO - Successfully scraped 9401 characters from https://builtin.com/articles/ai-companies-in-bangalore
+2025-12-03 01:56:32,325 - INFO - Extracted 10 companies from https://builtin.com/articles/ai-companies-in-bangalore
+2025-12-03 01:56:32,327 - INFO - Total: 4 unique companies from 3 URLs (0 failed)
+2025-12-03 01:56:33,003 - INFO - Searching for emails at domain: happiestminds.com
+2025-12-03 01:56:34,330 - INFO - Found 10 emails for happiestminds.com
+2025-12-03 01:56:35,023 - INFO - Searching for emails at domain: nvidia.com
+2025-12-03 01:56:35,928 - INFO - Found 10 emails for nvidia.com
+2025-12-03 01:56:36,601 - INFO - Searching for emails at domain: datarobot.com
+2025-12-03 01:56:37,864 - INFO - Found 10 emails for datarobot.com
+2025-12-03 01:56:38,738 - INFO - Searching for emails at domain: mu-sigma.com
+2025-12-03 01:56:39,973 - INFO - Found 10 emails for mu-sigma.com
+2025-12-03 01:56:42,915 - INFO - Found 4 leads.
+2025-12-03 01:56:42,927 - INFO - --- DEEP RESEARCH NODE for Happiest Minds Technologies ---
+2025-12-03 01:56:42,927 - INFO - --- DEEP RESEARCH NODE for DataRobot ---
+2025-12-03 01:56:42,927 - INFO - --- DEEP RESEARCH NODE for NVIDIA ---
+2025-12-03 01:56:42,927 - INFO - --- DEEP RESEARCH NODE for Mu Sigma ---
+2025-12-03 01:56:44,210 - INFO - Searching news for company: 'DataRobot' (last 90 days, max 10 results)
+2025-12-03 01:56:44,282 - INFO - Searching news for company: 'Mu Sigma' (last 90 days, max 10 results)
+2025-12-03 01:56:44,479 - INFO - Searching news for company: 'Happiest Minds Technologies' (last 90 days, max 10 results)
+2025-12-03 01:56:44,668 - INFO - Searching news for company: 'NVIDIA' (last 90 days, max 10 results)
+2025-12-03 01:56:53,846 - INFO - Successfully retrieved 9 news articles for 'Happiest Minds Technologies'
+2025-12-03 01:56:54,829 - INFO - Successfully retrieved 10 news articles for 'DataRobot'
+2025-12-03 01:56:54,910 - INFO - Deep scraping domain: 'happiestminds.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:56:54,910 - INFO - Discovering content URLs for https://happiestminds.com
+2025-12-03 01:56:55,545 - INFO - Deep scraping domain: 'datarobot.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:56:55,545 - INFO - Discovering content URLs for https://datarobot.com
+2025-12-03 01:56:55,593 - INFO - Successfully retrieved 9 news articles for 'NVIDIA'
+2025-12-03 01:56:56,041 - INFO - Scraping blog content from 4 URLs
+2025-12-03 01:56:56,410 - INFO - Deep scraping domain: 'nvidia.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:56:56,410 - INFO - Discovering content URLs for https://nvidia.com
+2025-12-03 01:56:56,901 - INFO - Scraping blog content from 7 URLs
+2025-12-03 01:56:57,647 - INFO - Successfully retrieved 9 news articles for 'Mu Sigma'
+2025-12-03 01:56:58,384 - INFO - Scraping press releases from 8 URLs
+2025-12-03 01:56:58,481 - INFO - Deep scraping domain: 'mu-sigma.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 01:56:58,481 - INFO - Discovering content URLs for https://mu-sigma.com
+2025-12-03 01:56:59,060 - INFO - Scraping blog content from 47 URLs
+2025-12-03 01:56:59,868 - INFO - Successfully scraped 16 unique content items from 'happiestminds.com'
+2025-12-03 01:57:00,049 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:57:00,524 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:57:00,787 - INFO - Successfully scraped 2 unique content items from 'datarobot.com'
+2025-12-03 01:57:02,617 - INFO - Scraping blog content from 1 URLs
+2025-12-03 01:57:04,891 - INFO - Successfully scraped 6 unique content items from 'nvidia.com'
+2025-12-03 01:57:05,093 - INFO - Scraping press releases from 1 URLs
+2025-12-03 01:57:06,606 - INFO - Successfully scraped 1 unique content items from 'mu-sigma.com'
+2025-12-03 01:57:14,345 - INFO - --- OUTREACH NODE for None ---
+2025-12-03 02:14:02,603 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 02:14:02,616 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 02:14:02,616 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:14:02,617 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 02:14:02,663 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:14:02,663 - INFO - GoogleSearchTool initialized.
+2025-12-03 02:14:02,666 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 02:14:02,667 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 02:14:02,667 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 02:14:02,670 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 02:14:02,670 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 02:14:02,670 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:14:02,670 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 02:14:02,673 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:14:02,673 - INFO - NewsSearchTool initialized.
+2025-12-03 02:14:02,673 - INFO - DeepScraperTool initialized.
+2025-12-03 02:14:02,673 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 02:14:02,674 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 02:14:02,675 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 02:15:42,791 - INFO - Received message: Find me mid-size FinTech companies in Bangalore. I want just maximum five leads. My product is basically voice for enterprises, lowest latency and we offer concurrency up to 10,000 calls per minute. Instructions for the agent use minimal resources as possible. I just want five leads. Don't use too many tools.
+2025-12-03 02:15:44,884 - INFO - Supervisor decision: execute_workflow
+2025-12-03 02:15:44,933 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 02:15:46,445 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 02:15:46,803 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 02:15:48,201 - INFO - Processing 5 URLs for company extraction
+2025-12-03 02:15:48,202 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:15:49,816 - INFO - Successfully scraped 14327 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:15:54,179 - INFO - Extracted 5 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:15:54,180 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:15:54,654 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:15:58,271 - INFO - Extracted 5 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:15:58,271 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:15:58,753 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:15:58,755 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:16:00,325 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:16:02,014 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:16:02,014 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-03 02:16:02,425 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2?page=2
+2025-12-03 02:16:02,427 - INFO - Total: 0 unique companies from 3 URLs (2 failed)
+2025-12-03 02:16:03,863 - INFO - Executing Google search with query: '{"query": "list of fintech startups Bangalore with funding", "max_results": 5}' and max_results: 10
+2025-12-03 02:16:06,243 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 02:16:07,590 - INFO - Processing 5 URLs for company extraction
+2025-12-03 02:16:07,590 - INFO - Scraping URL: https://growthlist.co/bangalore-startups/
+2025-12-03 02:16:09,233 - INFO - Successfully scraped 19964 characters from https://growthlist.co/bangalore-startups/
+2025-12-03 02:16:19,657 - INFO - Extracted 5 companies from https://growthlist.co/bangalore-startups/
+2025-12-03 02:16:19,657 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:16:20,125 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:16:22,025 - INFO - Extracted 5 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:16:22,025 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:16:22,240 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:16:22,241 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:23,570 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:24,485 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:24,485 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:16:24,767 - INFO - Successfully scraped 14327 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:16:28,887 - INFO - Extracted 5 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:16:28,887 - INFO - Total: 6 unique companies from 4 URLs (1 failed)
+2025-12-03 02:16:30,131 - INFO - Searching for emails at domain: udhaar.co
+2025-12-03 02:16:31,452 - INFO - Found 2 emails for udhaar.co
+2025-12-03 02:16:35,666 - INFO - Processing 5 URLs for company extraction
+2025-12-03 02:16:35,666 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:16:35,975 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:16:38,590 - INFO - Extracted 5 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:16:38,591 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:16:38,912 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:16:38,914 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:40,160 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:41,043 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:41,044 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:16:41,280 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:16:41,282 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:16:42,323 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:16:43,505 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:16:43,505 - INFO - Total: 1 unique companies from 3 URLs (2 failed)
+2025-12-03 02:16:44,709 - INFO - Executing Google search with query: '{"query": "Bangalore fintech companies funding rounds", "max_results": 5}' and max_results: 10
+2025-12-03 02:16:52,029 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 02:16:53,520 - INFO - Processing 8 URLs for company extraction
+2025-12-03 02:16:53,520 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 02:16:54,940 - INFO - Successfully scraped 4896 characters from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 02:16:56,949 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 02:16:56,949 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:58,125 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:58,777 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:16:58,777 - INFO - Scraping URL: https://www.fintechweekly.com/magazine/articles/bengaluru-fintech-ecosystem-india-h1-2025-funding-trends
+2025-12-03 02:17:00,395 - INFO - Successfully scraped 10139 characters from https://www.fintechweekly.com/magazine/articles/bengaluru-fintech-ecosystem-india-h1-2025-funding-trends
+2025-12-03 02:17:04,113 - INFO - Extracted 5 companies from https://www.fintechweekly.com/magazine/articles/bengaluru-fintech-ecosystem-india-h1-2025-funding-trends
+2025-12-03 02:17:04,113 - INFO - Scraping URL: https://www.newindianexpress.com/business/2025/Jul/04/fintech-sector-sees-5-y-o-y-drop-in-funding-to-889-million-in-h1-2025
+2025-12-03 02:17:05,495 - INFO - Successfully scraped 3153 characters from https://www.newindianexpress.com/business/2025/Jul/04/fintech-sector-sees-5-y-o-y-drop-in-funding-to-889-million-in-h1-2025
+2025-12-03 02:17:07,619 - INFO - Extracted 5 companies from https://www.newindianexpress.com/business/2025/Jul/04/fintech-sector-sees-5-y-o-y-drop-in-funding-to-889-million-in-h1-2025
+2025-12-03 02:17:07,619 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:17:07,897 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:17:10,051 - INFO - Extracted 5 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:17:10,051 - INFO - Scraping URL: https://growthlist.co/bangalore-startups/
+2025-12-03 02:17:11,915 - INFO - Successfully scraped 19964 characters from https://growthlist.co/bangalore-startups/
+2025-12-03 02:17:23,866 - INFO - Extracted 5 companies from https://growthlist.co/bangalore-startups/
+2025-12-03 02:17:23,866 - INFO - Scraping URL: https://f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:17:25,103 - ERROR - Failed to scrape https://f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:17:25,105 - INFO - Scraping URL: https://explodingtopics.com/startups/finance/bangalore
+2025-12-03 02:17:26,789 - INFO - Successfully scraped 5572 characters from https://explodingtopics.com/startups/finance/bangalore
+2025-12-03 02:17:28,894 - INFO - Extracted 5 companies from https://explodingtopics.com/startups/finance/bangalore
+2025-12-03 02:17:28,894 - INFO - Total: 6 unique companies from 7 URLs (1 failed)
+2025-12-03 02:17:30,408 - INFO - Searching for emails at domain: razorpay.com
+2025-12-03 02:17:31,747 - INFO - Found 10 emails for razorpay.com
+2025-12-03 02:17:32,478 - INFO - Searching for emails at domain: cred.club
+2025-12-03 02:17:33,923 - INFO - Found 7 emails for cred.club
+2025-12-03 02:17:34,540 - INFO - Searching for emails at domain: phonepe.com
+2025-12-03 02:17:35,277 - INFO - Found 10 emails for phonepe.com
+2025-12-03 02:17:35,949 - INFO - Searching for emails at domain: zerodha.com
+2025-12-03 02:17:37,105 - INFO - Found 10 emails for zerodha.com
+2025-12-03 02:17:37,805 - INFO - Searching for emails at domain: udhaar.co
+2025-12-03 02:17:38,995 - INFO - Found 2 emails for udhaar.co
+2025-12-03 02:17:40,852 - INFO - Found 5 leads.
+2025-12-03 02:17:40,877 - INFO - --- DEEP RESEARCH NODE for Razorpay ---
+2025-12-03 02:17:40,877 - INFO - --- DEEP RESEARCH NODE for CRED ---
+2025-12-03 02:17:40,878 - INFO - --- DEEP RESEARCH NODE for PhonePe ---
+2025-12-03 02:17:40,880 - INFO - --- DEEP RESEARCH NODE for Zerodha ---
+2025-12-03 02:17:40,881 - INFO - --- DEEP RESEARCH NODE for Udhaar ---
+2025-12-03 02:17:41,883 - INFO - Searching news for company: 'CRED' (last 90 days, max 10 results)
+2025-12-03 02:17:42,354 - INFO - Searching news for company: 'Zerodha' (last 90 days, max 10 results)
+2025-12-03 02:17:42,563 - INFO - Searching news for company: 'PhonePe' (last 90 days, max 10 results)
+2025-12-03 02:17:42,590 - INFO - Searching news for company: 'Udhaar' (last 90 days, max 10 results)
+2025-12-03 02:17:42,942 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 10 results)
+2025-12-03 02:17:42,975 - INFO - Successfully retrieved 7 news articles for 'Udhaar'
+2025-12-03 02:17:44,113 - INFO - Deep scraping domain: 'udhaar.co' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:17:44,113 - INFO - Discovering content URLs for https://udhaar.co
+2025-12-03 02:17:44,408 - ERROR - Error finding content URLs for https://udhaar.co: HTTPSConnectionPool(host='udhaar.co', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)')))
+2025-12-03 02:17:44,408 - INFO - Successfully scraped 0 unique content items from 'udhaar.co'
+2025-12-03 02:17:44,408 - WARNING - No content found for domain 'udhaar.co'
+2025-12-03 02:17:52,958 - INFO - Successfully retrieved 9 news articles for 'CRED'
+2025-12-03 02:17:53,174 - INFO - Successfully retrieved 10 news articles for 'PhonePe'
+2025-12-03 02:17:53,849 - INFO - Deep scraping domain: 'phonepe.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:17:53,849 - INFO - Discovering content URLs for https://phonepe.com
+2025-12-03 02:17:54,027 - INFO - Deep scraping domain: 'cred.club' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:17:54,027 - INFO - Discovering content URLs for https://cred.club
+2025-12-03 02:17:54,770 - INFO - Scraping blog content from 1 URLs
+2025-12-03 02:17:55,140 - INFO - Scraping blog content from 3 URLs
+2025-12-03 02:17:55,245 - INFO - Scraping press releases from 1 URLs
+2025-12-03 02:17:55,363 - INFO - Successfully retrieved 10 news articles for 'Razorpay'
+2025-12-03 02:17:55,798 - INFO - Successfully scraped 4 unique content items from 'phonepe.com'
+2025-12-03 02:17:55,886 - INFO - Successfully scraped 0 unique content items from 'cred.club'
+2025-12-03 02:17:55,887 - WARNING - No content found for domain 'cred.club'
+2025-12-03 02:17:56,680 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:17:56,680 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-03 02:17:57,526 - INFO - Successfully retrieved 9 news articles for 'Zerodha'
+2025-12-03 02:17:58,974 - INFO - Deep scraping domain: 'zerodha.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:17:59,004 - INFO - Discovering content URLs for https://zerodha.com
+2025-12-03 02:17:59,449 - INFO - Scraping blog content from 6 URLs
+2025-12-03 02:17:59,994 - INFO - Scraping blog content from 3 URLs
+2025-12-03 02:18:00,597 - INFO - Scraping press releases from 2 URLs
+2025-12-03 02:18:00,885 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-03 02:18:01,092 - INFO - Successfully scraped 2 unique content items from 'zerodha.com'
+2025-12-03 02:18:08,968 - INFO - --- OUTREACH NODE for None ---
+2025-12-03 02:18:10,387 - INFO - Template selector received: company=Udhaar, signals={'recent_funding': '$6 million in seed funding raised in November 2021.', 'growth_indicators': ['Secured significant seed funding to expand operations and product offerings.', 'Focus on digitizing small businesses in Pakistan.'], 'recent_milestones': ['Successful seed funding round.', 'Launch of Udhaar Book for small business bookkeeping.']}
+2025-12-03 02:18:12,412 - INFO - Email persister received: lead_email=info@udhaar.co, subject=Congratulations on your seed funding, Udhaar!
+2025-12-03 02:18:12,473 - ERROR - Error saving outreach email: (sqlite3.OperationalError) no such table: leads
+[SQL: SELECT leads.id AS leads_id, leads.lead_id AS leads_lead_id, leads.name AS leads_name, leads.location AS leads_location, leads.industry AS leads_industry, leads.website AS leads_website, leads.domain AS leads_domain, leads.size AS leads_size, leads.employees AS leads_employees, leads.revenue_estimate AS leads_revenue_estimate, leads.technology_stack AS leads_technology_stack, leads.extra_info AS leads_extra_info, leads.linkedin_url AS leads_linkedin_url, leads.twitter_url AS leads_twitter_url, leads.email AS leads_email, leads.email_verified AS leads_email_verified, leads.email_confidence AS leads_email_confidence, leads.email_source AS leads_email_source, leads.contact_person AS leads_contact_person, leads.contact_title AS leads_contact_title, leads.contact_department AS leads_contact_department, leads.contact_seniority AS leads_contact_seniority, leads.phone AS leads_phone, leads.alternative_emails AS leads_alternative_emails, leads.is_qualified AS leads_is_qualified, leads.qualification_score AS leads_qualification_score, leads.qualification_reason AS leads_qualification_reason, leads.qualification_grade AS leads_qualification_grade, leads.criteria_scores AS leads_criteria_scores, leads.pain_points AS leads_pain_points, leads.pipeline_status AS leads_pipeline_status, leads.created_at AS leads_created_at, leads.updated_at AS leads_updated_at, leads.email_enriched_at AS leads_email_enriched_at, leads.qualified_at AS leads_qualified_at, leads.source_query AS leads_source_query, leads.pipeline_id AS leads_pipeline_id 
+FROM leads 
+WHERE leads.email = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('info@udhaar.co', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-03 02:22:10,749 - INFO - Client disconnected
+2025-12-03 02:22:19,408 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 02:22:19,430 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 02:22:19,430 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:22:19,431 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 02:22:19,490 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:22:19,491 - INFO - GoogleSearchTool initialized.
+2025-12-03 02:22:19,495 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 02:22:19,496 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 02:22:19,496 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 02:22:19,501 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 02:22:19,501 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 02:22:19,501 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:22:19,501 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 02:22:19,504 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:22:19,505 - INFO - NewsSearchTool initialized.
+2025-12-03 02:22:19,505 - INFO - DeepScraperTool initialized.
+2025-12-03 02:22:19,505 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 02:22:19,505 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 02:22:19,505 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 02:22:34,638 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 02:22:34,650 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 02:22:34,651 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:22:34,651 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 02:22:34,671 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:22:34,671 - INFO - GoogleSearchTool initialized.
+2025-12-03 02:22:34,674 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 02:22:34,674 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 02:22:34,674 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 02:22:34,675 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 02:22:34,675 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 02:22:34,676 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:22:34,676 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 02:22:34,678 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:22:34,678 - INFO - NewsSearchTool initialized.
+2025-12-03 02:22:34,678 - INFO - DeepScraperTool initialized.
+2025-12-03 02:22:34,678 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 02:22:34,679 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 02:22:34,679 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 02:22:35,940 - INFO - Database tables created successfully
+2025-12-03 02:22:35,940 - INFO - Database initialized
+2025-12-03 02:31:56,596 - INFO - Client disconnected
+2025-12-03 02:36:23,107 - INFO - Client disconnected
+2025-12-03 02:36:39,337 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 02:36:39,365 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 02:36:39,366 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:36:39,366 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 02:36:39,647 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:36:39,647 - INFO - GoogleSearchTool initialized.
+2025-12-03 02:36:39,654 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 02:36:39,655 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 02:36:39,655 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 02:36:39,661 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 02:36:39,661 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 02:36:39,662 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:36:39,662 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 02:36:39,667 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:36:39,668 - INFO - NewsSearchTool initialized.
+2025-12-03 02:36:39,668 - INFO - DeepScraperTool initialized.
+2025-12-03 02:36:39,668 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 02:36:39,669 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 02:36:39,669 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 02:36:39,924 - INFO - Database tables created successfully
+2025-12-03 02:36:39,924 - INFO - Database initialized
+2025-12-03 02:37:32,864 - INFO - Received message: Find me mid-size FinTech companies in Bangalore. I want just maximum five leads. My product is basically voice for enterprises, lowest latency and we offer concurrency up to 10,000 calls per minute. Instructions for the agent use minimal resources as possible. I just want five leads. Don't use too many tools.
+2025-12-03 02:37:34,792 - INFO - Supervisor decision: execute_workflow
+2025-12-03 02:37:34,803 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 02:37:36,337 - INFO - Executing Google search with query: '{"query": "top fintech startups Bangalore mid-size", "max_results": 5}' and max_results: 10
+2025-12-03 02:37:38,255 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 02:37:39,585 - INFO - Processing 5 URLs for company extraction
+2025-12-03 02:37:39,585 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:37:40,809 - INFO - Successfully scraped 14327 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:37:47,594 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:37:47,594 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:37:48,006 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:37:50,852 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:37:50,852 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:37:51,487 - INFO - Successfully scraped 6067 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:37:54,838 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:37:54,839 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:37:55,146 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:37:55,149 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:37:55,565 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:37:55,569 - INFO - Total: 1 unique companies from 3 URLs (2 failed)
+2025-12-03 02:37:56,573 - INFO - Executing Google search with query: '{"query": "list of mid-size fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 02:37:58,631 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 02:38:00,140 - INFO - Processing 8 URLs for company extraction
+2025-12-03 02:38:00,141 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:38:00,438 - INFO - Successfully scraped 14327 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:38:07,047 - INFO - Extracted 10 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 02:38:07,047 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:38:07,271 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:38:09,426 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 02:38:09,426 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:38:09,790 - INFO - Successfully scraped 6067 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:38:12,937 - INFO - Extracted 10 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 02:38:12,937 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:38:13,105 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 02:38:13,107 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:38:13,382 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 02:38:13,383 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:38:14,990 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:38:16,873 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 02:38:16,873 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:38:18,251 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:38:18,950 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 02:38:18,951 - INFO - Scraping URL: https://www.cashfree.com/blog/fintech-companies-in-india/
+2025-12-03 02:38:19,366 - INFO - Successfully scraped 25198 characters from https://www.cashfree.com/blog/fintech-companies-in-india/
+2025-12-03 02:38:21,613 - INFO - Extracted 8 companies from https://www.cashfree.com/blog/fintech-companies-in-india/
+2025-12-03 02:38:21,614 - INFO - Total: 1 unique companies from 6 URLs (2 failed)
+2025-12-03 02:38:23,091 - INFO - Searching for emails at domain: decentro.tech
+2025-12-03 02:38:24,348 - INFO - Found 10 emails for decentro.tech
+2025-12-03 02:38:25,345 - INFO - Searching for emails at domain: leapfinance.com
+2025-12-03 02:38:26,562 - INFO - Found 9 emails for leapfinance.com
+2025-12-03 02:38:27,377 - INFO - Searching for emails at domain: sensibull.com
+2025-12-03 02:38:28,548 - INFO - Found 9 emails for sensibull.com
+2025-12-03 02:38:29,591 - INFO - Searching for emails at domain: moneytap.com
+2025-12-03 02:38:30,792 - INFO - Found 10 emails for moneytap.com
+2025-12-03 02:38:31,766 - INFO - Searching for emails at domain: smallcase.com
+2025-12-03 02:38:32,911 - INFO - Found 10 emails for smallcase.com
+2025-12-03 02:38:35,460 - INFO - Found 5 leads.
+2025-12-03 02:38:35,595 - INFO - --- DEEP RESEARCH NODE for Decentro ---
+2025-12-03 02:38:35,595 - INFO - --- DEEP RESEARCH NODE for Leap Finance ---
+2025-12-03 02:38:35,599 - INFO - --- DEEP RESEARCH NODE for Sensibull ---
+2025-12-03 02:38:35,599 - INFO - --- DEEP RESEARCH NODE for MoneyTap ---
+2025-12-03 02:38:35,610 - INFO - --- DEEP RESEARCH NODE for Smallcase ---
+2025-12-03 02:38:36,879 - INFO - Searching news for company: 'Decentro' (last 90 days, max 10 results)
+2025-12-03 02:38:37,179 - INFO - Searching news for company: 'MoneyTap' (last 90 days, max 10 results)
+2025-12-03 02:38:37,236 - INFO - Searching news for company: 'Sensibull' (last 90 days, max 10 results)
+2025-12-03 02:38:37,303 - INFO - Searching news for company: 'Smallcase' (last 90 days, max 10 results)
+2025-12-03 02:38:37,568 - INFO - Searching news for company: 'Leap Finance' (last 90 days, max 10 results)
+2025-12-03 02:38:49,461 - INFO - Successfully retrieved 9 news articles for 'Smallcase'
+2025-12-03 02:38:49,941 - INFO - Successfully retrieved 9 news articles for 'Sensibull'
+2025-12-03 02:38:50,359 - INFO - Deep scraping domain: 'smallcase.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:38:50,360 - INFO - Discovering content URLs for https://smallcase.com
+2025-12-03 02:38:51,142 - INFO - Deep scraping domain: 'sensibull.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:38:51,146 - INFO - Scraping blog content from 1 URLs
+2025-12-03 02:38:51,146 - INFO - Discovering content URLs for https://sensibull.com
+2025-12-03 02:38:51,741 - INFO - Scraping press releases from 1 URLs
+2025-12-03 02:38:52,007 - INFO - Successfully scraped 3 unique content items from 'smallcase.com'
+2025-12-03 02:38:52,631 - INFO - Successfully retrieved 10 news articles for 'MoneyTap'
+2025-12-03 02:38:53,621 - INFO - Scraping blog content from 2 URLs
+2025-12-03 02:38:54,170 - INFO - Deep scraping domain: 'moneytap.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:38:54,170 - INFO - Discovering content URLs for https://moneytap.com
+2025-12-03 02:38:54,876 - INFO - Successfully scraped 1 unique content items from 'sensibull.com'
+2025-12-03 02:38:55,900 - INFO - Scraping blog content from 1 URLs
+2025-12-03 02:38:56,011 - INFO - Successfully retrieved 10 news articles for 'Decentro'
+2025-12-03 02:38:56,451 - ERROR - Error scraping content list from https://moneytap.com/resources/: 404 Client Error: Not Found for url: https://www.moneytap.com/resources/
+2025-12-03 02:38:56,456 - INFO - Scraping press releases from 1 URLs
+2025-12-03 02:38:56,554 - INFO - Deep scraping domain: 'decentro.tech' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:38:56,554 - INFO - Discovering content URLs for https://decentro.tech
+2025-12-03 02:38:57,117 - INFO - Successfully scraped 0 unique content items from 'moneytap.com'
+2025-12-03 02:38:57,118 - WARNING - No content found for domain 'moneytap.com'
+2025-12-03 02:38:58,323 - INFO - Scraping blog content from 1 URLs
+2025-12-03 02:38:58,960 - INFO - Successfully scraped 0 unique content items from 'decentro.tech'
+2025-12-03 02:38:58,960 - WARNING - No content found for domain 'decentro.tech'
+2025-12-03 02:39:03,627 - INFO - Successfully retrieved 9 news articles for 'Leap Finance'
+2025-12-03 02:39:04,896 - INFO - Deep scraping domain: 'leapfinance.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 02:39:04,896 - INFO - Discovering content URLs for https://leapfinance.com
+2025-12-03 02:39:06,253 - INFO - Scraping blog content from 1 URLs
+2025-12-03 02:39:06,655 - INFO - Scraping press releases from 1 URLs
+2025-12-03 02:39:07,045 - INFO - Successfully scraped 3 unique content items from 'leapfinance.com'
+2025-12-03 02:39:12,053 - INFO - --- OUTREACH NODE for None ---
+2025-12-03 02:39:14,388 - INFO - Template selector received: company=Smallcase, signals={'recent_funding': '$50 million Series D led by Elev8 Venture Partners (March 2025)', 'growth_indicators': ['Expansion into mutual fund offerings', 'Introduction of new model portfolios', 'Launch of direct mutual fund investing platform'], 'recent_milestones': ['Secured $50 million in Series D funding', 'Planning to launch mutual fund vertical by June 2024', 'Launched direct mutual fund investing on their platform']}
+2025-12-03 02:39:16,618 - INFO - Email persister received: lead_email=None, subject=Congrats on the Series D & Scaling Smallcase!
+2025-12-03 02:48:41,378 - INFO - Client disconnected
+2025-12-03 02:50:52,362 - INFO - Client disconnected
+2025-12-03 02:51:03,878 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 02:51:03,908 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 02:51:03,908 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:51:03,908 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 02:51:04,081 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:51:04,082 - INFO - GoogleSearchTool initialized.
+2025-12-03 02:51:04,100 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 02:51:04,100 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 02:51:04,101 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 02:51:04,109 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 02:51:04,110 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 02:51:04,110 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:51:04,110 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 02:51:04,116 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:51:04,117 - INFO - NewsSearchTool initialized.
+2025-12-03 02:51:04,117 - INFO - DeepScraperTool initialized.
+2025-12-03 02:51:04,117 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 02:51:04,119 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 02:51:04,119 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 02:51:04,317 - INFO - Database tables created successfully
+2025-12-03 02:51:04,317 - INFO - Database initialized
+2025-12-03 02:51:20,028 - INFO - Client disconnected
+2025-12-03 02:51:27,816 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 02:51:27,833 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 02:51:27,833 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:51:27,833 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 02:51:27,862 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:51:27,862 - INFO - GoogleSearchTool initialized.
+2025-12-03 02:51:27,866 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 02:51:27,867 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 02:51:27,867 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 02:51:27,871 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 02:51:27,872 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 02:51:27,872 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 02:51:27,872 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 02:51:27,875 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 02:51:27,875 - INFO - NewsSearchTool initialized.
+2025-12-03 02:51:27,876 - INFO - DeepScraperTool initialized.
+2025-12-03 02:51:27,876 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 02:51:27,876 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 02:51:27,876 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 02:51:27,912 - INFO - Database tables created successfully
+2025-12-03 02:51:27,912 - INFO - Database initialized
+2025-12-03 10:12:37,061 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:12:37,072 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:12:37,072 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:12:37,072 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:12:37,147 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:12:37,147 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:12:37,149 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:12:37,149 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:12:37,149 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:12:37,152 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:12:37,152 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:12:37,152 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:12:37,152 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:12:37,153 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:12:37,153 - INFO - NewsSearchTool initialized.
+2025-12-03 10:12:37,153 - INFO - DeepScraperTool initialized.
+2025-12-03 10:12:37,153 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:12:37,153 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:12:37,155 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:12:37,236 - INFO - Database tables created successfully
+2025-12-03 10:12:37,236 - INFO - Database initialized
+2025-12-03 10:23:18,827 - INFO - Client disconnected
+2025-12-03 10:23:25,060 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:23:25,077 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:23:25,077 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:23:25,077 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:23:25,112 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:23:25,112 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:23:25,116 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:23:25,117 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:23:25,117 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:23:25,121 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:23:25,121 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:23:25,121 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:23:25,121 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:23:25,125 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:23:25,125 - INFO - NewsSearchTool initialized.
+2025-12-03 10:23:25,126 - INFO - DeepScraperTool initialized.
+2025-12-03 10:23:25,126 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:23:25,126 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:23:25,126 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:23:25,194 - INFO - Database tables created successfully
+2025-12-03 10:23:25,194 - INFO - Database initialized
+2025-12-03 10:23:30,822 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:23:30,830 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:23:30,830 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:23:30,830 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:23:30,846 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:23:30,846 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:23:30,848 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:23:30,849 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:23:30,849 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:23:30,850 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:23:30,850 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:23:30,850 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:23:30,851 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:23:30,853 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:23:30,853 - INFO - NewsSearchTool initialized.
+2025-12-03 10:23:30,853 - INFO - DeepScraperTool initialized.
+2025-12-03 10:23:30,853 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:23:30,853 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:23:30,853 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:23:30,873 - INFO - Database tables created successfully
+2025-12-03 10:23:30,873 - INFO - Database initialized
+2025-12-03 10:23:49,297 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:23:49,304 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:23:49,305 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:23:49,305 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:23:49,321 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:23:49,321 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:23:49,322 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:23:49,322 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:23:49,322 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:23:49,324 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:23:49,324 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:23:49,324 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:23:49,324 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:23:49,326 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:23:49,326 - INFO - NewsSearchTool initialized.
+2025-12-03 10:23:49,326 - INFO - DeepScraperTool initialized.
+2025-12-03 10:23:49,326 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:23:49,326 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:23:49,326 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:23:49,348 - INFO - Database tables created successfully
+2025-12-03 10:23:49,348 - INFO - Database initialized
+2025-12-03 10:25:15,136 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:25:15,143 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:25:15,143 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:25:15,143 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:25:15,159 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:25:15,159 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:25:15,160 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:25:15,161 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:25:15,161 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:25:15,162 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:25:15,162 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:25:15,162 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:25:15,163 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:25:15,164 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:25:15,164 - INFO - NewsSearchTool initialized.
+2025-12-03 10:25:15,164 - INFO - DeepScraperTool initialized.
+2025-12-03 10:25:15,164 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:25:15,164 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:25:15,164 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:25:15,185 - INFO - Database tables created successfully
+2025-12-03 10:25:15,185 - INFO - Database initialized
+2025-12-03 10:25:56,542 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:25:56,552 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:25:56,552 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:25:56,552 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:25:56,568 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:25:56,568 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:25:56,569 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:25:56,569 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:25:56,569 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:25:56,571 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:25:56,571 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:25:56,571 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:25:56,572 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:25:56,574 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:25:56,574 - INFO - NewsSearchTool initialized.
+2025-12-03 10:25:56,574 - INFO - DeepScraperTool initialized.
+2025-12-03 10:25:56,574 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:25:56,574 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:25:56,574 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:25:56,594 - INFO - Database tables created successfully
+2025-12-03 10:25:56,595 - INFO - Database initialized
+2025-12-03 10:26:16,961 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:26:16,972 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:26:16,972 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:26:16,972 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:26:16,989 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:26:16,989 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:26:16,991 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:26:16,991 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:26:16,991 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:26:16,992 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:26:16,992 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:26:16,992 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:26:16,992 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:26:16,995 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:26:16,995 - INFO - NewsSearchTool initialized.
+2025-12-03 10:26:16,995 - INFO - DeepScraperTool initialized.
+2025-12-03 10:26:16,995 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:26:16,996 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:26:16,996 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:26:17,017 - INFO - Database tables created successfully
+2025-12-03 10:26:17,017 - INFO - Database initialized
+2025-12-03 10:41:35,089 - INFO - Received message: find me mid size fintech comapnies in bangalore
+2025-12-03 10:41:36,774 - INFO - Supervisor decision: ask_info
+2025-12-03 10:41:43,013 - INFO - Received message: voice ai solutions
+2025-12-03 10:41:44,040 - INFO - Supervisor decision: execute_workflow
+2025-12-03 10:41:44,082 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 10:41:45,251 - INFO - Executing Google search with query: '{"query": "mid size fintech companies Bangalore list", "max_results": 5}' and max_results: 10
+2025-12-03 10:41:48,008 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 10:41:49,382 - INFO - Processing 8 URLs for company extraction
+2025-12-03 10:41:49,382 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 10:41:50,127 - INFO - Successfully scraped 14314 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 10:41:54,669 - INFO - Extracted 15 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 10:41:54,670 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 10:41:55,129 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 10:41:55,130 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 10:41:55,577 - INFO - Successfully scraped 6066 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 10:41:58,861 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 10:41:58,862 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 10:41:59,259 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 10:41:59,261 - INFO - Scraping URL: https://www.cashfree.com/blog/fintech-companies-in-india/
+2025-12-03 10:41:59,745 - INFO - Successfully scraped 25198 characters from https://www.cashfree.com/blog/fintech-companies-in-india/
+2025-12-03 10:42:01,601 - INFO - Extracted 8 companies from https://www.cashfree.com/blog/fintech-companies-in-india/
+2025-12-03 10:42:01,602 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 10:42:03,169 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 10:42:05,004 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 10:42:05,004 - INFO - Scraping URL: https://housing.com/news/top-fintech-companies-in-bangalore/
+2025-12-03 10:42:05,667 - INFO - Successfully scraped 10794 characters from https://housing.com/news/top-fintech-companies-in-bangalore/
+2025-12-03 10:42:08,944 - INFO - Extracted 7 companies from https://housing.com/news/top-fintech-companies-in-bangalore/
+2025-12-03 10:42:08,944 - INFO - Scraping URL: https://www.leadsquared.com/industries/finance/fintech-companies-in-india/
+2025-12-03 10:42:09,374 - ERROR - Failed to scrape https://www.leadsquared.com/industries/finance/fintech-companies-in-india/: 403 Client Error: Forbidden for url: https://www.leadsquared.com/industries/finance/fintech-companies-in-india/
+2025-12-03 10:42:09,375 - INFO - Total: 0 unique companies from 5 URLs (3 failed)
+2025-12-03 10:42:10,401 - INFO - Executing Google search with query: '{"query": "list of fintech startups Bangalore with website and description", "max_results": 5}' and max_results: 10
+2025-12-03 10:42:11,325 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 10:42:12,777 - INFO - Processing 10 URLs for company extraction
+2025-12-03 10:42:12,777 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 10:42:13,088 - INFO - Successfully scraped 14314 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 10:42:17,748 - INFO - Extracted 20 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 10:42:17,748 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 10:42:18,233 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 10:42:21,324 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 10:42:21,324 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 10:42:21,743 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 10:42:21,744 - INFO - Scraping URL: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 10:42:21,946 - ERROR - Failed to scrape https://wellfound.com/startups/l/bangalore-urban/fintech-2: 403 Client Error: Forbidden for url: https://wellfound.com/startups/l/bangalore-urban/fintech-2
+2025-12-03 10:42:21,948 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 10:42:23,232 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 10:42:23,718 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 10:42:23,718 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 10:42:24,714 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 10:42:26,258 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 10:42:26,258 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 10:42:26,677 - INFO - Successfully scraped 6099 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 10:42:29,300 - INFO - Extracted 20 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 10:42:29,300 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 10:42:30,517 - INFO - Successfully scraped 4896 characters from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 10:42:32,580 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 10:42:32,580 - INFO - Scraping URL: https://growthlist.co/bangalore-startups/
+2025-12-03 10:42:34,884 - INFO - Successfully scraped 19964 characters from https://growthlist.co/bangalore-startups/
+2025-12-03 10:42:45,275 - INFO - Extracted 20 companies from https://growthlist.co/bangalore-startups/
+2025-12-03 10:42:45,275 - INFO - Scraping URL: https://www.sutrahr.com/list-fintech-startups-india/
+2025-12-03 10:42:47,374 - INFO - Successfully scraped 14685 characters from https://www.sutrahr.com/list-fintech-startups-india/
+2025-12-03 10:42:51,110 - INFO - Extracted 18 companies from https://www.sutrahr.com/list-fintech-startups-india/
+2025-12-03 10:42:51,110 - INFO - Total: 21 unique companies from 8 URLs (2 failed)
+2025-12-03 10:42:52,157 - INFO - Searching for emails at domain: udhaar.co
+2025-12-03 10:42:53,377 - INFO - Found 2 emails for udhaar.co
+2025-12-03 10:42:54,279 - INFO - Searching for emails at domain: ulook.space
+2025-12-03 10:42:54,873 - INFO - Found 0 emails for ulook.space
+2025-12-03 10:42:55,497 - INFO - Searching for emails at domain: tsallaaerospace.com
+2025-12-03 10:42:56,708 - INFO - Found 3 emails for tsallaaerospace.com
+2025-12-03 10:42:57,576 - INFO - Searching for emails at domain: seezo.io
+2025-12-03 10:42:58,259 - INFO - Found 5 emails for seezo.io
+2025-12-03 10:42:59,325 - INFO - Searching for emails at domain: automovill.com
+2025-12-03 10:42:59,861 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:43:01,434 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:43:04,535 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:43:09,447 - INFO - Searching for emails at domain: ravity.io
+2025-12-03 10:43:10,565 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:43:12,649 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:43:15,764 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:43:20,477 - INFO - Searching for emails at domain: ridenrepair.com
+2025-12-03 10:43:21,577 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:43:23,687 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:43:26,268 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:43:31,121 - INFO - Searching for emails at domain: complyjet.com
+2025-12-03 10:43:32,318 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:43:34,502 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:43:37,071 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:43:41,790 - INFO - Searching for emails at domain: enerzi.co
+2025-12-03 10:43:42,891 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:43:44,473 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:43:47,059 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:43:51,867 - INFO - Searching for emails at domain: nimblevision.io
+2025-12-03 10:43:53,031 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:43:54,740 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:43:57,348 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:44:02,239 - INFO - Searching for emails at domain: nesthood.com
+2025-12-03 10:44:03,340 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 10:44:04,922 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 10:44:07,634 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 10:44:11,641 - WARNING - Could not parse JSON from agent output.
+2025-12-03 10:48:00,157 - INFO - Client disconnected
+2025-12-03 10:48:07,383 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:48:07,400 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:48:07,400 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:48:07,400 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:48:07,451 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:48:07,451 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:48:07,455 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:48:07,455 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:48:07,456 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:48:07,460 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:48:07,460 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:48:07,460 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:48:07,460 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:48:07,464 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:48:07,464 - INFO - NewsSearchTool initialized.
+2025-12-03 10:48:07,464 - INFO - DeepScraperTool initialized.
+2025-12-03 10:48:07,464 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:48:07,465 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:48:07,465 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:48:07,516 - INFO - Database tables created successfully
+2025-12-03 10:48:07,516 - INFO - Database initialized
+2025-12-03 10:49:49,945 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:49:49,956 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:49:49,956 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:49:49,956 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:49:49,976 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:49:49,976 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:49:49,979 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:49:49,979 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:49:49,979 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:49:49,980 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:49:49,980 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:49:49,982 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:49:49,982 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:49:49,983 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:49:49,983 - INFO - NewsSearchTool initialized.
+2025-12-03 10:49:49,984 - INFO - DeepScraperTool initialized.
+2025-12-03 10:49:49,984 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:49:49,984 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:49:49,984 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:49:50,012 - INFO - Database tables created successfully
+2025-12-03 10:49:50,012 - INFO - Database initialized
+2025-12-03 10:57:28,083 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:57:28,097 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:57:28,097 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:57:28,097 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:57:28,123 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:57:28,123 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:57:28,127 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:57:28,127 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:57:28,127 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:57:28,131 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:57:28,132 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:57:28,132 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:57:28,132 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:57:28,134 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:57:28,134 - INFO - NewsSearchTool initialized.
+2025-12-03 10:57:28,135 - INFO - DeepScraperTool initialized.
+2025-12-03 10:57:28,135 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:57:28,135 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:57:28,135 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:57:28,180 - INFO - Database tables created successfully
+2025-12-03 10:57:28,181 - INFO - Database initialized
+2025-12-03 10:57:39,009 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 10:57:39,021 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 10:57:39,021 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:57:39,021 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 10:57:39,067 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:57:39,067 - INFO - GoogleSearchTool initialized.
+2025-12-03 10:57:39,070 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 10:57:39,072 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 10:57:39,072 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 10:57:39,076 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 10:57:39,076 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 10:57:39,076 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 10:57:39,076 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 10:57:39,080 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 10:57:39,080 - INFO - NewsSearchTool initialized.
+2025-12-03 10:57:39,080 - INFO - DeepScraperTool initialized.
+2025-12-03 10:57:39,082 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 10:57:39,082 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 10:57:39,082 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 10:57:39,166 - INFO - Database tables created successfully
+2025-12-03 10:57:39,166 - INFO - Database initialized
+2025-12-03 11:09:58,661 - INFO - Received message: find me mid size fintech companies in bangalore
+2025-12-03 11:10:00,235 - INFO - Supervisor decision: ask_info
+2025-12-03 11:10:06,628 - INFO - Received message: voice AI solutions
+2025-12-03 11:10:07,376 - INFO - Supervisor decision: execute_workflow
+2025-12-03 11:10:07,409 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 11:10:08,669 - INFO - Executing Google search with query: '{"query": "top fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 11:10:09,056 - WARNING - No organic results found for query: '{"query": "top fintech companies Bangalore", "max_results": 5}'.
+2025-12-03 11:10:10,001 - INFO - Executing Google search with query: '{"query": "fintech companies Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 11:10:11,826 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 11:10:13,228 - INFO - Processing 5 URLs for company extraction
+2025-12-03 11:10:13,228 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:10:14,397 - INFO - Successfully scraped 6099 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:10:18,334 - INFO - Extracted 15 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:10:18,335 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:10:18,799 - INFO - Successfully scraped 14314 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:10:23,420 - INFO - Extracted 15 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:10:23,420 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 11:10:24,123 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 11:10:27,312 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 11:10:27,313 - INFO - Scraping URL: https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 11:10:29,186 - INFO - Successfully scraped 21583 characters from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 11:10:31,306 - INFO - Extracted 4 companies from https://procreator.design/blog/innovative-fintech-companies-in-bangalore/
+2025-12-03 11:10:31,306 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 11:10:31,717 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 11:10:31,717 - INFO - Total: 1 unique companies from 4 URLs (1 failed)
+2025-12-03 11:10:32,641 - INFO - Executing Google search with query: '{"query": "list of fintech startups Bangalore", "max_results": 5}' and max_results: 10
+2025-12-03 11:10:35,040 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 11:10:36,938 - INFO - Processing 6 URLs for company extraction
+2025-12-03 11:10:36,939 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:10:37,292 - INFO - Successfully scraped 14314 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:10:41,988 - INFO - Extracted 20 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:10:41,988 - INFO - Scraping URL: https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 11:10:42,352 - INFO - Successfully scraped 15619 characters from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 11:10:45,051 - INFO - Extracted 10 companies from https://18startup.com/startups/fintech-startups-bangalore
+2025-12-03 11:10:45,051 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 11:10:45,384 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/karnataka/bangalore/co
+2025-12-03 11:10:45,386 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 11:10:46,695 - INFO - Successfully scraped 4916 characters from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 11:10:49,139 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-bengaluru-india/__pk5sh4Ow-9qA2wXnGE6gOgGF7QzFx60nSu-nVjGO9fM/companies
+2025-12-03 11:10:49,139 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 11:10:50,482 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 11:10:51,471 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 11:10:51,471 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:10:52,046 - INFO - Successfully scraped 6067 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:10:55,482 - INFO - Extracted 20 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:10:55,482 - INFO - Total: 1 unique companies from 5 URLs (1 failed)
+2025-12-03 11:10:56,631 - INFO - Executing Google search with query: '{"query": "fintech companies Bangalore funding", "max_results": 5}' and max_results: 10
+2025-12-03 11:10:58,820 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 11:11:00,785 - INFO - Processing 6 URLs for company extraction
+2025-12-03 11:11:00,785 - INFO - Scraping URL: https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 11:11:01,977 - INFO - Successfully scraped 127 characters from https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 11:11:02,538 - WARNING - No companies found in https://inc42.com/lists/fintech-startups-in-bengaluru/
+2025-12-03 11:11:02,538 - INFO - Scraping URL: https://growthlist.co/bangalore-startups/
+2025-12-03 11:11:05,282 - INFO - Successfully scraped 19964 characters from https://growthlist.co/bangalore-startups/
+2025-12-03 11:11:16,940 - INFO - Extracted 20 companies from https://growthlist.co/bangalore-startups/
+2025-12-03 11:11:16,940 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFU4tNBdK67ZYIqfZHfFEMZk/companies
+2025-12-03 11:11:17,997 - INFO - Successfully scraped 5905 characters from https://tracxn.com/d/explore/fintech-saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFU4tNBdK67ZYIqfZHfFEMZk/companies
+2025-12-03 11:11:20,735 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-saas-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFU4tNBdK67ZYIqfZHfFEMZk/companies
+2025-12-03 11:11:20,735 - INFO - Scraping URL: https://www.f6s.com/companies/fintech-enablers/india/karnataka/bangalore/co
+2025-12-03 11:11:21,037 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech-enablers/india/karnataka/bangalore/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech-enablers/india/karnataka/bangalore/co
+2025-12-03 11:11:21,038 - INFO - Scraping URL: https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:11:21,326 - INFO - Successfully scraped 14314 characters from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:11:25,098 - INFO - Extracted 20 companies from https://builtin.com/articles/fintech-company-bangalore
+2025-12-03 11:11:25,098 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:11:26,062 - INFO - Successfully scraped 6099 characters from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:11:29,160 - INFO - Extracted 20 companies from https://www.ambitionbox.com/fintech-companies-in-bengaluru
+2025-12-03 11:11:29,160 - INFO - Total: 20 unique companies from 5 URLs (1 failed)
+2025-12-03 11:11:30,050 - INFO - Searching for emails at domain: ulook.space
+2025-12-03 11:11:31,205 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:11:32,839 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:11:36,015 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:11:41,282 - INFO - Searching for emails at domain: tsallaaerospace.com
+2025-12-03 11:11:42,442 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:11:44,589 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:11:47,731 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:11:52,806 - INFO - Searching for emails at domain: seezo.io
+2025-12-03 11:11:53,902 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:11:56,020 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:11:58,601 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:12:03,492 - INFO - Searching for emails at domain: automovill.com
+2025-12-03 11:12:04,620 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:12:06,771 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:12:09,346 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:12:14,301 - INFO - Searching for emails at domain: ravity.io
+2025-12-03 11:12:15,434 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:12:17,592 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:12:20,490 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:12:25,491 - INFO - Searching for emails at domain: ridenrepair.com
+2025-12-03 11:12:26,088 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:12:28,205 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:12:30,957 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:12:35,863 - INFO - Searching for emails at domain: complyjet.com
+2025-12-03 11:12:36,963 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:12:39,059 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:12:42,183 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:12:47,040 - INFO - Searching for emails at domain: enerzi.co
+2025-12-03 11:12:47,606 - WARNING - Rate limited. Waiting 1s before retry...
+2025-12-03 11:12:49,688 - WARNING - Rate limited. Waiting 2s before retry...
+2025-12-03 11:12:52,316 - WARNING - Rate limited. Waiting 4s before retry...
+2025-12-03 11:12:56,339 - INFO - RAW AGENT OUTPUT: Agent stopped due to iteration limit or time limit.
+2025-12-03 11:12:56,348 - WARNING - Could not parse JSON from agent output.

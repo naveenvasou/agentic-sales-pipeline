@@ -1,0 +1,206 @@
+2025-12-02 23:07:26,377 - INFO - Using SQLite database for local development
+2025-12-02 23:07:26,377 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:07:26,377 - INFO - Qualification threshold set to: 60
+2025-12-02 23:07:26,377 - INFO - Configuration loaded successfully
+2025-12-02 23:07:26,429 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:07:26,431 - INFO - NewsSearchTool initialized.
+2025-12-02 23:07:26,431 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:07:35,268 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:10:10,941 - INFO - Using SQLite database for local development
+2025-12-02 23:10:10,941 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:10:10,941 - INFO - Qualification threshold set to: 60
+2025-12-02 23:10:10,941 - INFO - Configuration loaded successfully
+2025-12-02 23:10:10,983 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:10:10,984 - INFO - NewsSearchTool initialized.
+2025-12-02 23:10:10,984 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:10:11,298 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:10:11,301 - INFO - DeepScraperTool initialized.
+2025-12-02 23:10:11,301 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:10:11,301 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-02 23:10:13,327 - INFO - Scraping blog content from 3 URLs
+2025-12-02 23:10:14,001 - INFO - Successfully scraped 18 unique content items from 'razorpay.com'
+2025-12-02 23:10:14,003 - INFO - Starting the Deep Research Agent creation process.
+2025-12-02 23:10:14,003 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 23:10:14,003 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-02 23:10:14,179 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 23:10:14,180 - INFO - NewsSearchTool initialized.
+2025-12-02 23:10:14,180 - INFO - DeepScraperTool initialized.
+2025-12-02 23:10:14,182 - INFO - WebIngestTool initialized.
+2025-12-02 23:10:14,182 - INFO - VectorQueryTool initialized.
+2025-12-02 23:10:14,182 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper', 'web_ingest', 'vector_query']
+2025-12-02 23:10:14,186 - INFO - AgentExecutor created for Deep Research Agent.
+2025-12-02 23:10:15,605 - INFO - Searching news for company: '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}' (last 90 days, max 10 results)
+2025-12-02 23:10:26,306 - INFO - Successfully retrieved 0 news articles for '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}'
+2025-12-02 23:10:26,306 - WARNING - No news found for '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}' in the last 90 days.
+2025-12-02 23:10:27,402 - INFO - Deep scraping domain: '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:10:27,402 - INFO - Discovering content URLs for https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}
+2025-12-02 23:10:27,402 - ERROR - Error finding content URLs for https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}: Failed to parse: https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}
+2025-12-02 23:10:27,402 - INFO - Successfully scraped 0 unique content items from '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}'
+2025-12-02 23:10:27,402 - WARNING - No content found for domain '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}'
+2025-12-02 23:10:28,386 - INFO - Searching news for company: '{"company_name": "Razorpay", "days_back": 365, "max_results": 10}' (last 90 days, max 10 results)
+2025-12-02 23:10:36,141 - INFO - Successfully retrieved 0 news articles for '{"company_name": "Razorpay", "days_back": 365, "max_results": 10}'
+2025-12-02 23:10:36,141 - WARNING - No news found for '{"company_name": "Razorpay", "days_back": 365, "max_results": 10}' in the last 90 days.
+2025-12-02 23:16:55,966 - INFO - Using SQLite database for local development
+2025-12-02 23:16:55,967 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:16:55,967 - INFO - Qualification threshold set to: 60
+2025-12-02 23:16:55,967 - INFO - Configuration loaded successfully
+2025-12-02 23:16:56,015 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:16:56,016 - INFO - NewsSearchTool initialized.
+2025-12-02 23:16:56,016 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:16:56,475 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:16:56,477 - INFO - DeepScraperTool initialized.
+2025-12-02 23:16:56,477 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:16:56,477 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-02 23:16:59,027 - INFO - Scraping blog content from 3 URLs
+2025-12-02 23:16:59,601 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-02 23:16:59,602 - INFO - Starting the Deep Research Agent creation process.
+2025-12-02 23:16:59,602 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 23:16:59,602 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-02 23:16:59,661 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 23:16:59,662 - INFO - NewsSearchTool initialized.
+2025-12-02 23:16:59,662 - INFO - DeepScraperTool initialized.
+2025-12-02 23:16:59,666 - INFO - WebIngestTool initialized.
+2025-12-02 23:16:59,667 - INFO - VectorQueryTool initialized.
+2025-12-02 23:16:59,667 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper', 'web_ingest', 'vector_query']
+2025-12-02 23:16:59,672 - INFO - AgentExecutor created for Deep Research Agent.
+2025-12-02 23:17:00,896 - INFO - Searching news for company: '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}' (last 90 days, max 10 results)
+2025-12-02 23:17:01,141 - INFO - Successfully retrieved 0 news articles for '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}'
+2025-12-02 23:17:01,141 - WARNING - No news found for '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}' in the last 90 days.
+2025-12-02 23:17:02,251 - INFO - Deep scraping domain: '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:17:02,251 - INFO - Discovering content URLs for https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}
+2025-12-02 23:17:02,252 - ERROR - Error finding content URLs for https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}: Failed to parse: https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}
+2025-12-02 23:17:02,252 - INFO - Successfully scraped 0 unique content items from '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}'
+2025-12-02 23:17:02,252 - WARNING - No content found for domain '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}'
+2025-12-02 23:18:36,779 - INFO - Using SQLite database for local development
+2025-12-02 23:18:36,779 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:18:36,779 - INFO - Qualification threshold set to: 60
+2025-12-02 23:18:36,779 - INFO - Configuration loaded successfully
+2025-12-02 23:18:36,832 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:18:36,833 - INFO - NewsSearchTool initialized.
+2025-12-02 23:18:36,833 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:18:37,087 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:18:37,088 - INFO - DeepScraperTool initialized.
+2025-12-02 23:18:37,090 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:18:37,090 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-02 23:18:39,601 - INFO - Scraping blog content from 3 URLs
+2025-12-02 23:18:40,142 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-02 23:18:40,144 - INFO - Starting the Deep Research Agent creation process.
+2025-12-02 23:18:40,144 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 23:18:40,144 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-02 23:18:40,177 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 23:18:40,177 - INFO - NewsSearchTool initialized.
+2025-12-02 23:18:40,177 - INFO - DeepScraperTool initialized.
+2025-12-02 23:18:40,181 - INFO - WebIngestTool initialized.
+2025-12-02 23:18:40,181 - INFO - VectorQueryTool initialized.
+2025-12-02 23:18:40,181 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper', 'web_ingest', 'vector_query']
+2025-12-02 23:18:40,183 - INFO - AgentExecutor created for Deep Research Agent.
+2025-12-02 23:19:53,262 - INFO - Using SQLite database for local development
+2025-12-02 23:19:53,262 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:19:53,262 - INFO - Qualification threshold set to: 60
+2025-12-02 23:19:53,263 - INFO - Configuration loaded successfully
+2025-12-02 23:19:53,305 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:19:53,305 - INFO - NewsSearchTool initialized.
+2025-12-02 23:19:53,305 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:19:53,591 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:20:18,414 - INFO - Using SQLite database for local development
+2025-12-02 23:20:18,414 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:20:18,414 - INFO - Qualification threshold set to: 60
+2025-12-02 23:20:18,414 - INFO - Configuration loaded successfully
+2025-12-02 23:20:18,464 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:20:18,466 - INFO - NewsSearchTool initialized.
+2025-12-02 23:20:18,466 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:20:18,730 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:20:18,733 - INFO - DeepScraperTool initialized.
+2025-12-02 23:20:18,733 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:20:18,733 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-02 23:20:21,454 - INFO - Scraping blog content from 3 URLs
+2025-12-02 23:20:23,078 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-02 23:20:23,080 - INFO - Starting the Deep Research Agent creation process.
+2025-12-02 23:20:23,080 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 23:20:23,081 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-02 23:20:23,111 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 23:20:23,112 - INFO - NewsSearchTool initialized.
+2025-12-02 23:20:23,112 - INFO - DeepScraperTool initialized.
+2025-12-02 23:20:23,112 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-02 23:20:23,117 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-02 23:20:24,251 - INFO - Searching news for company: '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}' (last 90 days, max 10 results)
+2025-12-02 23:20:24,440 - INFO - Successfully retrieved 0 news articles for '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}'
+2025-12-02 23:20:24,440 - WARNING - No news found for '{"company_name": "Razorpay", "domain": "razorpay.com", "days_back": 90, "max_results": 10}' in the last 90 days.
+2025-12-02 23:20:25,735 - INFO - Deep scraping domain: '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:20:25,735 - INFO - Discovering content URLs for https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}
+2025-12-02 23:20:25,736 - ERROR - Error finding content URLs for https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}: Failed to parse: https://{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}
+2025-12-02 23:20:25,736 - INFO - Successfully scraped 0 unique content items from '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}'
+2025-12-02 23:20:25,736 - WARNING - No content found for domain '{"domain": "razorpay.com", "scrape_blog": true, "scrape_press": true, "months_back": 6}'
+2025-12-02 23:34:05,274 - INFO - Using SQLite database for local development
+2025-12-02 23:34:05,275 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:34:05,275 - INFO - Qualification threshold set to: 60
+2025-12-02 23:34:05,275 - INFO - Configuration loaded successfully
+2025-12-02 23:34:05,343 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:34:05,345 - INFO - NewsSearchTool initialized.
+2025-12-02 23:34:05,345 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:34:05,736 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:34:05,736 - ERROR - Error in news search for 'Razorpay': local variable 'json' referenced before assignment
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\pipeline\tools\NewsSearchTool.py", line 155, in _run
+    return json.dumps({
+UnboundLocalError: local variable 'json' referenced before assignment
+2025-12-02 23:35:11,536 - INFO - Using SQLite database for local development
+2025-12-02 23:35:11,537 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:35:11,537 - INFO - Qualification threshold set to: 60
+2025-12-02 23:35:11,537 - INFO - Configuration loaded successfully
+2025-12-02 23:35:11,581 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:35:11,582 - INFO - NewsSearchTool initialized.
+2025-12-02 23:35:11,582 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 5 results)
+2025-12-02 23:35:11,925 - INFO - Successfully retrieved 5 news articles for 'Razorpay'
+2025-12-02 23:35:11,926 - INFO - DeepScraperTool initialized.
+2025-12-02 23:35:11,926 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:35:11,926 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-02 23:35:14,723 - INFO - Scraping blog content from 3 URLs
+2025-12-02 23:35:15,347 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-02 23:35:15,350 - INFO - Starting the Deep Research Agent creation process.
+2025-12-02 23:35:15,350 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-02 23:35:15,351 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-02 23:35:15,420 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-02 23:35:15,420 - INFO - NewsSearchTool initialized.
+2025-12-02 23:35:15,421 - INFO - DeepScraperTool initialized.
+2025-12-02 23:35:15,421 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-02 23:35:15,425 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-02 23:35:16,775 - INFO - Searching news for company: 'Razorpay' (last 90 days, max 10 results)
+2025-12-02 23:35:23,510 - INFO - Successfully retrieved 10 news articles for 'Razorpay'
+2025-12-02 23:35:24,858 - INFO - Deep scraping domain: 'razorpay.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-02 23:35:24,858 - INFO - Discovering content URLs for https://razorpay.com
+2025-12-02 23:35:28,123 - INFO - Scraping blog content from 3 URLs
+2025-12-02 23:35:28,653 - INFO - Successfully scraped 1 unique content items from 'razorpay.com'
+2025-12-02 23:43:54,644 - INFO - Using SQLite database for local development
+2025-12-02 23:43:54,644 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:43:54,645 - INFO - Qualification threshold set to: 60
+2025-12-02 23:43:54,645 - INFO - Configuration loaded successfully
+2025-12-02 23:43:54,749 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:45:34,493 - INFO - Using SQLite database for local development
+2025-12-02 23:45:34,493 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:45:34,493 - INFO - Qualification threshold set to: 60
+2025-12-02 23:45:34,493 - INFO - Configuration loaded successfully
+2025-12-02 23:45:34,550 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:45:34,609 - INFO - Starting the Outreach Agent creation process.
+2025-12-02 23:47:16,306 - INFO - Using SQLite database for local development
+2025-12-02 23:47:16,307 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:47:16,307 - INFO - Qualification threshold set to: 60
+2025-12-02 23:47:16,307 - INFO - Configuration loaded successfully
+2025-12-02 23:47:16,367 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:47:16,411 - INFO - Starting the Outreach Agent creation process.
+2025-12-02 23:51:47,502 - INFO - Using SQLite database for local development
+2025-12-02 23:51:47,504 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:51:47,504 - INFO - Qualification threshold set to: 60
+2025-12-02 23:51:47,504 - INFO - Configuration loaded successfully
+2025-12-02 23:51:47,548 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:51:47,582 - INFO - Starting the Outreach Agent creation process.
+2025-12-02 23:51:49,400 - INFO - Template selector received: company=Razorpay, signals={'recent_funding': 'Series E - $160M', 'growth_indicators': ['Hiring aggressively', 'Expanding to SE Asia']}
+2025-12-02 23:56:05,391 - INFO - Using SQLite database for local development
+2025-12-02 23:56:05,392 - INFO - Using LLM model: gemini-2.5-flash-lite
+2025-12-02 23:56:05,392 - INFO - Qualification threshold set to: 60
+2025-12-02 23:56:05,392 - INFO - Configuration loaded successfully
+2025-12-02 23:56:05,445 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-02 23:56:05,486 - INFO - Starting the Outreach Agent creation process.
+2025-12-02 23:56:08,182 - INFO - Template selector received: company=Razorpay, signals={'recent_funding': 'Series E - $160M', 'growth_indicators': ['Hiring aggressively', 'Expanding to SE Asia']}
+2025-12-02 23:56:10,381 - INFO - Email persister received: lead_email=khilan.haria@razorpay.com, subject=Congrats on Series E, Razorpay!
+2025-12-02 23:56:10,402 - INFO - Saved outreach email for lead 1 (ID: 1)
