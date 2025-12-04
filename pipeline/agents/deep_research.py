@@ -151,8 +151,8 @@ def create_deep_research_agent():
         tools=tools, 
         verbose=True,  # Enable verbose for debugging
         handle_parsing_errors=True,
-        max_iterations=8,  # Reduced iterations for simpler workflow
-        max_execution_time=60  # 1 minute timeout
+        max_iterations=20,  # Increased iterations for robustness
+        max_execution_time=300  # 5 minute timeout
     )
     logger.info("AgentExecutor created for Deep Research Agent (2-tool simplified workflow).")
     

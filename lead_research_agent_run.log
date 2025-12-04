@@ -2203,3 +2203,473 @@ WHERE leads.email = ?
 2025-12-03 13:24:03,135 - INFO - Starting the Outreach Agent creation process.
 2025-12-03 13:24:03,176 - INFO - Database tables created successfully
 2025-12-03 13:24:03,176 - INFO - Database initialized
+2025-12-03 14:04:57,523 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 14:04:57,559 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 14:04:57,559 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 14:04:57,669 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 14:04:57,670 - INFO - GoogleSearchTool initialized.
+2025-12-03 14:04:57,675 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 14:04:57,676 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 14:04:57,676 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 14:04:57,676 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 14:04:57,681 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 14:04:57,682 - INFO - GoogleSearchTool initialized.
+2025-12-03 14:04:57,687 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 14:04:57,688 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 14:04:57,688 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 14:04:57,694 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 14:04:57,694 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 14:04:57,694 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 14:04:57,695 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 14:04:57,699 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 14:04:57,700 - INFO - NewsSearchTool initialized.
+2025-12-03 14:04:57,700 - INFO - DeepScraperTool initialized.
+2025-12-03 14:04:57,700 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 14:04:57,701 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 14:04:57,701 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 14:04:57,762 - INFO - Database tables created successfully
+2025-12-03 14:04:57,763 - INFO - Database initialized
+2025-12-03 14:50:17,643 - INFO - Received message: Find me 5 mid size fintech companies  in bangalore
+2025-12-03 14:50:29,458 - INFO - Supervisor decision: ask_info
+2025-12-03 14:50:58,340 - INFO - Received message: Voice Ai solutions
+2025-12-03 14:51:01,341 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 2.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:51:05,692 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 4.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:51:11,817 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 8.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:51:21,872 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 16.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:51:39,922 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 32.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:52:12,200 - ERROR - Error processing request: 403 Your API key was reported as leaked. Please use another API key.
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\api\main.py", line 156, in websocket_endpoint
+    result = await supervisor_chain.ainvoke({"input": context_input})
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\runnables\base.py", line 3290, in ainvoke
+    input_ = await coro_with_context(part(), context, create_task=True)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 417, in ainvoke
+    llm_result = await self.agenerate_prompt(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 1034, in agenerate_prompt
+    return await self.agenerate(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 992, in agenerate
+    raise exceptions[0]
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_core\language_models\chat_models.py", line 1162, in _agenerate_with_cache
+    result = await self._agenerate(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_google_genai\chat_models.py", line 1669, in _agenerate
+    response: GenerateContentResponse = await _achat_with_retry(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_google_genai\chat_models.py", line 281, in _achat_with_retry
+    return await _achat_with_retry(**params)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\asyncio\__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\asyncio\__init__.py", line 111, in __call__
+    do = await self.iter(retry_state=retry_state)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\asyncio\__init__.py", line 153, in iter
+    result = await action(retry_state)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\_utils.py", line 99, in inner
+    return call(*args, **kwargs)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\tenacity\asyncio\__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_google_genai\chat_models.py", line 272, in _achat_with_retry
+    raise e
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\langchain_google_genai\chat_models.py", line 265, in _achat_with_retry
+    return await generation_method(**kwargs)
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\async_client.py", line 445, in generate_content
+    response = await rpc(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\google\api_core\retry\retry_unary_async.py", line 231, in retry_wrapped_func
+    return await retry_target(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\google\api_core\retry\retry_unary_async.py", line 163, in retry_target
+    next_sleep = _retry_error_helper(
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\google\api_core\retry\retry_unary_async.py", line 158, in retry_target
+    return await target()
+  File "C:\Users\HP\Documents\naveen-projects\agentic-sales-pipeline\venv\lib\site-packages\google\api_core\grpc_helpers_async.py", line 88, in __await__
+    raise exceptions.from_grpc_error(rpc_error) from rpc_error
+google.api_core.exceptions.PermissionDenied: 403 Your API key was reported as leaked. Please use another API key.
+2025-12-03 14:57:34,404 - INFO - Client disconnected
+2025-12-03 14:57:37,048 - INFO - Received message: hey
+2025-12-03 14:57:37,632 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 2.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:57:39,883 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 4.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:57:44,113 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 8.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:57:52,375 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 16.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:58:08,584 - WARNING - Retrying langchain_google_genai.chat_models._achat_with_retry.<locals>._achat_with_retry in 32.0 seconds as it raised PermissionDenied: 403 Your API key was reported as leaked. Please use another API key..
+2025-12-03 14:58:08,584 - ERROR - Log streaming error: 
+2025-12-03 14:58:29,410 - INFO - Client disconnected
+2025-12-03 14:58:45,946 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 14:58:45,961 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 14:58:45,961 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 14:58:46,027 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 14:58:46,028 - INFO - GoogleSearchTool initialized.
+2025-12-03 14:58:46,030 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 14:58:46,030 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 14:58:46,030 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 14:58:46,030 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 14:58:46,035 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 14:58:46,035 - INFO - GoogleSearchTool initialized.
+2025-12-03 14:58:46,037 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 14:58:46,037 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 14:58:46,038 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 14:58:46,041 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 14:58:46,041 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 14:58:46,041 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 14:58:46,041 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 14:58:46,044 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 14:58:46,045 - INFO - NewsSearchTool initialized.
+2025-12-03 14:58:46,045 - INFO - DeepScraperTool initialized.
+2025-12-03 14:58:46,045 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 14:58:46,045 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 14:58:46,045 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 14:58:46,150 - INFO - Database tables created successfully
+2025-12-03 14:58:46,150 - INFO - Database initialized
+2025-12-03 14:59:00,459 - INFO - Received message: hey
+2025-12-03 14:59:01,999 - INFO - Supervisor decision: greeting
+2025-12-03 14:59:04,407 - INFO - Client disconnected
+2025-12-03 14:59:50,797 - INFO - Received message: Hey
+2025-12-03 14:59:52,673 - INFO - Supervisor decision: greeting
+2025-12-03 15:00:11,775 - INFO - Received message: find me 5 mid size fintech companies in delhi
+2025-12-03 15:00:13,182 - INFO - Supervisor decision: ask_info
+2025-12-03 15:00:21,023 - INFO - Received message: voice ai solutions
+2025-12-03 15:00:23,269 - INFO - Supervisor decision: execute_workflow
+2025-12-03 15:00:24,053 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 15:00:28,009 - INFO - Executing Google search with query: '{"query": "top fintech companies Delhi", "max_results": 10}' and max_results: 10
+2025-12-03 15:00:32,286 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:00:34,577 - INFO - Processing 5 URLs for company extraction
+2025-12-03 15:00:34,577 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-new-delhi
+2025-12-03 15:00:43,684 - INFO - Successfully scraped 5795 characters from https://www.ambitionbox.com/fintech-companies-in-new-delhi
+2025-12-03 15:00:58,684 - INFO - Extracted 5 companies from https://www.ambitionbox.com/fintech-companies-in-new-delhi
+2025-12-03 15:00:58,685 - INFO - Scraping URL: https://builtindelhi.in/articles/fintech-companies-in-delhi
+2025-12-03 15:01:06,673 - INFO - Successfully scraped 5969 characters from https://builtindelhi.in/articles/fintech-companies-in-delhi
+2025-12-03 15:01:14,678 - INFO - Extracted 5 companies from https://builtindelhi.in/articles/fintech-companies-in-delhi
+2025-12-03 15:01:14,679 - INFO - Scraping URL: https://www.naukri.com/fintech-payments-companies-in-new-delhi-ind114l6
+2025-12-03 15:01:20,865 - INFO - Successfully scraped 0 characters from https://www.naukri.com/fintech-payments-companies-in-new-delhi-ind114l6
+2025-12-03 15:01:20,870 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-delhi-india/__L8cZ58HRq85oei7Y4lS3iUtyiwep52Gfw-ADZcPJnK4
+2025-12-03 15:01:37,330 - INFO - Successfully scraped 11331 characters from https://tracxn.com/d/explore/fintech-startups-in-delhi-india/__L8cZ58HRq85oei7Y4lS3iUtyiwep52Gfw-ADZcPJnK4
+2025-12-03 15:01:44,701 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-delhi-india/__L8cZ58HRq85oei7Y4lS3iUtyiwep52Gfw-ADZcPJnK4
+2025-12-03 15:01:44,702 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/nct/delhi/co
+2025-12-03 15:01:48,347 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/nct/delhi/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/nct/delhi/co
+2025-12-03 15:01:48,350 - INFO - Total: 0 unique companies from 3 URLs (2 failed)
+2025-12-03 15:01:50,165 - INFO - Executing Google search with query: '{"query": "list of mid-size fintech companies Delhi", "max_results": 10}' and max_results: 10
+2025-12-03 15:01:56,675 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:02:04,534 - INFO - Processing 5 URLs for company extraction
+2025-12-03 15:02:04,534 - INFO - Scraping URL: https://www.ambitionbox.com/fintech-companies-in-new-delhi
+2025-12-03 15:02:14,765 - INFO - Successfully scraped 5795 characters from https://www.ambitionbox.com/fintech-companies-in-new-delhi
+2025-12-03 15:02:20,973 - INFO - Extracted 5 companies from https://www.ambitionbox.com/fintech-companies-in-new-delhi
+2025-12-03 15:02:20,973 - INFO - Scraping URL: https://builtindelhi.in/articles/fintech-companies-in-delhi
+2025-12-03 15:02:27,284 - INFO - Successfully scraped 5969 characters from https://builtindelhi.in/articles/fintech-companies-in-delhi
+2025-12-03 15:02:34,704 - INFO - Extracted 5 companies from https://builtindelhi.in/articles/fintech-companies-in-delhi
+2025-12-03 15:02:34,705 - INFO - Scraping URL: https://www.naukri.com/fintech-payments-companies-in-new-delhi-ind114l6
+2025-12-03 15:02:39,014 - INFO - Successfully scraped 0 characters from https://www.naukri.com/fintech-payments-companies-in-new-delhi-ind114l6
+2025-12-03 15:02:39,018 - INFO - Scraping URL: https://tracxn.com/d/explore/fintech-startups-in-delhi-india/__L8cZ58HRq85oei7Y4lS3iUtyiwep52Gfw-ADZcPJnK4/companies
+2025-12-03 15:02:48,025 - INFO - Successfully scraped 4819 characters from https://tracxn.com/d/explore/fintech-startups-in-delhi-india/__L8cZ58HRq85oei7Y4lS3iUtyiwep52Gfw-ADZcPJnK4/companies
+2025-12-03 15:02:53,316 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/fintech-startups-in-delhi-india/__L8cZ58HRq85oei7Y4lS3iUtyiwep52Gfw-ADZcPJnK4/companies
+2025-12-03 15:02:53,317 - INFO - Scraping URL: https://www.f6s.com/companies/fintech/india/nct/new-delhi/co
+2025-12-03 15:02:55,445 - ERROR - Failed to scrape https://www.f6s.com/companies/fintech/india/nct/new-delhi/co: 405 Client Error: Not Allowed for url: https://www.f6s.com/companies/fintech/india/nct/new-delhi/co
+2025-12-03 15:02:55,448 - INFO - Total: 0 unique companies from 3 URLs (2 failed)
+2025-12-03 15:02:57,303 - INFO - Executing Google search with query: '{"query": "fintech companies Delhi website", "max_results": 15}' and max_results: 10
+2025-12-03 15:03:01,252 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:03:04,085 - INFO - Executing Google search with query: '{"query": "fintech companies Delhi official website", "max_results": 15}' and max_results: 10
+2025-12-03 15:03:05,787 - INFO - Successfully retrieved 1 organic results.
+2025-12-03 15:03:08,327 - INFO - Executing Google search with query: '{"query": "top fintech companies Delhi", "max_results": 15}' and max_results: 10
+2025-12-03 15:03:11,989 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:03:15,414 - INFO - Executing Google search with query: '{"query": "Paytm official website", "max_results": 1}' and max_results: 10
+2025-12-03 15:03:16,993 - INFO - Successfully retrieved 6 organic results.
+2025-12-03 15:03:18,381 - INFO - Executing Google search with query: '{"query": "PhonePe official website", "max_results": 1}' and max_results: 10
+2025-12-03 15:03:20,653 - INFO - Successfully retrieved 9 organic results.
+2025-12-03 15:03:22,468 - INFO - Executing Google search with query: '{"query": "StashFin official website", "max_results": 1}' and max_results: 10
+2025-12-03 15:03:24,711 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:03:25,568 - INFO - Executing Google search with query: '{"query": "IndiaLends official website", "max_results": 1}' and max_results: 10
+2025-12-03 15:03:29,094 - INFO - Successfully retrieved 1 organic results.
+2025-12-03 15:03:29,817 - INFO - Executing Google search with query: '{"query": "Credgenics official website", "max_results": 1}' and max_results: 10
+2025-12-03 15:03:33,310 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:03:35,972 - INFO - Searching for emails at domain: paytm.com
+2025-12-03 15:03:37,279 - INFO - Found 10 emails for paytm.com
+2025-12-03 15:03:38,309 - INFO - Searching for emails at domain: phonepe.com
+2025-12-03 15:03:39,022 - INFO - Found 10 emails for phonepe.com
+2025-12-03 15:03:39,981 - INFO - Searching for emails at domain: stashfin.com
+2025-12-03 15:03:41,237 - INFO - Found 10 emails for stashfin.com
+2025-12-03 15:03:41,243 - INFO - RAW AGENT OUTPUT: Agent stopped due to iteration limit or time limit.
+2025-12-03 15:03:41,245 - WARNING - Could not parse JSON from agent output.
+2025-12-03 15:11:53,197 - INFO - Client disconnected
+2025-12-03 15:12:03,264 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 15:12:03,286 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 15:12:03,286 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 15:12:03,368 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:03,368 - INFO - GoogleSearchTool initialized.
+2025-12-03 15:12:03,374 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 15:12:03,374 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 15:12:03,375 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 15:12:03,375 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 15:12:03,382 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:03,382 - INFO - GoogleSearchTool initialized.
+2025-12-03 15:12:03,386 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 15:12:03,386 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 15:12:03,386 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 15:12:03,392 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 15:12:03,393 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 15:12:03,393 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 15:12:03,393 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 15:12:03,400 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:03,400 - INFO - NewsSearchTool initialized.
+2025-12-03 15:12:03,400 - INFO - DeepScraperTool initialized.
+2025-12-03 15:12:03,400 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 15:12:03,401 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 15:12:03,401 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 15:12:03,467 - INFO - Database tables created successfully
+2025-12-03 15:12:03,467 - INFO - Database initialized
+2025-12-03 15:12:10,798 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 15:12:10,811 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 15:12:10,811 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 15:12:10,839 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:10,839 - INFO - GoogleSearchTool initialized.
+2025-12-03 15:12:10,843 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 15:12:10,843 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 15:12:10,843 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 15:12:10,843 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 15:12:10,847 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:10,847 - INFO - GoogleSearchTool initialized.
+2025-12-03 15:12:10,850 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 15:12:10,850 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 15:12:10,851 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 15:12:10,852 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 15:12:10,854 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 15:12:10,854 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 15:12:10,854 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 15:12:10,856 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:10,856 - INFO - NewsSearchTool initialized.
+2025-12-03 15:12:10,856 - INFO - DeepScraperTool initialized.
+2025-12-03 15:12:10,857 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 15:12:10,857 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 15:12:10,857 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 15:12:10,897 - INFO - Database tables created successfully
+2025-12-03 15:12:10,897 - INFO - Database initialized
+2025-12-03 15:12:24,289 - INFO - Database engine created: sqlite:///./sales_pipeline.db
+2025-12-03 15:12:24,308 - INFO - Starting the Lead Generation Agent creation process.
+2025-12-03 15:12:24,308 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 15:12:24,335 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:24,335 - INFO - GoogleSearchTool initialized.
+2025-12-03 15:12:24,338 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 15:12:24,339 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 15:12:24,340 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 15:12:24,340 - INFO - ReAct prompt template initialized with simplified 3-step workflow (email_finder direct).
+2025-12-03 15:12:24,342 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:24,342 - INFO - GoogleSearchTool initialized.
+2025-12-03 15:12:24,345 - INFO - CompanyExtractorTool initialized with scraping capability
+2025-12-03 15:12:24,346 - INFO - EmailFinderTool initialized with Hunter.io API
+2025-12-03 15:12:24,346 - INFO - Tools successfully initialized: ['google_search', 'company_extractor', 'email_finder']
+2025-12-03 15:12:24,350 - INFO - AgentExecutor created using create_react_agent with integrated scraping workflow.
+2025-12-03 15:12:24,350 - INFO - Starting the Deep Research Agent creation process.
+2025-12-03 15:12:24,350 - INFO - Using model: gemini-2.5-flash-lite
+2025-12-03 15:12:24,350 - INFO - ReAct prompt template initialized with 3-step deep research workflow.
+2025-12-03 15:12:24,353 - INFO - LLM model configured: gemini-2.5-flash-lite
+2025-12-03 15:12:24,353 - INFO - NewsSearchTool initialized.
+2025-12-03 15:12:24,354 - INFO - DeepScraperTool initialized.
+2025-12-03 15:12:24,354 - INFO - Tools successfully initialized: ['news_search', 'deep_scraper']
+2025-12-03 15:12:24,355 - INFO - AgentExecutor created for Deep Research Agent (2-tool simplified workflow).
+2025-12-03 15:12:24,355 - INFO - Starting the Outreach Agent creation process.
+2025-12-03 15:12:24,392 - INFO - Database tables created successfully
+2025-12-03 15:12:24,392 - INFO - Database initialized
+2025-12-03 15:15:42,617 - INFO - Received message: find me 5 mid size edtech companies in bangalore
+2025-12-03 15:15:47,080 - INFO - Supervisor decision: ask_info
+2025-12-03 15:15:53,620 - INFO - Received message: voiceai solutions
+2025-12-03 15:15:56,070 - INFO - Supervisor decision: execute_workflow
+2025-12-03 15:15:56,333 - INFO - --- LEAD RESEARCH NODE ---
+2025-12-03 15:16:00,720 - INFO - Executing Google search with query: '{"query": "top edtech companies bangalore", "max_results": 10}' and max_results: 10
+2025-12-03 15:16:04,632 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:16:07,409 - INFO - Processing 4 URLs for company extraction
+2025-12-03 15:16:07,414 - INFO - Scraping URL: https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-03 15:16:10,125 - INFO - Successfully scraped 5385 characters from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-03 15:16:16,127 - INFO - Extracted 5 companies from https://builtin.com/articles/edtech-companies-in-bangalore
+2025-12-03 15:16:16,127 - INFO - Scraping URL: https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-03 15:16:17,439 - INFO - Successfully scraped 5780 characters from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-03 15:16:22,355 - INFO - Extracted 5 companies from https://www.ambitionbox.com/edtech-companies-in-bengaluru
+2025-12-03 15:16:22,356 - INFO - Scraping URL: https://tracxn.com/d/explore/edtech-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFROzQmvWfx1c-xyJdgwuyJQ/companies
+2025-12-03 15:16:25,394 - INFO - Successfully scraped 5310 characters from https://tracxn.com/d/explore/edtech-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFROzQmvWfx1c-xyJdgwuyJQ/companies
+2025-12-03 15:16:29,622 - INFO - Extracted 5 companies from https://tracxn.com/d/explore/edtech-startups-in-bengaluru-india/__Y4yvJtIl9a55-X5xH42KFROzQmvWfx1c-xyJdgwuyJQ/companies
+2025-12-03 15:16:29,622 - INFO - Scraping URL: https://inc42.com/lists/edtech-startups-in-bengaluru/
+2025-12-03 15:16:31,133 - INFO - Successfully scraped 124 characters from https://inc42.com/lists/edtech-startups-in-bengaluru/
+2025-12-03 15:16:32,190 - WARNING - No companies found in https://inc42.com/lists/edtech-startups-in-bengaluru/
+2025-12-03 15:16:32,191 - INFO - Total: 0 unique companies from 4 URLs (0 failed)
+2025-12-03 15:16:37,027 - INFO - Executing Google search with query: '{"query": "upGrad domain"}' and max_results: 10
+2025-12-03 15:16:39,148 - INFO - Successfully retrieved 1 organic results.
+2025-12-03 15:16:41,538 - INFO - Executing Google search with query: '{"query": "upGrad official website"}' and max_results: 10
+2025-12-03 15:16:43,753 - INFO - Successfully retrieved 1 organic results.
+2025-12-03 15:16:45,568 - INFO - Executing Google search with query: '{"query": "upGrad company website"}' and max_results: 10
+2025-12-03 15:16:48,256 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:16:49,210 - INFO - Executing Google search with query: '{"query": "Edureka domain"}' and max_results: 10
+2025-12-03 15:16:52,239 - INFO - Successfully retrieved 1 organic results.
+2025-12-03 15:16:53,300 - INFO - Executing Google search with query: '{"query": "Edureka official website"}' and max_results: 10
+2025-12-03 15:16:55,764 - INFO - Successfully retrieved 3 organic results.
+2025-12-03 15:16:56,833 - INFO - Searching for emails at domain: upgrad.com
+2025-12-03 15:16:59,827 - INFO - Found 10 emails for upgrad.com
+2025-12-03 15:17:01,240 - INFO - Searching for emails at domain: edureka.co
+2025-12-03 15:17:01,955 - INFO - Found 10 emails for edureka.co
+2025-12-03 15:17:03,011 - INFO - Executing Google search with query: '{"query": "Vedantu domain"}' and max_results: 10
+2025-12-03 15:17:05,592 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:17:06,786 - INFO - Executing Google search with query: '{"query": "Embibe domain"}' and max_results: 10
+2025-12-03 15:17:11,877 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:17:15,375 - INFO - Executing Google search with query: '{"query": "Simplilearn domain"}' and max_results: 10
+2025-12-03 15:17:17,287 - INFO - Successfully retrieved 10 organic results.
+2025-12-03 15:17:21,385 - INFO - Executing Google search with query: '{"query": "BYJU'S domain"}' and max_results: 10
+2025-12-03 15:17:23,126 - INFO - Successfully retrieved 1 organic results.
+2025-12-03 15:17:24,298 - INFO - Executing Google search with query: '{"query": "BYJU'S official website"}' and max_results: 10
+2025-12-03 15:17:27,717 - INFO - Successfully retrieved 4 organic results.
+2025-12-03 15:17:28,968 - INFO - Searching for emails at domain: byjus.com
+2025-12-03 15:17:30,448 - INFO - Found 10 emails for byjus.com
+2025-12-03 15:17:34,783 - INFO - RAW AGENT OUTPUT: ```json
+{
+  "companies": [
+    {
+      "name": "upGrad",
+      "domain": "upgrad.com",
+      "website": "https://www.upgrad.com/",
+      "industry": "EdTech",
+      "location": "Bangalore, India",
+      "description": "upGrad is an online higher education platform providing rigorous industry-relevant programs designed and delivered in collaboration with world-class faculty and industry partners.",
+      "contact": {
+        "email": "tanvi.srivastava@upgrad.com",
+        "person": "Tanvi S",
+        "title": "Lead Copywriter",
+        "verified": true
+      }
+    },
+    {
+      "name": "Edureka",
+      "domain": "edureka.co",
+      "website": "https://www.edureka.co/",
+      "industry": "EdTech",
+      "location": "Bangalore, India",
+      "description": "Edureka is an online learning platform offering courses in various technology domains.",
+      "contact": {
+        "email": "prashanth@edureka.co",
+        "person": "Prashanth T",
+        "title": "Sales Director",
+        "verified": true
+      }
+    },
+    {
+      "name": "Vedantu",
+      "domain": "vedantu.com",
+      "website": "https://www.vedantu.com/",
+      "industry": "EdTech",
+      "location": "Bangalore, India",
+      "description": "Vedantu is an Indian e-learning platform that offers live online tutoring for K-12 and competitive exams.",
+      "contact": {
+        "email": "vedantu.com",
+        "person": null,
+        "title": null,
+        "verified": false
+      }
+    },
+    {
+      "name": "Embibe",
+      "domain": "embibe.com",
+      "website": "https://www.embibe.com/",
+      "industry": "EdTech",
+      "location": "Bangalore, India",
+      "description": "Embibe is an AI-powered learning platform that offers personalized learning experiences for students.",
+      "contact": {
+        "email": "embibe.com",
+        "person": null,
+        "title": null,
+        "verified": false
+      }
+    },
+    {
+      "name": "Simplilearn",
+      "domain": "simplilearn.com",
+      "website": "https://www.simplilearn.com/",
+      "industry": "EdTech",
+      "location": "Bangalore, India",
+      "description": "Simplilearn is a global online learning platform offering certification courses and postgraduate programs in various domains.",
+      "contact": {
+        "email": "simplilearn.com",
+        "person": null,
+        "title": null,
+        "verified": false
+      }
+    }
+  ],
+  "total": 5
+}
+```
+2025-12-03 15:17:34,785 - INFO - Found 5 leads.
+2025-12-03 15:17:35,571 - INFO - --- DEEP RESEARCH NODE for upGrad ---
+2025-12-03 15:17:35,571 - INFO - --- DEEP RESEARCH NODE for Vedantu ---
+2025-12-03 15:17:35,572 - INFO - --- DEEP RESEARCH NODE for Edureka ---
+2025-12-03 15:17:35,572 - INFO - --- DEEP RESEARCH NODE for Embibe ---
+2025-12-03 15:17:35,575 - INFO - --- DEEP RESEARCH NODE for Simplilearn ---
+2025-12-03 15:17:36,900 - INFO - Searching news for company: 'Edureka' (last 90 days, max 10 results)
+2025-12-03 15:17:36,970 - INFO - Searching news for company: 'Embibe' (last 90 days, max 10 results)
+2025-12-03 15:17:37,322 - INFO - Searching news for company: 'upGrad' (last 90 days, max 10 results)
+2025-12-03 15:17:37,641 - INFO - Searching news for company: 'Simplilearn' (last 90 days, max 10 results)
+2025-12-03 15:17:37,783 - INFO - Searching news for company: 'Vedantu' (last 90 days, max 10 results)
+2025-12-03 15:17:44,672 - WARNING - Error executing query '"upGrad" (acquisition OR acquired OR merger OR hiring OR "new hire")': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22upGrad%22+%28acquisition+OR+acquired+OR+merger+OR+hiring+OR+%22new+hire%22%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:46,412 - WARNING - Error executing query '"Vedantu" (acquisition OR acquired OR merger OR hiring OR "new hire")': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Vedantu%22+%28acquisition+OR+acquired+OR+merger+OR+hiring+OR+%22new+hire%22%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:46,537 - WARNING - Error executing query '"upGrad" (product OR feature OR update OR release)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22upGrad%22+%28product+OR+feature+OR+update+OR+release%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,206 - WARNING - Error executing query 'site:upgrad.com (announced OR launch OR news)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=site%3Aupgrad.com+%28announced+OR+launch+OR+news%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,207 - INFO - Successfully retrieved 4 news articles for 'upGrad'
+2025-12-03 15:17:47,254 - WARNING - Error executing query '"Embibe" (acquisition OR acquired OR merger OR hiring OR "new hire")': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Embibe%22+%28acquisition+OR+acquired+OR+merger+OR+hiring+OR+%22new+hire%22%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,349 - WARNING - Error executing query '"Edureka" (acquisition OR acquired OR merger OR hiring OR "new hire")': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Edureka%22+%28acquisition+OR+acquired+OR+merger+OR+hiring+OR+%22new+hire%22%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,561 - WARNING - Error executing query '"Embibe" (product OR feature OR update OR release)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Embibe%22+%28product+OR+feature+OR+update+OR+release%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,679 - WARNING - Error executing query '"Vedantu" (product OR feature OR update OR release)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Vedantu%22+%28product+OR+feature+OR+update+OR+release%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,992 - WARNING - Error executing query 'site:vedantu.com (announced OR launch OR news)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=site%3Avedantu.com+%28announced+OR+launch+OR+news%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:47,992 - INFO - Successfully retrieved 4 news articles for 'Vedantu'
+2025-12-03 15:17:48,161 - WARNING - Error executing query '"Edureka" (product OR feature OR update OR release)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Edureka%22+%28product+OR+feature+OR+update+OR+release%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:48,341 - WARNING - Error executing query 'site:embibe.com (announced OR launch OR news)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=site%3Aembibe.com+%28announced+OR+launch+OR+news%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:48,342 - INFO - Successfully retrieved 4 news articles for 'Embibe'
+2025-12-03 15:17:48,744 - INFO - Deep scraping domain: 'upgrad.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 15:17:48,745 - INFO - Discovering content URLs for https://upgrad.com
+2025-12-03 15:17:49,438 - WARNING - Error executing query '"Simplilearn" (product OR feature OR update OR release)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=%22Simplilearn%22+%28product+OR+feature+OR+update+OR+release%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:49,841 - WARNING - Error executing query 'site:edureka.co (announced OR launch OR news)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=site%3Aedureka.co+%28announced+OR+launch+OR+news%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:49,842 - INFO - Successfully retrieved 4 news articles for 'Edureka'
+2025-12-03 15:17:50,025 - INFO - Deep scraping domain: 'vedantu.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 15:17:50,027 - INFO - Discovering content URLs for https://vedantu.com
+2025-12-03 15:17:50,112 - WARNING - Error executing query 'site:simplilearn.com (announced OR launch OR news)': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google&q=site%3Asimplilearn.com+%28announced+OR+launch+OR+news%29&google_domain=google.com&hl=en&gl=in&api_key=fd012c64a062d27b1c8a0fbe35833603f570d488e8baeb1c94a7efbb95047d9b&tbm=nws&tbs=cdr%3A1%2Ccd_min%3A2025-09-04&num=2
+2025-12-03 15:17:50,113 - INFO - Successfully retrieved 6 news articles for 'Simplilearn'
+2025-12-03 15:17:50,322 - INFO - Deep scraping domain: 'embibe.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 15:17:50,322 - INFO - Discovering content URLs for https://embibe.com
+2025-12-03 15:17:51,070 - INFO - Deep scraping domain: 'simplilearn.com' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 15:17:51,072 - INFO - Discovering content URLs for https://simplilearn.com
+2025-12-03 15:17:51,317 - INFO - Deep scraping domain: 'edureka.co' (blog=True, press=True, case_studies=False, months_back=6)
+2025-12-03 15:17:51,317 - INFO - Discovering content URLs for https://edureka.co
+2025-12-03 15:17:56,017 - INFO - Scraping blog content from 2 URLs
+2025-12-03 15:17:56,845 - INFO - Scraping blog content from 2 URLs
+2025-12-03 15:17:57,701 - INFO - Scraping press releases from 1 URLs
+2025-12-03 15:17:59,499 - INFO - Successfully scraped 12 unique content items from 'simplilearn.com'
+2025-12-03 15:18:02,223 - INFO - Scraping press releases from 1 URLs
+2025-12-03 15:18:03,320 - INFO - Successfully scraped 0 unique content items from 'embibe.com'
+2025-12-03 15:18:03,351 - WARNING - No content found for domain 'embibe.com'
+2025-12-03 15:18:03,429 - INFO - Successfully scraped 0 unique content items from 'vedantu.com'
+2025-12-03 15:18:03,430 - WARNING - No content found for domain 'vedantu.com'
+2025-12-03 15:18:07,975 - INFO - Scraping blog content from 9 URLs
+2025-12-03 15:18:08,094 - INFO - Scraping blog content from 51 URLs
+2025-12-03 15:18:09,194 - INFO - --- OUTREACH NODE for Simplilearn ---
+2025-12-03 15:18:10,215 - INFO - --- OUTREACH NODE for Vedantu ---
+2025-12-03 15:18:15,777 - INFO - --- OUTREACH NODE for Embibe ---
+2025-12-03 15:18:15,951 - INFO - Template selector received: company=Vedantu, signals={'recent_funding': 'Vedantu recently raised $11 million from existing investors and is planning another funding round, albeit at a potentially lower valuation.', 'growth_indicators': ['Expansion into offline centers (30+ planned)', 'Past acquisition of Deeksha to strengthen test preparation offerings'], 'recent_milestones': ['Secured $11 million in fresh funding (Sept 2025)', 'Announced expansion with 30+ offline centers (Dec 2023)']}
+2025-12-03 15:18:16,485 - INFO - Successfully scraped 0 unique content items from 'upgrad.com'
+2025-12-03 15:18:16,485 - WARNING - No content found for domain 'upgrad.com'
+2025-12-03 15:18:16,652 - INFO - Successfully scraped 0 unique content items from 'edureka.co'
+2025-12-03 15:18:16,655 - WARNING - No content found for domain 'edureka.co'
+2025-12-03 15:18:19,761 - INFO - Email persister received: lead_email=vedantu.com, subject=Congratulations on your funding & scaling!
+2025-12-03 15:18:19,802 - INFO - Saved outreach email for lead 8 (ID: 3)
+2025-12-03 15:18:21,189 - INFO - --- OUTREACH NODE for Edureka ---
+2025-12-03 15:18:21,301 - INFO - Template selector received: company=Embibe, signals={'recent_funding': 'Reliance Industries Limited has invested in Embibe, with a Rs 90 Cr investment in Feb 2020 and a larger $180 million bet mentioned in a Sept 2025 article. However, recent reports suggest this larger bet may not have yielded expected results.', 'growth_indicators': ["Integration with Samsung's AI-powered learning platform into Samsung Education Hub app.", "Partnerships with educational institutions like Saint Xain's International School."], 'recent_milestones': ["Integration of Embibe's AI-powered learning platform into Samsung Education Hub app (Jan 2025)."]}
+2025-12-03 15:18:22,221 - INFO - --- OUTREACH NODE for upGrad ---
+2025-12-03 15:18:25,483 - INFO - Email persister received: lead_email=embibe.com, subject=Congratulations on the Samsung Integration, Embibe!
+2025-12-03 15:18:25,505 - INFO - Saved outreach email for lead 9 (ID: 4)
+2025-12-03 15:18:25,952 - INFO - Template selector received: company=Unknown Company, signals={}
+2025-12-03 15:18:26,687 - INFO - Template selector received: company=Edureka, signals={'recent_funding': 'N/A (Last funding reported in 2018)', 'growth_indicators': ['Physical expansion with learning center launch in Hyderabad (Oct 2022)'], 'recent_milestones': ['Launch of Edureka learning center in Kukatpally, Hyderabad']}
+2025-12-03 15:18:26,849 - INFO - Template selector received: company=upGrad, signals={'recent_funding': '$60 million from Temasek at a $2.25 billion valuation.', 'growth_indicators': ['Partnership to empower 250,000 rural youth in Maharashtra.', 'Collaboration with Microsoft to build a future-ready learning ecosystem.', 'Secured significant funding from Temasek, indicating investor confidence.'], 'recent_milestones': ['Partnership with Maharashtra government for youth empowerment.', 'Successful funding round from Temasek.', 'Strategic technology integration with Microsoft.']}
+2025-12-03 15:18:29,868 - INFO - Email persister received: lead_email=prashanth@edureka.co, subject=Congratulations on Edureka's Hyderabad Learning Center!
+2025-12-03 15:18:29,907 - INFO - Saved outreach email for lead 7 (ID: 5)
+2025-12-03 15:18:31,524 - INFO - Template selector received: company=upGrad, signals={'recent_funding': '$60 million from Temasek at a $2.25 billion valuation.', 'growth_indicators': ['Partnership to empower 250,000 rural youth in Maharashtra.', 'Collaboration with Microsoft to build a future-ready learning ecosystem.', 'Secured significant funding from Temasek, indicating investor confidence.'], 'recent_milestones': ['Partnership with Maharashtra government for youth empowerment.', 'Successful funding round from Temasek.', 'Strategic technology integration with Microsoft.']}
+2025-12-03 15:18:32,406 - INFO - Email persister received: lead_email=simplilearn.com, subject=Your GenAI Survey & The Future of AI Skills
+2025-12-03 15:18:32,424 - INFO - Saved outreach email for lead 10 (ID: 6)
+2025-12-03 15:18:41,981 - INFO - Email persister received: lead_email=tanvi.srivastava@upgrad.com, subject=Congrats on the $60M & Scaling upGrad's Learning Ecosystem
+2025-12-03 15:18:42,011 - INFO - Saved outreach email for lead 6 (ID: 7)
+2025-12-03 17:58:04,247 - INFO - Client disconnected

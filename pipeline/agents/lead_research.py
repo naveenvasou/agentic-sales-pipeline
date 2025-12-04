@@ -148,7 +148,14 @@ def create_lead_generation_agent():
     
     # Create ReAct agent 
     agent = create_react_agent(llm, tools, prompt)
-    agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=False, handle_parsing_errors=True)
+    agent_executor = AgentExecutor(
+        agent=agent, 
+        tools=tools, 
+        verbose=False, 
+        handle_parsing_errors=True,
+        max_iterations=30,
+        max_execution_time=300
+    )
     logger.info("AgentExecutor created using create_react_agent with integrated scraping workflow.")
     
     return agent_executor
